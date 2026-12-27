@@ -26,6 +26,8 @@ Están en `.claude/skills/`. **Se abre una sola, la que toca,** y se lee entera 
 
 **Las dos de carruseles no se mezclan.** `carruseles` hace los de Pedro y Escala, que ya tienen marca, estilos y reglas. `diseno-carruseles` copia el aspecto de otra cuenta para una marca que todavía no tiene nada. Si piden «un carrusel de Escala como el de este», va `carruseles`: se copia cómo cuenta, no cómo se ve.
 
+**Los carruseles de Escala están cambiando de diseño** (27 de diciembre de 2026). Si piden uno, dilo antes de empezar y sigue solo si quieren el de ahora.
+
 Las marcas de Pedro y Escala están en `.claude/skills/marcas/`. No se crean otra vez con `crear-marca`.
 
 ## Cómo se ejecuta todo
