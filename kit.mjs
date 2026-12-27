@@ -25,6 +25,7 @@ const AYUDA = `Uso: node kit.mjs ORDEN …
   escuchar ARCHIVO [SALIDA]             lo que se dice en un vídeo: por palabras (.json) o por minutos (.txt)
   estilos                               los estilos de reel que tienen programa
   estilo NOMBRE CARPETA                 monta el clip de esa carpeta con ese estilo y lo comprueba
+  serie-y-cierre CARPETA                pone o cambia el rótulo de una serie y la tarjeta que lleva a un vídeo largo
   voz bordes|muestras …                 mide si un corte de voz se come una sílaba
   cara …                                mide la cara, o pone los textos y comprueba que nada la toque
   recortar …                            separa a la persona del fondo
@@ -73,7 +74,7 @@ if (process.argv[1] && mismo(process.argv[1]) === mismo(fileURLToPath(import.met
   else if (orden === "carrusel") python(join(habilidades, "carruseles", "motor", "carrusel.py"), ...(a.length ? a : ["--help"]));
   else if (orden === "miniatura") python(join(habilidades, "miniaturas", "motor", "miniatura.py"), ...a);
   else if (orden === "historias") ["armar", "comprobar", "voz"].includes(a[0]) ? node(join(habilidades, "historias", "programas", `${a[0]}.mjs`), ...a.slice(1)) : fallar("Las órdenes de historias son armar, comprobar y voz.");
-  else if (["preparar", "escuchar", "cara", "recortar", "mezclar"].includes(orden)) python(join(pedro, `${orden}.py`), ...a);
+  else if (["preparar", "escuchar", "cara", "recortar", "mezclar", "serie-y-cierre"].includes(orden)) python(join(pedro, `${orden}.py`), ...a);
   else if (orden === "voz") node(join(RAIZ, "herramientas", "voz.mjs"), ...(a.length ? a : ["--help"]));
   else if (orden === "estilos") console.log(conPrograma().join("\n"));
   else if (orden === "estilo") conPrograma().includes(a[0]) && a[1] ? python(join(estilos, a[0], "base", "armar.py"), ...a.slice(1)) : fallar(`Va así: node kit.mjs estilo NOMBRE CARPETA. Los que tienen programa: ${conPrograma().join(", ")}`);

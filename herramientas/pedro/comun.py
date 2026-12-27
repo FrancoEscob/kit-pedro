@@ -62,4 +62,6 @@ def con_sonido(imagen, sonido, salida):
 def montar(sal, exige, dibujos=False):
     """El último paso de todos los estilos: `clip.mp4` con las capas de la carpeta, y el control de la cara y del texto."""
     escribe(Path(sal) / "exige.json", exige)
+    if (Path(sal).parent / "serie-y-cierre.json").is_file():
+        return programa("serie-y-cierre.py", Path(sal).parent)
     programa("cara.py", "limpio.mp4", "textos.ass", "clip.mp4", "exige.json", *(["dibujos.mov"] if dibujos else []), en=sal)

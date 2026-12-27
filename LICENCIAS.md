@@ -4,7 +4,7 @@ Este kit es para el equipo de Pedro y Escala. Lo de fuera que trae se puede usar
 
 ## Letras
 
-Todas, con licencia **SIL Open Font License 1.1**: Inter, Inter Tight, Fraunces, Poppins, Schibsted Grotesk y Arimo (`recursos/letras/`), y Open Sauce One, Instrument Serif, Archivo, Caveat e Inter Tight (carruseles, historias y miniaturas). Se pueden usar y repartir, y no se pueden vender sueltas. Autores y textos, en `recursos/letras/` y en `.claude/skills/carruseles/letras/LICENCIAS.md`.
+Todas, con licencia **SIL Open Font License 1.1**: Inter, Inter Tight, Fraunces, Playfair Display, Poppins, Schibsted Grotesk y Arimo (`recursos/letras/`), y Open Sauce One, Instrument Serif, Archivo, Caveat e Inter Tight (carruseles, historias y miniaturas). Se pueden usar y repartir, y no se pueden vender sueltas. Playfair Display tiene el nombre reservado: su archivo está sin modificar, y quien lo cambie tiene que ponerle otro nombre. Autores y textos, en `recursos/letras/` y en `.claude/skills/carruseles/letras/LICENCIAS.md`.
 
 ## Música
 

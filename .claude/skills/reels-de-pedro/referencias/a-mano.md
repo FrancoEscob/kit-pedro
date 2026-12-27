@@ -39,6 +39,16 @@ node kit.mjs cara limpio.mp4 textos.ass clip.mp4 estilo.json [dibujos.mov]
 
 `node kit.mjs recortar limpio.mp4 silueta DESDE HASTA` separa a Pedro del fondo, para que una palabra pase por detrás. Tarda más o menos un segundo por fotograma: pide solo el rato que hace falta.
 
+## El rótulo de serie y la tarjeta de cierre
+
+Con las capas ya en `salida/`, se deja `serie-y-cierre.json` en la carpeta del clip y se ejecuta:
+
+```bash
+node kit.mjs serie-y-cierre proyectos/mi-clip estilos/propios/<estilo>/estilo.json
+```
+
+Pone las dos cosas, o una, y comprueba el clip entero. No toca las capas: deja las suyas al lado. Qué lleva ese archivo está al final de la ficha de «Clase a tres cámaras».
+
 ## Los programas propios
 
 Los que escribas para hacer una capa se guardan en la carpeta del clip, no en la de temporales, y en `PROYECTO.md` se apunta cuál va después de cuál. Se ejecutan con `node kit.mjs proyectos/mi-clip/limpio.py`: llevan NumPy, OpenCV y Pillow. **No tengas nunca un vídeo entero en memoria.**

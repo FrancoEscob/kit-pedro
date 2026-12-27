@@ -1,6 +1,6 @@
 ---
 name: reels-de-pedro
-description: Edita y corrige reels de Pedro Buerbaum para sus dos cuentas de Instagram, con sus ocho estilos. Elige el tramo, corta la voz, monta, comprueba que nada le tape la cara y deja el clip listo. Úsala con «edita este vídeo con el estilo tarjeta sobre negro», «saca un reel de este vídeo de Pedro», «ponle otro estilo» o una nota sobre un reel suyo («la palabra tapa el micro»). Para vídeos que no son de Pedro, va la guía `edicion`; para carruseles e historias, las suyas.
+description: Edita y corrige reels de Pedro Buerbaum para sus dos cuentas de Instagram, con sus nueve estilos. Elige el tramo, corta la voz, monta, comprueba que nada le tape la cara y deja el clip listo. Úsala con «edita este vídeo con el estilo tarjeta sobre negro», «saca un reel de este vídeo de Pedro», «ponle otro estilo» o una nota sobre un reel suyo («la palabra tapa el micro»). Para vídeos que no son de Pedro, va la guía `edicion`; para carruseles e historias, las suyas.
 ---
 
 # Reels de Pedro
@@ -26,6 +26,7 @@ Todo se ejecuta desde la carpeta del kit, con `node kit.mjs …`.
 - **La cuenta.** Secundaria (`@pedrobuerbaum.business`) o principal (`@pedrobuerbaum`). Si no lo dicen, se pregunta.
 - **El tramo.** Si no lo dicen, se saca su transcripción por minutos (`node kit.mjs escuchar VIDEO proyectos/mi-clip/transcripciones/20-dic-titulo.txt`), se lee entera y se proponen tres, con su minuto y su primera frase. Se elige antes de montar.
 - **El estilo.** Si lo nombran, es ese. Si no, se elige con la tabla y se dice en una línea por qué.
+- **Si lleva a un vídeo largo,** qué palabra se comenta y qué vídeo se manda. Con «Clase a tres cámaras» se pregunta siempre; con los demás, si piden la tarjeta. Sin las dos respuestas no hay tarjeta. No se inventa ni se deja la del ejemplo, «PERFIL»: a esa palabra no contesta nadie.
 
 ## 2. El estilo
 
@@ -34,6 +35,7 @@ Todo se ejecuta desde la carpeta del kit, con `node kit.mjs …`.
 | **Pulso** | `pulso` | Secundaria | Con mucho gesto, en primer plano o de pizarra. Se monta a mano |
 | **Título fijo y vídeo en medio** | `clipping` | Secundaria | Casi cualquier idea que quepa en un título de dos líneas. El más rápido |
 | **Palabra dorada detrás** | `palabra-dorada` | Secundaria | Plano medio, y una idea que se remata con una palabra |
+| **Clase a tres cámaras** | `tres-camaras` | Secundaria | Un paso, un perfil o un concepto que Pedro escribe en el papel mientras lo cuenta, con dos o tres cámaras. Es el que Pedro quiere seguir |
 | **Tarjeta vertical sobre negro** | `tarjeta-vertical` | Secundaria | Una opinión en plano medio, con algo que se niega |
 | **Remate en negro** | `remate-en-negro` | Secundaria | Una frase seria de 8 a 14 segundos, con pausa antes del final |
 | **Estudio con cursiva** | `estudio-cursiva` | Principal | Una reflexión mirando a cámara, casi sin cortes |
@@ -84,6 +86,8 @@ node kit.mjs estilo tarjeta-sobre-negro proyectos/mi-clip
 ```
 
 Deja en `salida/` el clip y sus capas: el vídeo sin nada encima, los textos y, si los hay, los dibujos. Al final comprueba la cara. Las líneas que empiezan por `W0000` o `INFO` son ruido de una librería: no son errores. Si algo la toca, dice en qué segundo y deja el peor fotograma en `control-cara.jpg`: se corrigen los datos y se repite hasta que diga `BIEN`.
+
+**El rótulo de una serie («Paso 3/11») y la tarjeta que lleva a un vídeo largo** nacen de «Clase a tres cámaras» y sirven con todos menos «Remate en negro». Van en `serie-y-cierre.json`, en la carpeta del clip, y se ponen solos al montar; qué lleva está al final de la ficha de ese estilo. El rótulo, solo si Pedro cuenta una serie de verdad. En «Título fijo», la tarjeta sustituye al recuadro final: nunca los dos.
 
 **Si no lo tiene** (Pulso), se monta por capas: `referencias/a-mano.md`.
 

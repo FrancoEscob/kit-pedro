@@ -1,5 +1,5 @@
 {
- "kit": "1.0",
+ "kit": "1.1",
  "fecha": "2026-12-27",
  "de": "kit de vídeo v1.3.0 (41ab1f1)",
  "cambios": "Se añaden las guías reels-de-pedro, carruseles, historias, textos, miniaturas, marcas y comun, los estilos de estilos/propios, kit.mjs y herramientas/pedro. De las guías del kit de vídeo solo cambian la descripción de edicion, corregir, clips, crear-estilo, crear-marca y diseno-carruseles, y la guía herramientas entera."

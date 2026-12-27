@@ -8,7 +8,9 @@ La comprobación escribe `control.json`, al lado del clip: los `problemas` y lo 
 pantalla. Si algo toca la cara, deja el peor fotograma en `control-cara.jpg`. No usa internet y nunca tiene el vídeo entero en memoria.
 
 EXIGE dice qué pide el estilo: el texto va abajo, cerca de y = 1500, o dentro del `marco` (x0, y0, x1, y1), que es lo único que se ve
-sobre negro; y si admite `dibujos`. Sin dibujos ni marco, la imagen llena la pantalla. Es el `exige` de su estilo.json.
+sobre negro; y si admite `dibujos`. Sin dibujos ni marco, la imagen llena la pantalla. Es el `exige` de su estilo.json. Los
+programas le añaden qué ratos son solo de `papel`, dónde está el `rotulo` y en qué segundo empieza la `tarjeta` de cierre: desde ahí el marco
+no cuenta, y la cara sigue contando.
 """
 import json, os, re, shutil, subprocess, sys, tempfile
 from comun import LETRAS
@@ -207,8 +209,6 @@ def _controlar(limpio, textos, clip, estilo, dibujos, letras, problemas):
     marco = estilo.get("marco")
     # Entre qué alturas puede terminar el texto. Un estilo puede traer las suyas.
     arriba, abajo = estilo.get("altura", ABAJO)
-    if dibujos and not estilo["dibujos"]:
-        problemas.append("este estilo no lleva dibujos ni palabras grandes")
     cabeza = open(en(textos), encoding="utf-8-sig").read()
     if not all(re.search(rf"^PlayRes{eje}:\s*{n}\s*$", cabeza, re.M) for eje, n in (("X", 1080), ("Y", 1920))):
         problemas.append("los textos tienen que llevar PlayResX: 1080 y PlayResY: 1920")
@@ -226,6 +226,10 @@ def _controlar(limpio, textos, clip, estilo, dibujos, letras, problemas):
     fps, ancho, total = m["fps"], m["ancho"], len(m["caras"])
     if m["quietos"] >= 4:
         problemas.append(f"la imagen está congelada los primeros {seg((m['quietos'] + 1) / fps)} s")
+    cierre = round(estilo["tarjeta"] * fps) if "tarjeta" in estilo else total  # El fotograma donde empieza la tarjeta de cierre.
+    for a, b in estilo.get("papel", []):  # Una mano iluminada a veces parece una cara. Si el estilo sabe que ahí solo hay papel, no lo es.
+        for i in range(round(a * fps), min(total, round(b * fps))):
+            m["caras"][i], m["cejas"][i], m["cortadas"][i] = None, None, False
     caras = completar(m)
     margen = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (MARGEN + 1, MARGEN + 1))  # De radio, la mitad del margen: se mide a la mitad.
     tocan, peor, muy_abajo, muy_arriba, afuera, dibujado, tapan, escrito = [], (0, None, None), [], [], [], [], [], []
@@ -258,8 +262,13 @@ def _controlar(limpio, textos, clip, estilo, dibujos, letras, problemas):
             legible = np.flatnonzero((fuerza > 64).any(axis=1)) if "altura" in estilo else filas
             ultima = (legible[-1] + 1) * 2 if len(legible) else None
             if marco:
-                x0, y0, x1, y1 = LIBRE if estilo.get("textoFuera") else marco
-                if columnas[0] * 2 < x0 or filas[0] * 2 < y0 or columnas[-1] * 2 > x1 or (filas[-1] + 1) * 2 > y1:
+                x0, y0, x1, y1 = LIBRE if estilo.get("textoFuera") or i >= cierre else marco
+                resto = texto.copy()
+                if "rotulo" in estilo:  # El rótulo de serie va fuera del marco a propósito.
+                    rx0, ry0, rx1, ry1 = (round(v / 2) for v in estilo["rotulo"])
+                    resto[ry0:ry1, rx0:rx1] = False
+                filas, columnas = np.flatnonzero(resto.any(axis=1)), np.flatnonzero(resto.any(axis=0))
+                if len(filas) and (columnas[0] * 2 < x0 or filas[0] * 2 < y0 or columnas[-1] * 2 > x1 or (filas[-1] + 1) * 2 > y1):
                     afuera.append(i)
             elif ultima is None:
                 pass
@@ -301,7 +310,9 @@ def _controlar(limpio, textos, clip, estilo, dibujos, letras, problemas):
     for d in dicho:
         if d["enDibujo"] and not any(d["inicioMs"] - 200 <= i * 1000 / fps <= d["finMs"] + 200 for i in dibujado):
             problemas.append(f"«{d['texto']}» está como dicho en un dibujo, pero en el segundo {seg(d['inicioMs'] / 1000)} no hay ninguno")
-    negras = [t for t in tramos([i for i, x in enumerate(m["negras"]) if x], fps) if float(t[1]) - float(t[0]) >= 0.2]
+    if dibujos and not estilo["dibujos"] and dibujado and dibujado[0] < cierre:
+        problemas.append("este estilo no lleva dibujos ni palabras grandes")
+    negras = [t for t in tramos([i for i, x in enumerate(m["negras"]) if x and i < cierre], fps) if float(t[1]) - float(t[0]) >= 0.2]
     problemas += [f"hay imagen fuera del marco de {a} a {b} s" if marco else f"franja negra de {a} a {b} s" for a, b in negras]
     json.dump(dict(problemas=problemas, dicho=[{k: d[k] for k in ("texto", "inicioMs", "finMs")} for d in dicho]), open(en("control.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     vistas = sum(c is not None for c in m["caras"])

@@ -4,7 +4,7 @@ Valen para las dos cuentas y para cualquier estilo. Si la ficha de un estilo dic
 
 ## Lo que no se toca
 
-- La cara, la voz y lo que dice Pedro. Nada de voz falsa, palabras pegadas para montar una frase que no dijo, cambios de velocidad ni retoques. Aclarar u oscurecer el plano entero por igual, sí.
+- La cara, la voz y lo que dice Pedro. Nada de voz falsa, palabras pegadas para montar una frase que no dijo, cambios de velocidad ni retoques. Aclarar u oscurecer el plano entero por igual, sí. Corregir el color de la pared también, si la piel no cambia.
 - Sin efectos de sonido. Sin imágenes, vídeos ni iconos de otros, salvo los planos de apoyo de «Tarjeta vertical sobre negro».
 - Música, solo la de `recursos/musica/`. Letras, solo las de `recursos/letras/`.
 
@@ -37,6 +37,8 @@ La que dice `recursos/musica/LICENCIAS.md`, sin que se note: de 18 a 22 dB por d
 ## El final cierra
 
 La última frase es un remate que se entiende solo. Después de la última palabra quedan de 0,5 a 0,8 s de plano quieto mientras la música se apaga, sin que Pedro empiece otra frase: si no hizo pausa, se congela el último fotograma limpio, nunca la boca moviéndose sin voz. En la pizarra, el plano sigue sin voz. El último subtítulo se queda hasta el final. Sin logo, sin pantalla de cierre y sin fundido a negro, salvo que la ficha lo pida.
+
+La excepción es la tarjeta de «Clase a tres cámaras», que sirve también con otros estilos. Va cuando el clip lleva a un vídeo largo, con su título, su miniatura y su palabra reales. Entra después de la última palabra, sustituye al último subtítulo y la música se apaga con ella. Antes se pregunta qué palabra se comenta y qué vídeo se manda; sin eso, no va.
 
 ## Subtítulos
 

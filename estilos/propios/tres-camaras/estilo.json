@@ -1,0 +1,13 @@
+{
+ "nombre": "Clase a tres cámaras",
+ "estado": "a prueba",
+ "cuentas": [
+  "secundaria"
+ ],
+ "descripcion": "Pedro explica una sola idea como en clase, con tres cámaras que se turnan a corte seco: la frontal oscura, la lateral amarilla y el papel visto desde arriba, donde lo que nombra se ilumina. Subtítulo blanco pequeño, una o dos palabras doradas detrás de la cabeza y, si hace falta, un dibujo dorado al lado. Si el clip lleva a un vídeo largo, acaba con una tarjeta con su título, su miniatura y la palabra que hay que comentar. Para un paso, un perfil o un concepto que Pedro escribe mientras lo cuenta. No sirve si el tramo tiene una sola cámara, si en el papel no pasa nada que se entienda, ni para una frase suelta o una historia.",
+ "programa": true,
+ "exige": {
+  "gancho": true,
+  "dibujos": true
+ }
+}
