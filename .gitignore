@@ -1,0 +1,13 @@
+# Lo que instala el kit y lo que hace cada uno se queda en su ordenador.
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
+proyectos/*
+!proyectos/LEEME.txt
+temporales/*
+!temporales/LEEME.txt
+referencias/*
+!referencias/LEEME.txt
+.claude/settings.local.json

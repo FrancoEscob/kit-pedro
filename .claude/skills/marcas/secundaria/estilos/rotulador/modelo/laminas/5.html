@@ -1,0 +1,7 @@
+<!-- Los gastos se tachan uno a uno y queda encendido lo tuyo -->
+<body class="tinta"><style>h1 b{color:#A6CAD6}.co{position:absolute;left:72px;width:936px;border-radius:12px;display:flex;align-items:center;padding:0 40px;font-size:54px;font-weight:600;letter-spacing:-.045em;white-space:nowrap}</style>
+<h1 style="font-size:98px">{{1}}</h1><div class="l r" style="left:76px;top:352px;color:#D2D4D8">{{t}}</div>
+<div class="co" style="top:420px;height:280px;background:#262626">{{a}}</div><div class="co" style="top:710px;height:92px;background:#262626">{{b}}</div><div class="co" style="top:812px;height:92px;background:#262626">{{c}}</div><div class="co" id="q" style="top:914px;height:190px;font-size:76px">{{d}}</div>
+<svg class="a" style="left:0;top:0" width="1080" height="1350" fill="none" stroke="#C4202F" stroke-width="12" stroke-linecap="round"><path d="M96 566C220 548 380 578 520 556"/><path d="M96 760C180 748 270 768 372 754"/><path d="M96 862C180 850 270 870 392 856"/></svg>
+<div class="p" style="top:1160px;font-size:52px;font-weight:600">{{2}}</div>
+<script>const X=$$('svg path');anima(t=>{X.forEach((e,i)=>traza(e,tr(t,.3+i*.5,.45)));const k=tr(t,1.8,.45);$('#q').style.background=`color-mix(in srgb,#A6CAD6 ${100*k}%,#262626)`;$('#q').style.color=k>.5?'#0A0A0A':'#F7F7F7';pon($('#q'),{k:1+.02*Math.sin(Math.PI*k)})},2.3)</script></body>

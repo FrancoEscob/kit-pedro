@@ -1,0 +1,23 @@
+{
+  "name": "kit-pedro",
+  "private": true,
+  "description": "Kit de contenido de Pedro y Escala para Claude Code.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "instalar": "node kit.mjs instalar",
+    "bajar": "node herramientas/bajar.mjs",
+    "estilos": "node herramientas/estilos.mjs",
+    "prueba": "node herramientas/prueba-capas.mjs",
+    "prueba:estilos": "node --test herramientas/prueba-estilos.mjs",
+    "prueba:voz": "node --test herramientas/prueba-voz.mjs"
+  },
+  "dependencies": {
+    "hyperframes": "0.9.90",
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  },
+  "license": "MIT"
+}

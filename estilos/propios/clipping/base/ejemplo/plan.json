@@ -1,0 +1,24 @@
+{
+ "titulo": [
+  "Pagas *400 €* al cerrajero",
+  "y no es por la puerta"
+ ],
+ "tramos": [
+  {
+   "fuente": 1,
+   "desdeMs": 1900,
+   "hastaMs": 30400,
+   "texto": "Tú cuando pagas a un cerrajero sobre la marcha y de repente te dice: Son 400 euros, tú no estás pagando resolver la puerta que está rota. Tú lo que estás pagando es poder abrir ese día tu negocio. Tú lo que estás pagando es poder dormir ese día en casa, que tienes a tu hija de siete años de la mano al lado. Estás pagando la solución. No estás pagando: No, pero es que ese cerrajero solo has invertido 20 minutos en arreglar mi puerta. ¿Cómo me vas a cobrar 400 euros?"
+  },
+  {
+   "fuente": 1,
+   "desdeMs": 32000,
+   "hastaMs": 33380,
+   "texto": "Estás comprando la solución."
+  }
+ ],
+ "llamada": {
+  "texto": "Comenta *“PALABRA”* y te envío…",
+  "muestra": true
+ }
+}

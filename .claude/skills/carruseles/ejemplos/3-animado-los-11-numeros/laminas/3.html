@@ -1,0 +1,19 @@
+<!-- La promesa del anuncio cruza a la página, empuja la dirección y se queda -->
+<body class="claro"><style>
+.pa{position:absolute;top:378px;width:456px;height:520px;border-radius:32px;overflow:hidden}
+#a1{left:72px;background:linear-gradient(160deg,#1A1A1A,#0F1024)}#a2{left:552px;background:#FFFFFF;border:3px solid #0A0A0A}
+.ti{position:absolute;top:320px;font-weight:600;font-size:40px;letter-spacing:-.04em;line-height:1;white-space:nowrap}
+.pr{position:absolute;width:376px;font-weight:700;font-size:56px;line-height:1.04;letter-spacing:-.05em}
+#ma{position:absolute;left:40px;top:44px;width:376px;font-weight:500;font-size:46px;line-height:1.1;letter-spacing:-.045em;color:#818687}
+#p2{left:576px!important;top:406px!important;width:408px;padding:16px;border-radius:18px}
+.ra{position:absolute;left:40px;height:22px;border-radius:11px;background:#D2D4D8}
+.bt{position:absolute;left:40px;right:40px;bottom:40px;height:76px;border-radius:38px;background:#0F1024}
+.c{position:absolute;top:946px;width:456px;height:270px;border-top:3px solid #0A0A0A}.c .num{position:absolute;left:0;top:26px;color:#3D516C}.c .nom{position:absolute;left:88px;top:44px;white-space:nowrap}.c .exp{position:absolute;left:2px;top:138px;color:#262626;white-space:nowrap}
+</style>
+<h1 style="font-size:78px">{{1}}</h1><div class="ti" style="left:74px">{{anuncio}}</div><div class="ti" style="left:554px">{{pagina}}</div>
+<div class="pa" id="a1"></div><div class="pa" id="a2"><div id="ma">{{mal}}</div><i class="ra" style="top:310px;width:330px"></i><i class="ra" style="top:350px;width:270px"></i><i class="bt"></i></div>
+<div class="pr" id="p1" style="left:112px;top:422px;color:#F7F7F7">{{promesa}}</div><div class="pr" id="p2" style="left:592px;top:448px" aria-hidden="true">{{promesa}}</div>
+<div class="c" style="left:72px"><span class="num">{{n4}}</span><span class="nom">{{a4}}</span><p class="exp">{{e4}}</p></div><div class="c" style="left:552px"><span class="num">{{n5}}</span><span class="nom">{{a5}}</span><p class="exp">{{e5}}</p></div>
+<div class="cadena" data-son="11" data-desde="4" data-hasta="5"></div>
+<script>anima(t=>{cadena(s(t,1.6,.6));const k=tr(t,.75,.75,E.io);$('#ma').style.transform=`translateX(${520*tr(t,.35,.45)}px)`;const p=$('#p2');p.style.transform=`translateX(${-480*(1-k)}px)`;p.style.opacity=t>.75?1:0;const q=tr(t,1.4,.3)*100;p.style.color=`color-mix(in srgb,#F7F7F7,#0A0A0A ${q}%)`;p.style.background=`color-mix(in srgb,#0F1024,#FFFFFF ${q}%)`;
+ $$('.c').forEach((e,i)=>e.style.opacity=tr(t,1.65+i*.25,.35))},2.3)</script></body>

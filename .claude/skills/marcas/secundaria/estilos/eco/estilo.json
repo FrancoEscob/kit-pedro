@@ -1,0 +1,16 @@
+{
+  "nombre": "Eco",
+  "letras": [
+    "Archivo",
+    "Caveat"
+  ],
+  "colores": [
+    "#0C1A2C",
+    "#F4F8FA",
+    "#E8482F",
+    "#6C93A6"
+  ],
+  "sirve_para": "Algo que se repite: la misma pregunta, la misma excusa, el mismo trabajo cada semana",
+  "gesto": "La frase baja y deja una copia en cada línea, hasta llenar el cartel",
+  "maximo_de_cada_diez": 2
+}

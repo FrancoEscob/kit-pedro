@@ -1,0 +1,14 @@
+{
+  "nombre": "Rotulador",
+  "letras": [
+    "Open Sauce One",
+    "Instrument Serif"
+  ],
+  "colores": [
+    "#C4202F",
+    "#B08468"
+  ],
+  "sirve_para": "Una cuenta o un método que Pedro explica con el rotulador en un vídeo de pizarra",
+  "gesto": "Su mano escribe la cuenta y el dibujo la hace a la vez",
+  "maximo_de_cada_diez": 3
+}

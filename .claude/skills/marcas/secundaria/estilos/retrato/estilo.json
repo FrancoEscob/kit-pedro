@@ -1,0 +1,17 @@
+{
+  "nombre": "Retrato",
+  "letras": [
+    "Inter Tight",
+    "Instrument Serif"
+  ],
+  "colores": [
+    "#0A0A0B",
+    "#F5F2EC",
+    "#8F8C88",
+    "#77736C",
+    "#18B368"
+  ],
+  "sirve_para": "Pedro enseña algo que está a la vista de todos: una herramienta, un anuncio, una pantalla",
+  "gesto": "Las piezas salen de detrás de él y se colocan a su alrededor",
+  "maximo_de_cada_diez": 2
+}

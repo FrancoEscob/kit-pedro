@@ -1,0 +1,145 @@
+{
+  "cuenta": "secundaria",
+  "red": "instagram",
+  "formato": "historias",
+  "fecha": "2026-12-31",
+  "funcion": "creencias",
+  "idea": "Un «sí, sí» de tu cliente es un no.",
+  "para_que": "Cambiar una idea que casi todos dan por buena, en dos pantallas: es Nochevieja.",
+  "mira": "Cuánto se reparten los votos.",
+  "cierre": null,
+  "partes": [
+    {
+      "n": 1,
+      "tipo": "imagen",
+      "funcion": "Que se moje",
+      "se_lee": [
+        "Le explicas todo y te dice *«sí, sí»*. ¿Qué te está diciendo?"
+      ],
+      "se_dice": "",
+      "se_ve": "Pedro con la cabeza ladeada, como diciendo «¿en serio?».",
+      "se_mueve": "",
+      "a_mano": "Encuesta con dos opciones: «Que sí» y «Que no».",
+      "toca": {
+        "que": "encuesta",
+        "opciones": [
+          "Que sí",
+          "Que no"
+        ],
+        "x": 140,
+        "y": 1230,
+        "ancho": 800,
+        "alto": 270
+      },
+      "fuente": {
+        "que": "Vídeo «Te han mentido sobre cómo vender», 16 dic",
+        "url": "https://www.youtube.com/watch?v=YYwyR_pYYiY",
+        "minuto": "23:22",
+        "cita": "Si te dice un sí, sí, no significa un sí",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "fondo": "oscuro",
+        "plantilla": "frase",
+        "cuerpo": "medio",
+        "y": 930,
+        "foto": "marca:fotos/camara-duda.webp",
+        "recorte": [
+          0.29,
+          0,
+          0.434
+        ],
+        "franja": {
+          "y": 0,
+          "alto": 1400,
+          "funde": 640
+        }
+      }
+    },
+    {
+      "n": 2,
+      "tipo": "video",
+      "funcion": "La respuesta",
+      "se_lee": [],
+      "se_dice": "",
+      "se_ve": "Pedro hace de vendedor y de cliente a la vez.",
+      "se_mueve": "El vídeo original, con su voz.",
+      "a_mano": "",
+      "portada": 9.2,
+      "fuente": {
+        "que": "Vídeo «Te han mentido sobre cómo vender», 16 dic",
+        "url": "https://www.youtube.com/watch?v=YYwyR_pYYiY",
+        "minuto": "26:51",
+        "cita": "Y si me dices, «Sí, sí», eso es que no",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "y": 1230,
+        "tomas": [
+          {
+            "archivo": "../material/16dic-si-si.mp4",
+            "desde": 0.78,
+            "hasta": 2.28,
+            "x": 0.3,
+            "cara": null,
+            "tinta": "caja",
+            "dice": [
+              [
+                0.82,
+                "¿Vale? Cada pasito"
+              ]
+            ]
+          },
+          {
+            "archivo": "../material/16dic-si-si.mp4",
+            "desde": 2.28,
+            "hasta": 11.5,
+            "x": 0.5,
+            "cara": [
+              190,
+              250,
+              700,
+              870
+            ],
+            "dice": [
+              [
+                2.28,
+                "lo va teniendo claro."
+              ],
+              [
+                3.26,
+                "Oye, ¿te aseguras de que lo tiene?"
+              ],
+              [
+                4.44,
+                "¿Esto te quedó claro?"
+              ],
+              [
+                5.32,
+                "Sí, sí."
+              ],
+              [
+                6.38,
+                "Avanzamos al siguiente paso."
+              ],
+              [
+                7.68,
+                "No, volvemos atrás."
+              ],
+              [
+                9.0,
+                "Y si me dices «sí, sí»,"
+              ],
+              [
+                10.86,
+                "eso es que no."
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "estilo": "historias",
+  "version": 1
+}

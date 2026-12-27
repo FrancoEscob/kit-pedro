@@ -1,0 +1,6 @@
+<!-- La frase baja línea a línea y deja una copia en cada una, hasta llenar la pared -->
+<body class="claro grano"><h1 style="font-size:84px">{{1}}</h1><div class="tin" id="f"></div><template><i>{{eco}}</i></template>
+<img data-foto="picaro-imprenta" style="width:1840px;left:-394px;top:300px">
+<div class="pase" style="color:#FFFFFF" data-encima>{{2}} <svg width="104" height="48" viewBox="0 0 100 46" fill="none"><path d="M3 27C22 16 58 14 94 21M74 5C82 11 89 16 95 21C87 25 79 31 72 40" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<script>const q=$('template').content.firstElementChild.innerHTML,N=20;$('#f').innerHTML=Array.from({length:N},(_,i)=>`<div class="r" data-libre data-encima ${i?'data-adorno':''} style="top:${292+i*52}px">${q}</div>`).join('');
+const F=$$('.r');anima(t=>{const k=(N-1)*tr(t,.15,1.9);F.forEach((e,i)=>e.style.transform=`translateY(${(Math.min(i,k)-i)*52}px)`)},2.2)</script></body>

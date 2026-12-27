@@ -1,0 +1,17 @@
+{
+ "nombre": "Estudio con cursiva",
+ "estado": "a prueba",
+ "cuentas": [
+  "principal"
+ ],
+ "descripcion": "Pedro de frente a cámara en el estudio, a pantalla completa y con una sola cámara, con el texto blanco en el pecho. Cada tanto una palabra pasa a una cursiva grande con adornos, o a negrita. La cámara casi no se mueve. Para reflexiones, opiniones y anécdotas dichas casi enteras con la cámara de frente, con el pecho a la vista y ropa lisa. No sirve para pizarra, pasos, cifras, ni tramos con primer plano de lado.",
+ "programa": true,
+ "exige": {
+  "gancho": false,
+  "dibujos": false,
+  "altura": [
+   1170,
+   1520
+  ]
+ }
+}

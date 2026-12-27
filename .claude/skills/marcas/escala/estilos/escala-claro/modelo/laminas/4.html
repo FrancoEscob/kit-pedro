@@ -1,0 +1,5 @@
+<!-- Seis peldaños de 5.000 se ponen uno encima de otro -->
+<style>.k{position:absolute;left:72px;width:936px;height:120px;border-radius:12px;display:grid;place-items:center;font-weight:700;font-size:58px;letter-spacing:-.05em;color:#F7F7F7}</style>
+<h1>{{1}}</h1><div class="k" style="background:#0F1024">{{u}}</div><template></template><div class="p" style="top:1196px;font-weight:600;color:#0A0A0A;font-size:46px">{{antes}}</div>
+<script>const Q=$('.k');for(let i=1;i<6;i++){const c=Q.cloneNode(true);c.dataset.adorno='';c.querySelectorAll('[data-k]').forEach(x=>x.removeAttribute('data-k'));Q.after(c)}const K=$$('.k'),C=['#0F1024','#3D516C','#0F1024','#3D516C','#0F1024','#A6CAD6'];K.forEach((e,i)=>{e.style.background=C[i];e.style.zIndex=9-i;if(i>4)e.style.color='#0A0A0A'});
+anima(t=>K.forEach((e,i)=>{const k=i?tr(t,.2+i*.28,.5,E.bota):1;e.style.top=1040-i*128*1+'px';e.style.transform=`translateY(${(1-k)*(-700+i*60)}px)`;e.style.opacity=i&&t<.2+i*.28?0:1}),2.3)</script>

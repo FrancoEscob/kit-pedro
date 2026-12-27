@@ -1,0 +1,10 @@
+<!-- La luz pasa por cinco columnas y en la sexta se viene abajo todo lo que va detrás -->
+<style>#bg{left:0;top:0;width:1080px;height:1350px;background:radial-gradient(80% 50% at 20% 100%,rgba(61,81,108,.8),rgba(15,16,36,.55) 50%,rgba(10,10,10,0) 80%),#0A0A0A}
+.la{position:absolute;bottom:150px;width:77.8px;border-radius:14px 14px 0 0;background:linear-gradient(180deg,#F7F7F7,#A6CAD6 9%,#3D516C 62%,#0F1024);overflow:hidden}
+.la i{position:absolute;inset:0;background:linear-gradient(180deg,rgba(38,38,38,.4),#1A1A1A 30%,#1A1A1A)}.la u{position:absolute;left:0;right:0;top:0;height:3px;background:#F7F7F7}
+.nn{position:absolute;bottom:84px;width:77.8px;text-align:center;font-weight:600;font-size:42px;letter-spacing:-.04em;line-height:1}</style>
+<div class="a" id="bg"></div><h1 style="font-size:96px">{{1}}</h1><p class="p" style="top:310px;width:800px;font-size:43px">{{2}}</p><div id="e"></div>
+<div class="nn">{{n1}}</div><div class="nn">{{n2}}</div><div class="nn">{{n3}}</div><div class="nn">{{n4}}</div><div class="nn">{{n5}}</div><div class="nn">{{n6}}</div><div class="nn">{{n7}}</div><div class="nn">{{n8}}</div><div class="nn">{{n9}}</div><div class="nn">{{n10}}</div><div class="nn">{{n11}}</div>
+<script>$('#e').innerHTML=Array.from({length:11},(_,i)=>`<div class="la" style="left:${72+i*85.8}px"><i></i><u></u></div>`).join('');const C=$$('.la'),N=$$('.nn'),H=700,Q=[1,1,1,1,1,.42,.15,.11,.08,.05,.03];N.forEach((e,i)=>e.style.left=72+i*85.8+'px');
+anima(t=>C.forEach((e,i)=>{const a=.15+i*.2,s1=i<5?Math.sin(Math.PI*s(t,a,.4)):0,k=i<5?0:tr(t,1.2+(i-5)*.09,.75,E.bota);e.style.height=H*mix(1,Q[i],k)+26*s1+'px';e.firstChild.style.opacity=i<5?0:Math.min(1,k*1.2);e.lastChild.style.opacity=i<5?1:1-k;
+N[i].style.color=i===5&&k>.5?'#0A0A0A':i>5&&k>.5?'#818687':'#F7F7F7';N[i].style.background=i===5&&k>.5?'#A6CAD6':'none';N[i].style.borderRadius='16px';N[i].style.padding='8px 0';N[i].style.bottom='76px'}),2.6)</script>

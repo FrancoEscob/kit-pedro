@@ -1,0 +1,161 @@
+{
+  "cuenta": "secundaria",
+  "red": "instagram",
+  "formato": "carrusel_texto",
+  "estilo": "base",
+  "portada": "frase-enorme",
+  "idea": "La prueba social se cuenta cuando el cliente te da pie, no como un bloque de testimonios",
+  "para_que": "Que quien vende por llamada cuente casos de otros clientes en el momento en que vienen a cuento",
+  "se_parece_a": "Nada en la lista de publicados que llegó",
+  "publica": null,
+  "cierre": {
+    "pide": "Guardarlo y apuntar tres clientes",
+    "entrega": "",
+    "no_promete": "Solo pide guardarlo",
+    "confirmado_por": "",
+    "vence": ""
+  },
+  "fotos": [],
+  "pie": "Nadie se sienta en una terraza vacía. Tampoco quiere ser el primero en comprarte a ti.\n\nCuéntale de otro que se le parecía, pero cuando él te dé pie. Si sueltas los testimonios todos juntos al final de la llamada, ya no le hablas a él.\n\nSale de mi vídeo sobre los cuatro tipos de cliente. Está en mi canal.",
+  "partes": [
+    {
+      "n": 1,
+      "funcion": "gancho",
+      "se_lee": [
+        "Toda la tribu\nempieza\na correr.",
+        "¿Qué haces tú?"
+      ],
+      "vivo": "toda la tribu",
+      "composicion": "frase que llena",
+      "se_ve": "Solo la frase",
+      "fuente": {
+        "que": "Pedro, YouTube YYwyR_pYYiY (16 dic 2026): «Si tú estabas en La Sabana», «toda la tribu empezaban a correr de izquierda a derecha. ¿Tú qué hacías en ese momento?»",
+        "minuto": "17:22 a 17:47",
+        "permiso": "publico"
+      }
+    },
+    {
+      "n": 2,
+      "funcion": "la respuesta",
+      "se_lee": [
+        "Corres.",
+        "No paras a la gente a preguntar si viene un león o si hay un incendio. Haces lo que hace\nel resto del grupo."
+      ],
+      "vivo": "el resto del grupo",
+      "composicion": "una palabra",
+      "se_ve": "Una sola palabra enorme",
+      "fuente": {
+        "que": "Pedro, YouTube YYwyR_pYYiY (16 dic 2026): «Un león, un tigre», «¿Hay un incendio?», «no parabas a preguntar, simplemente corrías en función de lo que hacía el resto del grupo»",
+        "minuto": "17:47 a 18:05",
+        "permiso": "publico"
+      }
+    },
+    {
+      "n": 3,
+      "funcion": "el concepto",
+      "se_lee": [
+        "prueba social",
+        "Mirar qué hacen los demás\nantes de decidir."
+      ],
+      "rotulos": {
+        "a": "Por eso no te sientas\nen una terraza vacía.",
+        "b": "Por eso lees las opiniones\nantes de alquilar un Airbnb."
+      },
+      "vivo": "antes de alquilar un Airbnb",
+      "composicion": "entrada de diccionario",
+      "se_ve": "El término y dos escenas",
+      "fuente": {
+        "que": "Pedro, YouTube YYwyR_pYYiY (16 dic 2026): «La prueba social es ver lo que hacen los demás», «nunca entramos o nos sentamos en una terraza que está vacía», «¿por qué miramos tanto los reviews antes de alquilar un Airbnb?»",
+        "minuto": "17:00 a 17:22",
+        "permiso": "publico"
+      }
+    },
+    {
+      "n": 4,
+      "funcion": "el error",
+      "se_lee": [
+        "Y en la llamada\nla sueltas *así:*",
+        "\"Bueno, y ahora voy a enseñarte testimonios\".",
+        "Eso ya suena a anuncio."
+      ],
+      "vivo": "y ahora voy a enseñarte testimonios",
+      "composicion": "cita grande",
+      "se_ve": "La frase que no hay que decir",
+      "fuente": {
+        "que": "Pedro, YouTube YYwyR_pYYiY (16 dic 2026): «no llegar a una parte de la llamada y decir: \"Bueno, y ahora voy a enseñarte testimonios y prueba social\"»",
+        "minuto": "18:20 a 18:30",
+        "permiso": "publico"
+      }
+    },
+    {
+      "n": 5,
+      "funcion": "cómo se hace",
+      "se_lee": [
+        "Espera a que\n*te dé pie.*"
+      ],
+      "rotulos": {
+        "el": "Él",
+        "e1": "Los sábados\nsalgo con el barco.",
+        "tu": "Tú",
+        "t1": "Ah, que sacas barco. Me recuerdas a un cliente que tuvimos el otro día."
+      },
+      "vivo": "me recuerdas a un cliente",
+      "composicion": "diálogo",
+      "se_ve": "Lo que dice él y lo que contestas tú",
+      "fuente": {
+        "que": "Pedro, YouTube YYwyR_pYYiY (16 dic 2026): «sacas barco, me recuerdas a un cliente que tuvimos el otro día». La primera frase es nuestra, para que se entienda",
+        "minuto": "18:30 a 18:39",
+        "permiso": "publico"
+      }
+    },
+    {
+      "n": 6,
+      "funcion": "para copiar",
+      "se_lee": [
+        "Escucha algo suyo\ny acuérdate *de alguien.*"
+      ],
+      "rotulos": {
+        "o1": "Dentista",
+        "a1": "\"Me dan pánico las agujas\".",
+        "b1": "Ayer vino una igual que tú. Te cuento cómo lo hicimos.",
+        "o2": "Asesoría",
+        "a2": "\"Somos 4 hermanos\".",
+        "b2": "Llevo a otros 3 hermanos. Al principio no se ponían de acuerdo.",
+        "o3": "Gimnasio",
+        "a3": "\"Salgo de trabajar a las 9\".",
+        "b3": "A esa hora entrena un grupo que sale de la oficina como tú.",
+        "ojo": "Y que sea verdad."
+      },
+      "composicion": "tabla",
+      "se_ve": "Tres negocios, tres respuestas",
+      "fuente": {
+        "nuestro": "Tres ejemplos nuestros de la misma idea en otros negocios",
+        "que": "",
+        "minuto": "",
+        "permiso": ""
+      }
+    },
+    {
+      "n": 7,
+      "funcion": "cierre",
+      "se_lee": [
+        "Apunta 3 clientes\nque le contarías\n*a uno nuevo.*",
+        "Guárdalo y míralo antes de tu próxima llamada."
+      ],
+      "rotulos": {
+        "n1": "1",
+        "n2": "2",
+        "n3": "3"
+      },
+      "composicion": "lista por rellenar",
+      "se_ve": "Tres renglones para apuntar",
+      "fuente": {
+        "nuestro": "El cierre. No promete nada",
+        "que": "",
+        "minuto": "",
+        "permiso": ""
+      }
+    }
+  ],
+  "version": 1
+}

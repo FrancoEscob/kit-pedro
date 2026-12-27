@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estilos de Pedro y Escala</title>
+<style>
+@font-face{font-family:Texto;font-weight:500;src:url(recursos/letras/InterMedium.ttf)}
+@font-face{font-family:Texto;font-weight:700;src:url(recursos/letras/InterBold.ttf)}
+:root{--fondo:#f3f2ee;--carta:#fff;--tinta:#161614;--suave:#5d5c57;--linea:#dcdad3;--uso:#1c7a48;--prueba:#a86108;--falta:#75746e}
+*{box-sizing:border-box;margin:0}
+body{background:var(--fondo);color:var(--tinta);font:500 16px/1.5 Texto,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:1280px;margin:0 auto;padding:56px 24px 72px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.035em}
+.intro{max-width:62ch;margin-top:14px;color:var(--suave)}
+.filtros{display:flex;flex-wrap:wrap;gap:12px 28px;margin:32px 0 8px;padding:14px 0;position:sticky;top:0;background:var(--fondo);z-index:5;border-bottom:1px solid var(--linea)}
+.filtros fieldset{border:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.filtros legend{float:left;margin-right:8px;color:var(--suave);font-size:14px}
+.filtros label{cursor:pointer}
+.filtros input{position:absolute;opacity:0;pointer-events:none}
+.filtros span{display:block;padding:7px 12px;border-radius:8px;font-size:15px}
+.filtros label:hover span{background:#e8e6df}
+.filtros input:checked+span{background:var(--tinta);color:#fff}
+.filtros input:focus-visible+span,button:focus-visible,summary:focus-visible{outline:2px solid #2458d3;outline-offset:2px}
+h2{font-size:24px;letter-spacing:-.02em;margin:40px 0 4px}
+.nota{color:var(--suave);max-width:70ch}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:36px 28px;margin-top:20px;align-items:start}
+.carta{display:flex;flex-direction:column}
+.muestra{position:relative;display:block;width:100%;padding:0;border:0;border-radius:12px;overflow:hidden;background:#0c0c0c;cursor:pointer;aspect-ratio:9/16;font:inherit;color:inherit}
+.carruseles .muestra{aspect-ratio:4/5}
+.muestra img,.muestra video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.puntos{position:absolute;left:0;right:0;bottom:10px;display:flex;gap:5px;justify-content:center}
+.puntos i{width:6px;height:6px;border-radius:50%;background:#fff;opacity:.45;box-shadow:0 0 3px #0008}
+.puntos i.va{opacity:1}
+.dibujo{position:absolute;inset:0;display:grid;place-items:center;background:#e4e2db;color:var(--suave);padding:20px;text-align:center}
+.dibujo div{border:2px solid #a7a59c;border-radius:6px;width:76%;aspect-ratio:16/9;display:grid;place-items:center;font-size:14px;line-height:1.3}
+.dibujo .solo{border:0;aspect-ratio:auto;width:auto}
+h3{font-size:18px;letter-spacing:-.01em;margin-top:14px;line-height:1.25}
+.datos{font-size:14px;color:var(--suave);margin-top:4px}
+.datos b{font-weight:700}
+.uso{color:var(--uso)}.prueba{color:var(--prueba)}.falta{color:var(--falta)}
+.para{font-size:15px;margin-top:8px}
+.pide{margin-top:12px;display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.4;background:var(--carta);border:1px solid var(--linea);border-radius:8px;padding:10px 12px}
+.pide q{flex:1;quotes:"«" "»"}
+.pide button{font:inherit;font-size:13px;border:0;background:none;color:#2458d3;cursor:pointer;padding:0;white-space:nowrap}
+.vacio{padding:60px 0;color:var(--suave)}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--linea);color:var(--suave);font-size:15px;max-width:78ch}
+footer p+p{margin-top:10px}
+dialog{border:0;border-radius:16px;padding:0;max-width:min(940px,94vw);max-height:92vh;background:var(--carta);color:inherit;margin:auto}
+dialog::backdrop{background:#000a}
+.grande{display:grid;grid-template-columns:auto minmax(280px,1fr)}
+.pantalla{background:#0c0c0c;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.pantalla img,.pantalla video{display:block;height:min(78vh,760px);width:auto;max-width:100%;object-fit:contain}
+.pasa{display:flex;gap:10px;align-items:center;color:#fff;padding:10px;font-size:14px}
+.pasa button{font:inherit;color:#fff;background:#ffffff24;border:0;border-radius:8px;padding:8px 14px;cursor:pointer}
+.pasa button:disabled{opacity:.35;cursor:default}
+.texto{padding:28px;overflow:auto;max-height:86vh}
+.texto h3{font-size:24px;margin:0 36px 0 0}
+.texto dl{margin-top:16px}.texto dt{color:var(--suave);font-size:14px;margin-top:14px}
+.cerrar{position:absolute;right:14px;top:14px;border:0;background:#eeece6;width:36px;height:36px;border-radius:50%;font-size:20px;line-height:1;cursor:pointer;z-index:2;color:var(--tinta)}
+@media(max-width:760px){main{padding:32px 16px 56px}.filtros{position:static}.rejilla{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:28px 14px}.grande{grid-template-columns:1fr}.pantalla img,.pantalla video{height:56vh}.texto{padding:20px;max-height:none}dialog{overflow:auto}.pide{flex-direction:column}}
+</style>
+</head>
+<body>
+<main>
+<h1>Estilos de Pedro y Escala</h1>
+<p class="intro">Elige uno, copia la frase y pégala en Claude Code con tu vídeo. Toca una muestra para verla en grande, con sonido si lo tiene. Todo se abre desde esta carpeta, sin internet.</p>
+<form class="filtros" id="filtros">
+  <fieldset><legend>Qué</legend><label><input type="radio" name="formato" value="" checked><span>Todo</span></label><label><input type="radio" name="formato" value="reels"><span>Reels</span></label><label><input type="radio" name="formato" value="carruseles"><span>Carruseles</span></label><label><input type="radio" name="formato" value="historias"><span>Historias</span></label></fieldset>
+  <fieldset><legend>Cuenta</legend><label><input type="radio" name="cuenta" value="" checked><span>Todas</span></label><label><input type="radio" name="cuenta" value="Secundaria"><span>Secundaria</span></label><label><input type="radio" name="cuenta" value="Principal"><span>Principal</span></label><label><input type="radio" name="cuenta" value="Escala"><span>Escala</span></label></fieldset>
+  <fieldset><legend>Cómo está</legend><label><input type="radio" name="estado" value="" checked><span>Todos</span></label><label><input type="radio" name="estado" value="En uso"><span>En uso</span></label><label><input type="radio" name="estado" value="A prueba"><span>A prueba</span></label><label><input type="radio" name="estado" value="Sin grabación real"><span>Sin grabación real</span></label></fieldset>
+</form>
+<div id="lista"></div>
+<footer>
+<p><b>En uso:</b> ya se trabaja con él. <b>A prueba:</b> está hecho y probado con material de Pedro, y falta que el equipo le dé el visto bueno. <b>Sin grabación real:</b> está escrito cómo tiene que ser, pero nadie lo ha hecho todavía con un vídeo de verdad.</p>
+<p>Secundaria es @pedrobuerbaum.business y Principal, @pedrobuerbaum. Las muestras son para ver el estilo: ninguna está aprobada para publicarse.</p>
+<p>Retirados, que ya no se usan ni vienen en el kit: Estudio con dibujos (lo sustituye Palabra dorada detrás), Revista y Pulverizador. Para vídeos que no son de Pedro hay otros cien estilos en <a href="estilos/galeria.html">su propia galería</a>, que aparece al instalar el kit.</p>
+</footer>
+</main>
+<dialog id="ficha" aria-labelledby="ficha-nombre"></dialog>
+<script>
+const S = "Secundaria", P = "Principal", E = "Escala", USO = "En uso", PRUEBA = "A prueba", REAL = "Sin grabación real";
+const n = (cuantas, videos) => Array.from({ length: cuantas }, (_, i) => ({ de: String(i + 1).padStart(2, "0"), mueve: videos === true || (videos ?? []).includes(i + 1) }));
+const ESTILOS = {
+  reels: [
+    { id: "pulso", nombre: "Pulso", estado: USO, cuentas: [S], para: "Tramos que se entienden solos: con mucho gesto, en primer plano o escribiendo en la pizarra.", ve: "Pedro a pantalla completa y un subtítulo blanco que se enciende con la voz. En la pizarra, lo que escribe él, en grande.", no: "Anécdotas sin estructura.", pide: "Edita este vídeo con el estilo Pulso", ojo: "Se monta a mano: tarda más que los demás." },
+    { id: "clipping", nombre: "Título fijo y vídeo en medio", estado: PRUEBA, cuentas: [S], para: "Casi cualquier idea que quepa en un título de dos líneas. Es el más rápido.", ve: "Fondo casi negro, título fijo arriba con lo importante en amarillo, el vídeo horizontal en medio y el subtítulo debajo.", no: "Cuando hay que leer la pizarra, o si la pieza tiene que verse muy cuidada.", pide: "Saca tres reels de este vídeo con el estilo de título fijo" },
+    { id: "palabra-dorada", nombre: "Palabra dorada detrás", estado: PRUEBA, cuentas: [S], para: "Una idea que se dice en una frase y se remata con una palabra.", ve: "Plano medio, subtítulo pequeño en el pecho y dos o tres palabras doradas que suben por detrás de su cabeza.", no: "Primeros planos, pizarra, cifras o pasos.", pide: "Edita este vídeo con la palabra dorada detrás" },
+    { id: "tarjeta-vertical", nombre: "Tarjeta vertical sobre negro", estado: PRUEBA, cuentas: [S], para: "Una opinión a cámara con una frase para recordar y algo que se niega.", ve: "Marco vertical redondeado, palabras que crecen, tarjetas blancas donde una frase se escribe sola y planos de apoyo en blanco y negro.", no: "Pizarra, pasos o cifras.", pide: "Edita este vídeo con la tarjeta vertical", ojo: "Los planos de apoyo no vienen en el kit: Claude te dice de dónde bajarlos gratis." },
+    { id: "remate-en-negro", nombre: "Remate en negro", estado: PRUEBA, cuentas: [S], para: "Una frase seria que se cierra sola en 8 a 14 segundos, con una pausa antes del final.", ve: "Blanco y negro, una palabra cada vez y el remate en silencio.", no: "Pasos, listas, humor o fondos claros.", pide: "Hazme un remate en negro con esta frase" },
+    { id: "estudio-cursiva", nombre: "Estudio con cursiva", estado: PRUEBA, cuentas: [P], para: "Una reflexión mirando a cámara, dicha casi entera.", ve: "Una sola cámara, texto blanco en el pecho y, de vez en cuando, una palabra en cursiva grande.", no: "Pizarra, pasos, cifras o planos de lado.", pide: "Edita este vídeo con el estilo estudio con cursiva" },
+    { id: "tarjeta-sobre-negro", nombre: "Tarjeta sobre negro", estado: PRUEBA, cuentas: [P], para: "Una reflexión de un tirón que acaba en una conclusión, con un lado del plano libre.", ve: "Marco horizontal sobre negro, sin ningún corte. En la última frase la imagen se oscurece y el texto pasa a rojo.", no: "Tramos que haya que recortar, pizarra o primeros planos.", pide: "Edita este vídeo con el estilo tarjeta sobre negro" },
+    { id: "mentoria", nombre: "Mentoría tapada", estado: REAL, cuentas: [S], para: "Una mentoría real: Pedro enseñando arriba y el alumno pixelado abajo.", ve: "Dos vídeos del mismo momento, uno encima del otro.", no: "Un podcast, una entrevista o Pedro solo.", pide: "", ojo: "Todavía no se puede hacer con el kit: falta el programa que tapa al alumno. Hacen falta los dos vídeos a la vez, el permiso escrito del alumno y el sí de Pedro." },
+  ],
+  carruseles: [
+    { id: "base", nombre: "Base", estado: USO, cuentas: [S, P, E], laminas: n(7), para: "Fotos, frases, listas, tablas o mensajes. Es el de partida.", ve: "Quieto. Negro, perla y azul claro, con una palabra en cursiva.", pide: "Hazme un carrusel quieto con este vídeo" },
+    { id: "mirada", nombre: "Mirada", estado: USO, cuentas: [S], laminas: n(2, true), para: "Una sola frase fuerte, o una cifra que da que pensar.", ve: "Las líneas de un grabado engordan hasta que aparece la imagen.", pide: "Hazme un carrusel con el estilo Mirada" },
+    { id: "casquillo", nombre: "Casquillo", estado: USO, cuentas: [S], laminas: n(5, true), para: "Un precio o una comparación que se entiende con un objeto de verdad.", ve: "Pared azul y objetos en 3D a los que les pasa lo que dice el titular.", ojo: "Uno de cada diez, como mucho.", pide: "Hazme un carrusel con el estilo Casquillo" },
+    { id: "eco", nombre: "Eco", estado: USO, cuentas: [S], laminas: n(3, true), para: "Algo que se repite: la misma pregunta, la misma excusa.", ve: "Cartel a dos tintas y una frase que llena la pared.", pide: "Hazme un carrusel con el estilo Eco" },
+    { id: "retrato", nombre: "Retrato", estado: USO, cuentas: [S], laminas: n(2, true), para: "Algo que Pedro enseña y está a la vista de todos: una herramienta, un anuncio.", ve: "Su foto en color y las piezas que salen de detrás de él.", pide: "Hazme un carrusel con el estilo Retrato" },
+    { id: "rotulador", nombre: "Rotulador", estado: PRUEBA, cuentas: [S], laminas: n(5, true), para: "Una cuenta o un método que Pedro explica en la pizarra.", ve: "Su letra, su papel marrón y el rojo: su mano escribe y el dibujo hace la cuenta a la vez.", pide: "Hazme un carrusel con el estilo Rotulador" },
+    { id: "escala-oscuro", nombre: "Escala oscuro", estado: PRUEBA, cuentas: [E, S], laminas: n(9, true), para: "Un sistema, un proceso o una tabla de números.", ve: "Cristal sobre negro: algo recorre el sistema y se ve dónde cambia.", pide: "Hazme un carrusel de Escala con este vídeo, en oscuro" },
+    { id: "escala-claro", nombre: "Escala claro", estado: PRUEBA, cuentas: [E, S], laminas: n(5, true), para: "Un camino por pasos: cuántos entran, dónde se caen y qué cambia si arreglas uno.", ve: "Una escalera sobre fondo claro.", pide: "Hazme un carrusel de Escala con este vídeo, en claro" },
+    { id: "sobrio", nombre: "Sobrio", estado: PRUEBA, cuentas: [P], laminas: n(4), para: "Una reflexión de Pedro, sin dibujo ni cuenta.", ve: "Una foto horizontal, letra pequeña y mucho aire. Quieto.", pide: "Hazme un carrusel sobrio para la principal" },
+  ],
+  historias: [
+    { id: "secundaria", nombre: "Historias de la secundaria", estado: PRUEBA, cuentas: [S], laminas: n(4, [1, 3]), para: "Una secuencia por día que cuenta una sola idea.", ve: "Cortes de Pedro con subtítulo, su papel marrón y algo que tocar.", pide: "Hazme las historias de esta semana para la secundaria" },
+    { id: "escala", nombre: "Historias de Escala", estado: PRUEBA, cuentas: [E], laminas: n(4, [2, 3]), para: "Un número del negocio, qué mide y qué hacer con él.", ve: "El cristal de Escala, un corte de Pedro y un sistema dibujado.", pide: "Hazme una historia de Escala para mañana" },
+    { id: "principal", nombre: "Historias de la principal", estado: REAL, cuentas: [P], para: "Lo que Pedro graba ese día con el móvil: una decisión, un momento.", ve: "Su foto o su vídeo a pantalla completa y una frase pequeña.", pide: "Pedro ha mandado esto para la principal, prepáralo como historia" , ojo: "Hay reglas escritas, pero ninguna muestra." },
+  ],
+};
+const TITULOS = { reels: ["Reels", ""], carruseles: ["Carruseles", "Pasan solos. Los que se mueven, se mueven también aquí."], historias: ["Historias", ""] };
+const el = (html) => { const t = document.createElement("template"); t.innerHTML = html.trim(); return t.content.firstElementChild; };
+const quieto = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const partes = (e, f) => f === "reels" ? (e.id === "mentoria" ? [] : [{ de: "", mueve: true }]) : e.laminas ?? [];
+const ruta = (f, e, p, ext) => `galeria/${f}/${e.id}${p.de && "-" + p.de}.${ext}`;
+const clase = { [USO]: "uso", [PRUEBA]: "prueba", [REAL]: "falta" };
+const esquema = (e) => e.id === "mentoria" ? `<span class="dibujo"><div>Pedro, enseñando</div><div>El alumno, tapado</div></span>` : `<span class="dibujo"><div class="solo">Todavía sin muestra</div></span>`;
+
+/** Una muestra que pasa sola mientras se ve. Un solo <video> por carta: abrir 60 a la vez congela el ordenador. */
+function muestra(caja, f, e, conSonido) {
+  const ps = partes(e, f); let i = 0, reloj, va = false;
+  const pon = () => {
+    clearTimeout(reloj); caja.querySelectorAll("img,video").forEach((x) => { x.pause?.(); x.remove(); });
+    const p = ps[i], mueve = p.mueve && va && (!quieto || conSonido), x = document.createElement(mueve ? "video" : "img");
+    if (mueve) { const suena = conSonido && f !== "carruseles"; x.muted = !suena; x.playsInline = true; x.poster = ruta(f, e, p, "jpg"); x.controls = suena; x.loop = ps.length === 1 || !!conSonido; x.onended = () => sigue(700); }
+    x.src = ruta(f, e, p, mueve ? "mp4" : "jpg"); x.alt = `${e.nombre}${ps.length > 1 ? `, ${i + 1} de ${ps.length}` : ""}`;
+    caja.prepend(x); if (mueve) x.play().catch(() => {});
+    caja.querySelectorAll(".puntos i").forEach((y, k) => y.classList.toggle("va", k === i));
+    if (va && !mueve && ps.length > 1 && !quieto && !conSonido) sigue(2600);
+  };
+  const sigue = (ms) => { if (ps.length > 1 && !conSonido) reloj = setTimeout(() => { i = (i + 1) % ps.length; pon(); }, ms); };
+  return { anda() { if (!va) { va = true; pon(); } }, para() { va = false; pon(); }, ve(k) { i = Math.max(0, Math.min(ps.length - 1, k)); va = true; pon(); return i; }, cuantas: ps.length };
+}
+const vigila = new IntersectionObserver((xs) => xs.forEach((x) => x.isIntersecting ? x.target.muestra.anda() : x.target.muestra.para()), { threshold: .35 });
+
+const pide = (e) => e.pide ? `<div class="pide"><q>${e.pide}</q><button type="button" data-copia="${e.pide}">Copiar</button></div>` : "";
+const datos = (e) => `<p class="datos"><b class="${clase[e.estado]}">${e.estado}</b> · ${e.cuentas.join(", ")}</p>`;
+function pinta() {
+  const q = new FormData(document.getElementById("filtros")), lista = document.getElementById("lista");
+  vigila.disconnect(); lista.replaceChildren();
+  for (const [f, es] of Object.entries(ESTILOS)) {
+    if (q.get("formato") && q.get("formato") !== f) continue;
+    const van = es.filter((e) => (!q.get("cuenta") || e.cuentas.includes(q.get("cuenta"))) && (!q.get("estado") || e.estado === q.get("estado")));
+    if (!van.length) continue;
+    const s = el(`<section class="${f}"><h2>${TITULOS[f][0]}</h2><p class="nota">${TITULOS[f][1]}</p><div class="rejilla"></div></section>`);
+    for (const e of van) {
+      const c = el(`<article class="carta"><button class="muestra" type="button" aria-label="Ver ${e.nombre} en grande"></button><h3>${e.nombre}</h3>${datos(e)}<p class="para">${e.para}</p>${pide(e)}</article>`), m = c.querySelector(".muestra"), ps = partes(e, f);
+      if (ps.length) { if (ps.length > 1) m.append(el(`<span class="puntos">${"<i></i>".repeat(ps.length)}</span>`)); m.muestra = muestra(m, f, e); m.muestra.para(); vigila.observe(m); }
+      else m.innerHTML = esquema(e);
+      m.onclick = () => abre(f, e);
+      s.querySelector(".rejilla").append(c);
+    }
+    lista.append(s);
+  }
+  if (!lista.children.length) lista.append(el(`<p class="vacio">No hay ninguno así. Quita algún filtro.</p>`));
+}
+const ficha = document.getElementById("ficha");
+function abre(f, e) {
+  const linea = (t, v) => v ? `<dt>${t}</dt><dd>${v}</dd>` : "";
+  ficha.innerHTML = `<button class="cerrar" type="button" aria-label="Cerrar">×</button><div class="grande"><div class="pantalla"><div class="caja"></div></div><div class="texto"><h3 id="ficha-nombre">${e.nombre}</h3>${datos(e)}<dl>${linea("Para qué", e.para)}${linea("Cómo se ve", e.ve)}${linea("Cuándo no", e.no)}${linea("Ten en cuenta", e.ojo)}</dl>${pide(e)}</div></div>`;
+  const pantalla = ficha.querySelector(".pantalla"), caja = ficha.querySelector(".caja"), ps = partes(e, f);
+  if (ps.length) {
+    const m = muestra(caja, f, e, true); let k = m.ve(0);
+    if (ps.length > 1) {
+      const b = el(`<div class="pasa"><button type="button">Anterior</button><span></span><button type="button">Siguiente</button></div>`), [a, z] = b.querySelectorAll("button");
+      const di = () => { b.querySelector("span").textContent = `${k + 1} de ${ps.length}`; a.disabled = !k; z.disabled = k === ps.length - 1; };
+      a.onclick = () => { k = m.ve(k - 1); di(); }; z.onclick = () => { k = m.ve(k + 1); di(); }; di(); pantalla.append(b);
+      ficha.onkeydown = (t) => { if (t.key === "ArrowRight") z.click(); if (t.key === "ArrowLeft") a.click(); };
+    } else ficha.onkeydown = null;
+  } else { pantalla.style.cssText = "min-width:300px;min-height:420px"; pantalla.innerHTML = esquema(e); }
+  ficha.showModal();
+}
+ficha.addEventListener("click", (t) => { if (t.target === ficha || t.target.closest(".cerrar")) ficha.close(); });
+ficha.addEventListener("close", () => ficha.replaceChildren());
+document.addEventListener("click", async (t) => {
+  const b = t.target.closest("[data-copia]"); if (!b) return;
+  try { await navigator.clipboard.writeText(b.dataset.copia); }
+  catch { const a = document.createElement("textarea"); a.value = b.dataset.copia; b.after(a); a.select(); document.execCommand("copy"); a.remove(); }
+  b.textContent = "Copiado"; setTimeout(() => (b.textContent = "Copiar"), 1600);
+});
+document.getElementById("filtros").addEventListener("change", pinta);
+pinta();
+</script>
+</body>
+</html>

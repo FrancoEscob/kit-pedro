@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es" id="guias">
+<head>
+<meta charset="utf-8">
+<title>Plantilla de carrusel</title>
+<!--
+  Base neutra. Cópiala a la carpeta del estilo como plantilla.html y cámbiale TODO lo de :root y las clases
+  para que sea el estilo que sacaste. Una lámina = un <section class="lamina">.
+  Los textos y el logo van aquí, en HTML: así la letra es siempre la de la marca y se corrige una palabra sin rehacer nada.
+  Las imágenes (fotos, fondos, ilustraciones) van como archivos en recursos/.
+  Cualquier imagen se lleva al tamaño de la lámina con: node herramientas/carruseles/encajar.mjs
+  Exporta con: node herramientas/carruseles/laminas.mjs RUTA/plantilla.html
+  Abre el archivo en un navegador con #guias al final para ver el margen y lo que tapa Instagram.
+-->
+<style>
+/* Letras: guarda los archivos en recursos/, cárgalos desde ahí y pon su nombre en --letra-titular y --letra-cuerpo. Nada de internet. */
+/* @font-face { font-family: "Titular"; src: url(recursos/titular.woff2); } */
+
+:root {
+  /* Siempre igual: lo que identifica al estilo. Valores en px de una lámina de 1080 de ancho. */
+  --fondo: #f4f1ea;
+  --tinta: #14181a;
+  --acento: #1d5c4a;
+  --letra-titular: serif;
+  --letra-cuerpo: sans-serif;
+  --titular: 92px;      /* portada */
+  --titulo: 64px;       /* interiores */
+  --cuerpo: 36px;       /* nunca menos de 30 */
+  --pie: 24px;          /* fuente de un dato, «Render ilustrativo». Nunca menos de 24 */
+  --margen: 72px;       /* nada que haya que leer queda más cerca del borde */
+  --alto: 1350px;       /* 1440px si la marca publica en 3:4. Mira el tamaño de sus piezas recientes */
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: #2a2a2a; display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 24px; }
+
+.lamina {
+  width: 1080px; height: var(--alto); position: relative; overflow: hidden; flex: none;
+  background: var(--fondo); color: var(--tinta);
+  font: 400 var(--cuerpo)/1.35 var(--letra-cuerpo);
+  padding: var(--margen);
+  display: flex; flex-direction: column;
+  -webkit-font-smoothing: antialiased; text-wrap: pretty;
+}
+.lamina h1 { font: 400 var(--titular)/1.02 var(--letra-titular); text-wrap: balance; }
+.lamina h2 { font: 400 var(--titulo)/1.05 var(--letra-titular); text-wrap: balance; }
+.lamina p + p { margin-top: .6em; }
+.pie { font-size: var(--pie); opacity: .75; }
+
+/* Imagen a sangre, detrás del texto. */
+/* Un texto que es parte de una imagen (el rótulo de un cuaderno dibujado) va en una caja con data-imagen: la herramienta no lo mide ni lo cuenta. */
+.fondo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+.lamina > :not(.fondo) { position: relative; z-index: 1; }
+/* Oscurece solo detrás del texto, sin borde visible. Cambia la dirección según dónde vaya el texto. */
+.velo::before { content: ""; position: absolute; inset: 0; z-index: 0; background: linear-gradient(to top, #000a 0%, #0000 55%); }
+.velo > .fondo { z-index: -1; }
+
+/* Texto en tiras: un fondo de color que sigue cada renglón, para leer sobre una foto sin oscurecerla.
+   Uso: <h2><span class="tira"><span>Texto del titular</span></span></h2>. El <span> de adentro evita que el fondo de un renglón tape al de arriba.
+   Ajusta el alto y la posición del fondo a la letra del estilo hasta que no corte tildes ni descendentes. */
+.tira { -webkit-box-decoration-break: clone; box-decoration-break: clone; padding: 0 .15em; color: var(--fondo);
+  background: linear-gradient(var(--tinta), var(--tinta)) no-repeat 0 .06em / 100% 1em; }
+.tira > span { position: relative; }
+
+/* Logo: el archivo original de la marca, nunca redibujado ni generado. */
+.logo { height: 44px; width: auto; align-self: flex-start; }
+
+.lamina .abajo { margin-top: auto; }
+
+/* Guías: #guias al final de la dirección. No se exportan. */
+:target .lamina::before {
+  content: ""; position: absolute; inset: var(--margen); z-index: 9; pointer-events: none;
+  outline: 2px dashed #ff3b6b; outline-offset: -1px;
+}
+/* La grilla del perfil recorta la portada a 3:4: se pierden 34 px por lado. Arriba a la derecha, en todas las láminas, va el contador «1/7». */
+:target .lamina::after {
+  content: "1/7"; position: absolute; top: 28px; right: 28px; z-index: 9; padding: 8px 18px; border-radius: 99px;
+  background: #000a; color: #fff; font: 600 26px/1.2 Arial, sans-serif;
+}
+</style>
+</head>
+<body>
+
+<!-- PORTADA: da un motivo para deslizar. Di aquí qué hace la portada de ESTE estilo. -->
+<section class="lamina" data-papel="portada">
+  <!-- Cambia este hueco por <img class="logo" src="recursos/logo.svg" alt=""> con el archivo de la marca. -->
+  <svg class="logo" viewBox="0 0 220 44"><rect x="1" y="1" width="218" height="42" rx="6" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="6 5"/><text x="110" y="29" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#888">LOGO DE LA MARCA</text></svg>
+  <div class="abajo">
+    <h1>El titular de la portada, en pocas palabras</h1>
+    <p style="margin-top:28px">La bajada, si el estilo la lleva.</p>
+  </div>
+</section>
+
+<!-- INTERIOR: una idea por lámina. La segunda ya aporta algo leída sola. -->
+<section class="lamina" data-papel="interior">
+  <h2>Título de la idea</h2>
+  <p style="margin-top:36px">El texto que la explica, que se lea en un teléfono sin ampliar. Si no cabe, parte la lámina.</p>
+  <p class="pie abajo" data-pie>Fuente: de dónde sale el dato.</p>
+  <!-- Apagado. Solo si la persona o las reglas de la marca lo piden: <p class="pie" data-pie>Imagen ilustrativa</p> -->
+</section>
+
+<!-- CIERRE: cierra la promesa de la portada y pide una sola cosa. -->
+<section class="lamina" data-papel="cierre">
+  <div class="abajo">
+    <h2>La frase que cierra</h2>
+    <p style="margin-top:28px">La única acción que se pide.</p>
+  </div>
+</section>
+
+</body>
+</html>

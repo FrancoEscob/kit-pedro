@@ -1,0 +1,11 @@
+{
+  "nombre": "Escala oscuro",
+  "letras": [
+    "Open Sauce One"
+  ],
+  "colores": [],
+  "sirve_para": "Un sistema, un proceso o una tabla de números",
+  "gesto": "Algo recorre el sistema y se ve dónde cambia",
+  "maximo_de_cada_diez": 6,
+  "muestra": "carruseles/ejemplos/3-animado-los-11-numeros"
+}

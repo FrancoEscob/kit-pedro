@@ -1,0 +1,13 @@
+<!-- De diez llamadas bajan cuatro a reservas, y de esas cuatro llegan tres a la cuenta -->
+<body class="claro"><style>.es{position:absolute;left:72px;height:6px;background:#0A0A0A}.et{position:absolute;left:72px;font-weight:600;font-size:48px;letter-spacing:-.045em;line-height:1;white-space:nowrap}
+.fi{position:absolute;width:80px;height:116px;border-radius:14px;background:linear-gradient(170deg,#3D516C,#0F1024)}.m{position:absolute;left:560px;white-space:nowrap}.m .num{position:absolute;left:0;top:0;font-size:84px;color:#3D516C}.m .nom{position:absolute;left:122px;top:0;font-size:46px}.m .exp{position:absolute;left:122px;top:54px;font-size:40px;color:#262626}</style>
+<h1 style="font-size:86px">{{1}}</h1>
+<div class="et" style="top:330px">{{l1}}</div><div class="es" style="top:516px;width:936px"></div>
+<div class="et" id="t2" style="top:592px">{{l2}}</div><div class="es" style="top:778px;width:400px"></div><div class="m" id="m1" style="top:668px"><span class="num">{{n10}}</span><span class="nom">{{a10}}</span><span class="exp">{{e10}}</span></div>
+<div class="et" id="t3" style="top:854px">{{l3}}</div><div class="es" style="top:1040px;width:400px"></div><div class="m" id="m2" style="top:930px"><span class="num">{{n11}}</span><span class="nom">{{a11}}</span><span class="exp">{{e11}}</span></div><div id="e"></div>
+<div class="cadena" data-son="11" data-desde="10" data-hasta="11"></div>
+<script>$('#e').innerHTML=Array.from({length:17},()=>'<i class="fi"></i>').join('');const F=$$('.fi'),B=[1,4,6,9];
+anima(t=>{F.forEach((e,i)=>{if(i<10){const j=B.indexOf(i);pon(e,{x:72+i*95,y:396});e.style.opacity=j<0?1-.7*tr(t,1.2,.4):1;return}
+if(i<14){const j=i-10,a=.3+j*.16;pon(e,{x:mix(72+B[j]*95,72+j*95,tr(t,a,.55,E.io)),y:396+262*tr(t,a,.55,E.in3)});e.style.opacity=t<a?0:j===3?1-.7*tr(t,2.6,.4):1;return}
+const j=i-14,b=2.1+j*.16;pon(e,{x:72+j*95,y:658+262*tr(t,b,.5,E.in3)});e.style.opacity=t<b?0:1});
+[['#t2','#m1',1.1],['#t3','#m2',2.75]].forEach(([p,q,a])=>{const k=tr(t,a,.35,E.out);$(p).style.opacity=k;$(q).style.opacity=k;$(q).style.transform=`translateX(${40*(1-k)}px)`});cadena(t>2.8?1:t>1.1?.5:0)},3.4)</script></body>

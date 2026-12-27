@@ -1,0 +1,155 @@
+{
+  "cuenta": "secundaria",
+  "red": "instagram",
+  "formato": "historias",
+  "fecha": "2027-01-02",
+  "funcion": "dia_a_dia",
+  "idea": "La trastienda de los vídeos de pizarra: rotuladores y rayas torcidas.",
+  "para_que": "Enseñar cómo trabaja, sin lujo, y que pidan el tema de la próxima pizarra.",
+  "mira": "Qué temas piden. Los que se repiten van a la lista de vídeos.",
+  "cierre": null,
+  "partes": [
+    {
+      "n": 1,
+      "tipo": "video",
+      "funcion": "La trastienda",
+      "se_lee": [
+        "Haciendo un vídeo de pizarra"
+      ],
+      "se_dice": "",
+      "se_ve": "Pedro rebusca entre sus rotuladores y se ríe de sus propias rayas.",
+      "se_mueve": "El vídeo original, con su voz.",
+      "a_mano": "",
+      "portada": 1,
+      "pedro": {
+        "graba": "Quince segundos suyos con el móvil enseñando dónde graba o lo que esté haciendo. Sustituye a esta pantalla.",
+        "para_cuando": "sábado 2 por la mañana"
+      },
+      "fuente": {
+        "que": "Vídeo «Pasar de 0 a $10K/mes», 20 dic",
+        "url": "https://www.youtube.com/watch?v=63dUo-QIj3A",
+        "minuto": "10:59",
+        "cita": "Sí, tengo una colección de rotuladores aquí a disposición",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "y": 1240,
+        "y_rotulo": 275,
+        "rotulo_en": "centro",
+        "tomas": [
+          {
+            "archivo": "../material/20dic-rotuladores.mp4",
+            "desde": 0.8,
+            "hasta": 3.37,
+            "x": 0.52,
+            "cara": [
+              180,
+              370,
+              720,
+              800
+            ],
+            "dice": [
+              [
+                0.86,
+                "Sí, tengo una colección"
+              ],
+              [
+                1.7,
+                "de rotuladores aquí a disposición."
+              ]
+            ]
+          },
+          {
+            "archivo": "../material/16dic-rayas.mp4",
+            "desde": 1.33,
+            "hasta": 2.04,
+            "x": 0.6,
+            "cara": [
+              150,
+              250,
+              780,
+              860
+            ],
+            "marco": {
+              "x": 0,
+              "y": 0,
+              "ancho": 1080,
+              "alto": 1420,
+              "funde": 260
+            },
+            "y": 1240,
+            "rotulo": "",
+            "dice": [
+              [
+                1.34,
+                "Aquí la verdad que estoy"
+              ]
+            ]
+          },
+          {
+            "archivo": "../material/16dic-rayas.mp4",
+            "desde": 2.04,
+            "hasta": 3.94,
+            "x": 0.6,
+            "cara": null,
+            "tinta": "caja",
+            "rotulo": "",
+            "dice": [
+              [
+                2.04,
+                "haciendo las rayas con unas proporciones terribles."
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "tipo": "imagen",
+      "funcion": "Que elijan",
+      "se_lee": [
+        "¿Qué te explico en la *próxima pizarra*?"
+      ],
+      "se_dice": "",
+      "se_ve": "La mano de Pedro con el rotulador, a punto de escribir en el papel vacío.",
+      "se_mueve": "",
+      "a_mano": "Caja de preguntas: «Tu tema».",
+      "toca": {
+        "que": "caja de preguntas",
+        "opciones": [
+          "Tu tema"
+        ],
+        "x": 140,
+        "y": 560,
+        "ancho": 800,
+        "alto": 300
+      },
+      "fuente": {
+        "que": "Vídeo «Pasar de 0 a $10K/mes», 20 dic",
+        "url": "https://www.youtube.com/watch?v=63dUo-QIj3A",
+        "minuto": "2:00",
+        "cita": "",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "fondo": "papel",
+        "plantilla": "frase",
+        "y": 300,
+        "foto": "marca:fotos/papel-mano.webp",
+        "recorte": [
+          0.12,
+          0,
+          0.43
+        ],
+        "franja": {
+          "y": 560,
+          "alto": 1360,
+          "funde_arriba": 160
+        }
+      }
+    }
+  ],
+  "estilo": "historias",
+  "version": 1
+}

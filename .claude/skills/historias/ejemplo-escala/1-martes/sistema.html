@@ -1,0 +1,18 @@
+<!-- Lo que pasa entre que alguien agenda y la llamada: la línea de cristal baja y enciende cada aviso cuando llega a él. -->
+<style>
+  .s { position: absolute; left: 84px; right: 84px; }
+  .tubo { position: absolute; left: 100px; top: 640px; width: 16px; height: 780px; border-radius: 8px; background: #1a1a1a; overflow: hidden; }
+  .tubo i { display: block; width: 100%; height: 100%; transform-origin: top; --desde-y: .16; --dura: 4s; --entra: .3s; }
+  .nodo { position: absolute; left: 84px; width: 48px; height: 48px; border-radius: 50%; background: #0a0a0a; border: 4px solid #3d516c; }
+  .nodo b { position: absolute; inset: 0; border-radius: 50%; background: #a6cad6; box-shadow: 0 0 34px #a6cad6; }
+  .aviso { left: 190px; font-size: 50px; line-height: 1.24; color: var(--suave); }
+  .aviso em, .punta { font-style: normal; font-weight: 700; color: var(--tinta); }
+  .punta { left: 190px; font-size: 44px; color: var(--acento); }
+</style>
+<div class="bloque" style="top:290px"><div class="titular" data-lee="0"></div></div>
+<div class="tubo"><i class="vidrio crece"></i></div>
+<div class="s punta" style="top:614px" data-lee="1"></div>
+<div class="nodo" style="top:758px"><b class="aparece" style="--entra:1.1s"></b></div><div class="s aviso" style="top:746px" data-lee="2"></div>
+<div class="nodo" style="top:976px"><b class="aparece" style="--entra:2.1s"></b></div><div class="s aviso" style="top:964px" data-lee="3" data-zona="apoyo"></div>
+<div class="nodo" style="top:1130px"><b class="aparece" style="--entra:2.9s"></b></div><div class="s aviso" style="top:1118px" data-lee="4" data-zona="apoyo"></div>
+<div class="s punta" style="top:1392px" data-lee="5" data-zona="apoyo"></div>

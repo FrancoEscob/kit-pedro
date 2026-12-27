@@ -1,0 +1,366 @@
+[
+ {
+  "archivo": "lado-serio.webp",
+  "quien": "Pedro",
+  "se_ve": "De tres cuartos, serio, mirando fuera",
+  "mide": [
+   2400,
+   1350
+  ],
+  "de": "YouTube YYwyR_pYYiY (16 dic 2026), minuto 16:55",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "cara": [
+   0.527,
+   0.126,
+   0.228,
+   0.575
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "camara-rotulador.webp",
+  "quien": "Pedro",
+  "se_ve": "De frente, con el rotulador en alto, esperando respuesta",
+  "mide": [
+   2400,
+   1350
+  ],
+  "de": "YouTube YYwyR_pYYiY (16 dic 2026), minuto 24:27",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "cara": [
+   0.427,
+   0.18,
+   0.148,
+   0.41
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "camara-duda.webp",
+  "quien": "Pedro",
+  "se_ve": "De frente, cabeza ladeada y mano abierta, como diciendo «¿en serio?»",
+  "mide": [
+   2400,
+   1350
+  ],
+  "de": "YouTube YYwyR_pYYiY (16 dic 2026), minuto 28:01",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "cara": [
+   0.44,
+   0.18,
+   0.151,
+   0.39
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "camara-fijo.webp",
+  "quien": "Pedro",
+  "se_ve": "De frente, mirada fija, el rotulador de lado",
+  "mide": [
+   2400,
+   1350
+  ],
+  "de": "YouTube YYwyR_pYYiY (16 dic 2026), minuto 28:57",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "cara": [
+   0.437,
+   0.18,
+   0.146,
+   0.39
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "lado-desconfia.webp",
+  "quien": "Pedro",
+  "se_ve": "De tres cuartos, mirada de lado, desconfiado",
+  "mide": [
+   2400,
+   1350
+  ],
+  "de": "YouTube YYwyR_pYYiY (16 dic 2026), minuto 35:36",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "cara": [
+   0.477,
+   0.116,
+   0.244,
+   0.621
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "camara-picaro.webp",
+  "quien": "Pedro",
+  "se_ve": "De frente, media sonrisa, manos juntas en la mesa",
+  "mide": [
+   2400,
+   1350
+  ],
+  "de": "YouTube 63dUo-QIj3A (20 dic 2026), minuto 16:58",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "cara": [
+   0.405,
+   0.186,
+   0.149,
+   0.386
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "camara-firme.webp",
+  "quien": "Pedro",
+  "se_ve": "De frente, firme, brazo abierto sobre la mesa",
+  "mide": [
+   2400,
+   1350
+  ],
+  "de": "YouTube 63dUo-QIj3A (20 dic 2026), minuto 17:18",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "cara": [
+   0.422,
+   0.155,
+   0.147,
+   0.412
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "lado-escucha.webp",
+  "quien": "Pedro",
+  "se_ve": "De tres cuartos, manos juntas, escuchando",
+  "mide": [
+   2400,
+   1350
+  ],
+  "de": "YouTube 63dUo-QIj3A (20 dic 2026), minuto 20:07",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "cara": [
+   0.382,
+   0.138,
+   0.242,
+   0.611
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "piensa.webp",
+  "quien": "Pedro",
+  "se_ve": "De frente, la mano en la boca, pensando",
+  "mide": [
+   2400,
+   1350
+  ],
+  "de": "YouTube 63dUo-QIj3A (20 dic 2026), minuto 23:25",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "cara": [
+   0.428,
+   0.22,
+   0.162,
+   0.425
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "camara-reta.webp",
+  "quien": "Pedro",
+  "se_ve": "De frente, mirada de reto, apoyado en la mesa",
+  "mide": [
+   2400,
+   1350
+  ],
+  "de": "YouTube 63dUo-QIj3A (20 dic 2026), minuto 27:06",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "cara": [
+   0.422,
+   0.162,
+   0.157,
+   0.362
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "exterior-gafas.webp",
+  "quien": "Pedro",
+  "se_ve": "Al aire libre, con gafas de sol, de frente",
+  "mide": [
+   900,
+   868
+  ],
+  "de": "Instagram @pedrobuerbaum.business, reel DfxEPfTFgbb, 0:12. Recortada por encima del subtítulo",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal"
+  ],
+  "cara": [
+   0.3,
+   0.06,
+   0.33,
+   0.46
+  ],
+  "boca": "cerrada",
+  "lugar": "marina, camiseta negra"
+ },
+ {
+  "archivo": "micro-camiseta-blanca.webp",
+  "quien": "Pedro",
+  "se_ve": "Con micrófono, camiseta blanca, una mano marcando el detalle",
+  "mide": [
+   1080,
+   1500
+  ],
+  "de": "Instagram @pedrobuerbaum.business, reel DgN3LB4zceb, 0:56",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal"
+  ],
+  "cara": [
+   0.33,
+   0.13,
+   0.33,
+   0.34
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta blanca"
+ },
+ {
+  "archivo": "picaro-recorte.webp",
+  "quien": "Pedro",
+  "se_ve": "De frente, media sonrisa, manos juntas. Recortado y sin fondo",
+  "mide": [
+   1592,
+   1191
+  ],
+  "de": "YouTube 63dUo-QIj3A (20 dic 2026), minuto 16:58. Es «camara-picaro», sin el fondo",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria"
+  ],
+  "cara": [
+   0.385,
+   0.077,
+   0.225,
+   0.437
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "picaro-imprenta.webp",
+  "quien": "Pedro",
+  "se_ve": "La misma foto con punto de imprenta, en azul noche",
+  "mide": [
+   2884,
+   2158
+  ],
+  "de": "YouTube 63dUo-QIj3A (20 dic 2026), minuto 16:58. Es «camara-picaro», sin el fondo",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria"
+  ],
+  "cara": [
+   0.385,
+   0.077,
+   0.225,
+   0.437
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "papel-liso.jpg",
+  "quien": "",
+  "se_ve": "Su papel marrón, vacío. Para poner de fondo",
+  "mide": [
+   1080,
+   1920
+  ],
+  "de": "YouTube 63dUo-QIj3A (20 dic 2026), minuto 2:00. Con grano fino añadido",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria"
+  ],
+  "cara": null,
+  "boca": "",
+  "lugar": "mesa, desde arriba"
+ },
+ {
+  "archivo": "papel-mano.webp",
+  "quien": "Pedro",
+  "se_ve": "Su brazo con el rotulador rojo, a punto de escribir en el papel vacío. No se le ve la cara",
+  "mide": [
+   2400,
+   1350
+  ],
+  "de": "YouTube 63dUo-QIj3A (20 dic 2026), minuto 2:00",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria"
+  ],
+  "cara": null,
+  "boca": "no se ve",
+  "lugar": "mesa, desde arriba"
+ }
+]

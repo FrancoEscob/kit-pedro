@@ -1,0 +1,17 @@
+{
+  "nombre": "Casquillo",
+  "letras": [
+    "Schibsted",
+    "Caveat"
+  ],
+  "colores": [
+    "#0B1826",
+    "#7FA6C0",
+    "#C7281B",
+    "#FFD696",
+    "#3A3A3C"
+  ],
+  "sirve_para": "Una comparación o un precio que se entiende con un objeto de verdad: una llave, una etiqueta, un papel",
+  "gesto": "Al objeto le pasa lo que dice el titular: se funde y lo cambian, gira y abre, cae encima de otro",
+  "maximo_de_cada_diez": 1
+}

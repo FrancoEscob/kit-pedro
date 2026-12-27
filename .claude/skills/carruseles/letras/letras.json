@@ -1,0 +1,24 @@
+{
+ "Archivo": [
+  {
+   "archivo": "archivo-wdth-normal.woff2",
+   "peso": "100 900",
+   "estilo": "normal",
+   "ancho": "62% 125%"
+  }
+ ],
+ "Schibsted": [
+  {
+   "archivo": "schibsted-grotesk-wght-normal.woff2",
+   "peso": "400 900",
+   "estilo": "normal"
+  }
+ ],
+ "Caveat": [
+  {
+   "archivo": "caveat-wght-normal.woff2",
+   "peso": "400 700",
+   "estilo": "normal"
+  }
+ ]
+}

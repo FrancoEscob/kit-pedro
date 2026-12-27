@@ -1,0 +1,7 @@
+/* Escala claro: la Ruta de Miguel con los colores del manual de Escala. Fondo perla, escalones en azul y letra de Escala. */
+body{background:#F7F7F7;color:#0A0A0A}
+h1{left:69px;top:84px;font-weight:400;font-size:84px;line-height:1.04;letter-spacing:-.05em}h1 b{font-weight:700;color:#3D516C}
+.p{position:absolute;left:72px;width:936px;font-size:42px;line-height:1.28;letter-spacing:-.03em;color:#262626}
+.v{font-weight:700;letter-spacing:-.06em;line-height:1}
+svg.li{position:absolute;left:0;top:0;width:1080px;height:1350px}
+.pase{left:72px;bottom:70px;font-size:42px;letter-spacing:-.03em}

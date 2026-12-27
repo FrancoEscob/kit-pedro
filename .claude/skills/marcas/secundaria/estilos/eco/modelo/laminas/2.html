@@ -1,0 +1,6 @@
+<!-- El lunes te llaman, y esa llamada baja al martes, al miércoles, al jueves y al viernes -->
+<body class="oscuro grano"><style>.d{left:66px;font-weight:500;font-size:112px;letter-spacing:-.055em;color:#6C93A6}.m{right:72px;font-weight:800;font-size:112px;letter-spacing:-.055em;color:#A6CAD6}</style>
+<h1>{{1}}</h1><div class="tin"><div class="l d" style="top:344px">{{d1}}</div><div class="l d" style="top:466px">{{d2}}</div><div class="l d" style="top:588px">{{d3}}</div><div class="l d" style="top:710px">{{d4}}</div><div class="l d" style="top:832px">{{d5}}</div><div id="m"></div></div><template><i>{{m}}</i></template>
+<div class="p" style="top:1040px">{{2}}</div>
+<script>const q=$('template').content.firstElementChild.innerHTML;$('#m').innerHTML=[0,1,2,3,4].map(i=>`<div class="l m" ${i?'data-adorno':''} style="top:${344+i*122}px">${q}</div>`).join('');
+const F=$$('.m');anima(t=>{let k=0;for(let i=0;i<4;i++)k+=E.io(s(t,.25+i*.4,.62));F.forEach((e,i)=>e.style.transform=`translateY(${(Math.min(i,k)-i)*122}px)`)},2.1)</script></body>

@@ -1,0 +1,261 @@
+{
+  "cuenta": "secundaria",
+  "red": "instagram",
+  "formato": "historias",
+  "fecha": "2026-12-30",
+  "funcion": "invitacion",
+  "idea": "Escala no es un curso: es gente que entra en tu empresa y lo monta contigo.",
+  "para_que": "Que escriba el dueño que ya factura y no puede salir del día a día.",
+  "mira": "Cuántos responden «diagnóstico» y cuántos de ellos encajan.",
+  "cierre": {
+    "pide": "Responder a la historia con «diagnóstico»",
+    "entrega": "el formulario del diagnóstico con un consultor de Escala",
+    "vence": "2026-12-30",
+    "confirmado_por": ""
+  },
+  "espera": [
+    {
+      "de": "Carlos",
+      "que": "quién contesta los mensajes el 30 y el 31, y qué formulario se envía."
+    },
+    {
+      "de": "Pedro",
+      "que": "si el diagnóstico gratis y el mínimo de 10.000 € al mes siguen vigentes."
+    }
+  ],
+  "si_falta": "No sale ninguna de las cuatro. En su lugar va una de valor.",
+  "version": 2,
+  "nota": {
+    "quien": "Carlos",
+    "fecha": "2026-12-27",
+    "parte": 2,
+    "sobre_version": 1,
+    "texto": "esto no se entiende, y suena a anuncio",
+    "que_hice": "Fuera «partner de implementación» y la lista de servicios. Ahora lo dice con lo que contó Pedro en ese minuto: son los mismos que trabajan en sus negocios, con su dinero."
+  },
+  "partes": [
+    {
+      "n": 1,
+      "tipo": "video",
+      "funcion": "Qué es",
+      "se_lee": [
+        "¿Escala es un curso?"
+      ],
+      "se_dice": "",
+      "se_ve": "Pedro lo aclara en una frase.",
+      "se_mueve": "El vídeo original, con su voz.",
+      "a_mano": "",
+      "fuente": {
+        "que": "Vídeo «Pasar de 0 a $10K/mes», 20 dic",
+        "url": "https://www.youtube.com/watch?v=63dUo-QIj3A",
+        "minuto": "11:42",
+        "cita": "Mucha gente piensa que es un curso. No tiene nada que ver con un curso",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "marco": {
+          "x": 0,
+          "y": 180,
+          "ancho": 1080,
+          "alto": 1480,
+          "funde": 280,
+          "funde_arriba": 200
+        },
+        "y": 1300,
+        "y_rotulo": 272,
+        "rotulo_en": "centro",
+        "tinta": "caja",
+        "tomas": [
+          {
+            "archivo": "../material/20dic-curso-2.mp4",
+            "desde": 0.84,
+            "hasta": 2.24,
+            "recorte": [
+              0.33,
+              0,
+              0.32
+            ],
+            "cara": [
+              180,
+              390,
+              720,
+              840
+            ],
+            "dice": [
+              [
+                0.94,
+                "Básicamente trabajamos"
+              ]
+            ]
+          },
+          {
+            "archivo": "../material/20dic-curso-2.mp4",
+            "desde": 2.24,
+            "hasta": 4.84,
+            "recorte": [
+              0.395,
+              0,
+              0.32
+            ],
+            "cara": null,
+            "tinta": "caja",
+            "rotulo": "",
+            "dice": [
+              [
+                2.24,
+                "uno a uno con nuestros clientes."
+              ]
+            ]
+          },
+          {
+            "archivo": "../material/20dic-curso-2.mp4",
+            "desde": 4.84,
+            "hasta": 8.11,
+            "x": 0.66,
+            "cara": [
+              140,
+              372,
+              800,
+              880
+            ],
+            "dice": [
+              [
+                4.84,
+                "Mucha gente piensa que es un curso."
+              ],
+              [
+                6.1,
+                "No tiene nada que ver con un curso."
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "tipo": "imagen",
+      "funcion": "Quién entra",
+      "se_lee": [
+        "Los que entran en tu empresa son los mismos que *me montan todo* a mí.",
+        "Pongo mi dinero en sus manos."
+      ],
+      "se_dice": "",
+      "se_ve": "Pedro acaba de escribir «A PLAYER» en su papel: así llama a los consultores.",
+      "se_mueve": "",
+      "a_mano": "",
+      "fuente": {
+        "que": "Vídeo «Pasar de 0 a $10K/mes», 20 dic",
+        "url": "https://www.youtube.com/watch?v=63dUo-QIj3A",
+        "minuto": "12:38",
+        "cita": "son las personas también que me montan todo en el resto de negocios, es decir, pongo mi dinero en manos de estos A players",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "fondo": "papel",
+        "plantilla": "frase",
+        "cuerpo": "medio",
+        "y": 300,
+        "foto": "../material/20dic-aplayer.jpg",
+        "recorte": [
+          0.53,
+          0,
+          0.3164
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "tipo": "video",
+      "funcion": "Por qué es gratis",
+      "se_lee": [],
+      "se_dice": "",
+      "se_ve": "Pedro lo dice sin adornarlo.",
+      "se_mueve": "El vídeo original, con su voz.",
+      "a_mano": "",
+      "portada": 2.2,
+      "fuente": {
+        "que": "Vídeo «Cómo convertir a desconocidos en clientes», 13 dic",
+        "url": "https://www.youtube.com/watch?v=NxLc-ILHAmg",
+        "minuto": "36:55",
+        "cita": "Te estoy regalando consultoría, pero solo si tu negocio cualifica. ¿Por qué te lo estoy regalando? Porque es para vender",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "marco": {
+          "x": 0,
+          "y": 0,
+          "ancho": 1080,
+          "alto": 1560,
+          "funde": 300
+        },
+        "y": 1230,
+        "tomas": [
+          {
+            "archivo": "../material/13dic-regalo.mp4",
+            "desde": 0.82,
+            "hasta": 6.3,
+            "x": 0.62,
+            "cara": [
+              120,
+              150,
+              840,
+              1020
+            ],
+            "dice": [
+              [
+                0.86,
+                "Te estoy regalando consultoría,"
+              ],
+              [
+                2.36,
+                "pero solo si tu negocio cualifica."
+              ],
+              [
+                3.88,
+                "¿Por qué te lo estoy regalando?"
+              ],
+              [
+                4.8,
+                "Porque es para vender."
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "tipo": "imagen",
+      "funcion": "Qué pasa después",
+      "se_lee": [
+        "Si ya facturas más de *10.000 € al mes*:",
+        "Rellenas un formulario con los datos de tu negocio.",
+        "Si encaja, te sientas gratis con un consultor de mi equipo.",
+        "Te enseña lo que haría en tu empresa. Tú decides.",
+        "Responde *diagnóstico* y te lo paso."
+      ],
+      "se_dice": "",
+      "se_ve": "Los tres pasos y, debajo, lo único que se pide.",
+      "se_mueve": "",
+      "a_mano": "Nada: la gente contesta desde la propia historia. Comprobar que las respuestas están abiertas.",
+      "cifras": {
+        "10.000": "20 dic, 33:51; 13 dic, 10:38"
+      },
+      "fuente": {
+        "que": "Vídeo «Pasar de 0 a $10K/mes», 20 dic",
+        "url": "https://www.youtube.com/watch?v=63dUo-QIj3A",
+        "minuto": "34:39",
+        "cita": "te voy a sentar totalmente gratis con uno de consultores, ¿vale? Ese consultor te va a presentar un plan de acción personalizado",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "fondo": "oscuro",
+        "plantilla": "pasos",
+        "con_pie": true,
+        "y": 300
+      }
+    }
+  ],
+  "estilo": "historias"
+}

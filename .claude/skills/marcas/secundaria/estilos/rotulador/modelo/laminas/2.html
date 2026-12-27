@@ -1,0 +1,22 @@
+<!-- Pedro escribe la cuenta y cada número se lleva su trozo de la columna de 2.500. Quedan 600 -->
+<body class="perla"><style>
+h1 b{color:#3D516C}
+.tr{position:absolute;left:72px;width:300px;background:#0A0A0A;color:#F7F7F7}
+.no{position:absolute;left:412px;right:72px;display:flex;justify-content:space-between;align-items:center;font-size:40px;letter-spacing:-.035em;font-weight:500;white-space:nowrap}
+.no .v{font-weight:700;letter-spacing:-.05em}
+</style>
+<h1>{{1}}</h1>
+<img class="a" src="img/hoja.webp" style="left:0;top:276px;width:1080px;height:400px;object-fit:cover;object-position:50% 78%">
+<div class="tr" id="t1" style="top:712px;height:330px"></div><div class="tr" id="t2" style="top:1045px;height:44px"></div><div class="tr" id="t3" style="top:1092px;height:44px"></div><div class="tr" id="t4" style="top:1139px;height:132px"></div>
+<div class="l" id="tt" style="left:72px;width:300px;top:850px;text-align:center;font-weight:700;font-size:64px;letter-spacing:-.06em;color:#F7F7F7" data-encima>{{total}}</div>
+<div class="no" id="n1" style="top:712px;height:330px">{{servicio}}<span class="v">{{vservicio}}</span></div>
+<div class="no" id="n2" style="top:1045px;height:44px">{{anuncios}}<span class="v">{{vanuncios}}</span></div>
+<div class="no" id="n3" style="top:1092px;height:44px">{{comision}}<span class="v">{{vcomision}}</span></div>
+<div class="no" id="n4" style="top:1139px;height:132px;font-size:56px;font-weight:600">{{queda}}<span class="v" style="font-size:112px">{{vqueda}}</span></div>
+<script>
+anima(t=>{
+ const q=[[.3,'#t1','#n1'],[1.1,'#t2','#n2'],[1.8,'#t3','#n3']];
+ q.forEach(([a,x,n],i)=>{const z=tr(t,a,.55);$(x).style.background=`linear-gradient(90deg,#0A0A0A ${100-100*z}%,#D2D4D8 0)`;$(n).style.opacity=tr(t,a+.1,.35)});
+ $('#tt').style.clipPath=`inset(-25% ${100*tr(t,.3,.55)}% -25% -4%)`;
+ const f=tr(t,2.5,.5);$('#n4').style.opacity=f;$('#t4').style.background=`linear-gradient(90deg,#A6CAD6 ${100*f}%,#0A0A0A 0)`},3.1);
+</script></body>

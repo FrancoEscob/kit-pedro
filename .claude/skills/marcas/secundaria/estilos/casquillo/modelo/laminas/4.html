@@ -1,0 +1,7 @@
+<!-- Las tres partes salen de debajo del precio y llenan el papel; la hoja suelta se queda como estaba -->
+<body class="grano"><h1 style="font-size:84px">{{1}}</h1>
+<div class="esc" style="left:-300px;top:250px;transform:scale(.8)"><div data-obj="hoja" id="h" style="transform-origin:540px 300px"><div class="es" style="left:388px;top:544px;font-weight:500;font-size:44px">{{suelto}}</div><div class="es" style="left:384px;top:600px;font-size:104px">{{v1}}</div><div class="es" style="left:388px;top:716px;font-weight:500;font-size:44px">{{hora}}</div></div></div>
+<div class="esc" style="left:196px;top:170px;transform:scale(1.02)"><div data-obj="taco" id="ta" style="transform-origin:540px 250px"><div class="es" style="left:318px;top:470px;font-size:122px">{{v2}}</div>
+<div class="a" style="left:322px;top:632px;width:470px;height:330px;overflow:hidden"><div class="es li" style="top:0">{{a}}</div><div class="es li" style="top:100px">{{b}}</div><div class="es li" style="top:200px">{{c}}</div></div></div></div>
+<style>.li{font-weight:600;font-size:44px;letter-spacing:-.04em;width:470px;height:100px;padding-top:24px;border-top:3px solid #3A3A3C}</style>
+<script>anima(t=>{pon($('#h'),{g:bal(t,.12,1.6)});$$('.li').forEach((e,i)=>pon(e,{y:mix(-330,0,tr(t,1.15-i*.4,.55,E.out))}));pon($('#ta'),{g:bal(t,.62,1.1,1.1,1.2)})},2.7)</script></body>

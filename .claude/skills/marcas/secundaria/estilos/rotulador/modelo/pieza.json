@@ -1,0 +1,184 @@
+{
+  "cuenta": "secundaria",
+  "red": "instagram",
+  "formato": "carrusel_animado",
+  "estilo": "rotulador",
+  "portada": "cara con tique",
+  "idea": "La cuenta de la impresora de dinero (muestra)",
+  "para_que": "Enseñar cómo se cuenta una cuenta con el rotulador de Pedro",
+  "se_parece_a": "Pedro ya publicó esta idea el 20 de octubre. Es solo la muestra del estilo",
+  "publica": null,
+  "cierre": {
+    "pide": "Nada: es una muestra del estilo",
+    "entrega": "",
+    "no_promete": "Es una muestra",
+    "confirmado_por": "",
+    "vence": ""
+  },
+  "fotos": [
+    {
+      "archivo": "img/hoja.webp",
+      "quien": "",
+      "se_ve": "La hoja entera escrita por Pedro, con sus manos",
+      "de": "YouTube 63dUo-QIj3A, minuto 7:23",
+      "permiso": "publico"
+    }
+  ],
+  "pie": "",
+  "version": 1,
+  "partes": [
+    {
+      "n": 1,
+      "funcion": "gancho",
+      "se_lee": [
+        "Lo más parecido\nque conozco a una\n*impresora de dinero.*"
+      ],
+      "rotulos": {
+        "c1": "1 cliente",
+        "v1": "600 $",
+        "c2": "3 clientes",
+        "v2": "1.800 $",
+        "c3": "9 clientes",
+        "v3": "5.400 $"
+      },
+      "vivo": "impresora de dinero",
+      "composicion": "cara con tique",
+      "se_ve": "Pedro y un tique que sale de una ranura con los 600 $ ya fuera",
+      "se_mueve": "El tique sigue saliendo: 600, 1.800 y 5.400",
+      "fuente": {
+        "que": "Pedro, YouTube 63dUo-QIj3A (20 dic 2026): la impresora de dinero. 600, 1.800 y 5.400 con 1, 3 y 9 clientes",
+        "minuto": "4:18 a 7:05",
+        "permiso": "publico"
+      }
+    },
+    {
+      "n": 2,
+      "funcion": "la cuenta",
+      "dura": 6,
+      "se_lee": [
+        "Vende a 2.500 $\ny le quedan *600.*"
+      ],
+      "rotulos": {
+        "total": "2.500 $",
+        "servicio": "Dar el servicio",
+        "vservicio": "1.500 $",
+        "anuncios": "Anuncios",
+        "vanuncios": "200 $",
+        "comision": "Comisión",
+        "vcomision": "200 $",
+        "queda": "Quedan",
+        "vqueda": "600 $"
+      },
+      "vivo": "",
+      "se_van": [
+        "total"
+      ],
+      "composicion": "su hoja y una columna",
+      "se_ve": "La hoja que escribió Pedro y la misma cuenta en una columna a escala",
+      "se_mueve": "Cada gasto se lleva su trozo de la columna y quedan los 600",
+      "fuente": {
+        "que": "Pedro, YouTube 63dUo-QIj3A (20 dic 2026): «Vendemos a 2.500 y nos quedan 1.000», «200 en publicidad», «200 de comisión», «el margen que me queda es de 600»",
+        "minuto": "4:46 a 5:33",
+        "permiso": "publico",
+        "cuenta": "2.500 − 1.000 = 1.500. 1.000 − 200 − 200 = 600"
+      }
+    },
+    {
+      "n": 3,
+      "funcion": "se multiplica",
+      "se_lee": [
+        "Cada vuelta\nmultiplica *por 3.*"
+      ],
+      "rotulos": {
+        "c1": "1 cliente",
+        "v1": "600 $",
+        "c2": "3 clientes",
+        "v2": "1.800 $",
+        "c3": "9 clientes",
+        "v3": "5.400 $"
+      },
+      "composicion": "barras a escala",
+      "se_ve": "Tres barras a escala",
+      "se_mueve": "La barra de 600 baja tres veces y hace la de 1.800. Esa baja tres veces y hace la de 5.400",
+      "fuente": {
+        "que": "Pedro, YouTube 63dUo-QIj3A (20 dic 2026): «si me cuesta 200 traer un cliente, ahora van a venir tres clientes». 600, 1.800 y 5.400",
+        "minuto": "5:42 a 7:05",
+        "permiso": "publico"
+      }
+    },
+    {
+      "n": 4,
+      "funcion": "el límite",
+      "se_lee": [
+        "Te llegan 27 clientes\ny atiendes bien *a 18.*",
+        "Saca la calculadora antes de subir los anuncios."
+      ],
+      "rotulos": {
+        "n1": "1",
+        "n2": "2",
+        "n3": "3",
+        "n4": "4",
+        "n5": "5",
+        "n6": "6",
+        "n7": "7",
+        "n8": "8",
+        "n9": "9",
+        "n10": "10",
+        "n11": "11",
+        "n12": "12",
+        "n13": "13",
+        "n14": "14",
+        "n15": "15",
+        "n16": "16",
+        "n17": "17",
+        "n18": "18",
+        "n19": "19",
+        "n20": "20",
+        "n21": "21",
+        "n22": "22",
+        "n23": "23",
+        "n24": "24",
+        "n25": "25",
+        "n26": "26",
+        "n27": "27",
+        "fuera": "Mal atendidos. No repiten.",
+        "techo": "Tu techo"
+      },
+      "vivo": "saca la calculadora",
+      "composicion": "fichas numeradas",
+      "se_ve": "27 fichas numeradas y una raya de rotulador",
+      "se_mueve": "El rotulador traza la raya del techo y tacha las 9 que quedan fuera",
+      "fuente": {
+        "que": "Pedro, YouTube 63dUo-QIj3A (20 dic 2026): «sacar la calculadora», «¿cuántos clientes puedo atender bien?», «este va a ser tu techo»",
+        "minuto": "21:47 a 22:38",
+        "permiso": "publico",
+        "nuestro": "El 18 es un ejemplo nuestro",
+        "cuenta": "5.400 ÷ 200 = 27. 27 − 18 = 9"
+      }
+    },
+    {
+      "n": 5,
+      "funcion": "cierre",
+      "se_lee": [
+        "Haz la cuenta\ncon tu último *cliente.*",
+        "Escríbela antes de subir los anuncios."
+      ],
+      "rotulos": {
+        "t": "Lo que cobras",
+        "a": "Dar el servicio",
+        "b": "Anuncios",
+        "c": "Comisión",
+        "d": "Lo que te queda"
+      },
+      "vivo": "antes de subir",
+      "composicion": "columna por rellenar",
+      "se_ve": "La misma columna, sin números",
+      "se_mueve": "Los gastos se tachan uno a uno y queda encendido lo tuyo",
+      "fuente": {
+        "que": "Pedro, YouTube 63dUo-QIj3A (20 dic 2026): «antes de subir la inversión publicitaria», «sacar la calculadora»",
+        "minuto": "21:47 a 22:00",
+        "permiso": "publico"
+      }
+    }
+  ]
+}

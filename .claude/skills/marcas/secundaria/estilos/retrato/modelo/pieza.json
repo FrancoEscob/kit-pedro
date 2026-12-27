@@ -1,0 +1,59 @@
+{
+  "cuenta": "secundaria",
+  "red": "instagram",
+  "formato": "carrusel_animado",
+  "idea": "Los anuncios de tu competencia están a la vista",
+  "para_que": "Enseñar cómo se mueve y se compone el estilo. No se publica",
+  "cierre": {
+    "pide": "Nada: es una muestra del estilo",
+    "entrega": "",
+    "no_promete": "Es una muestra",
+    "confirmado_por": "",
+    "vence": ""
+  },
+  "pie": "",
+  "fotos": [],
+  "partes": [
+    {
+      "n": 1,
+      "funcion": "gancho",
+      "se_lee": [
+        "Puedes *espiar*\nlos anuncios activos\nde tu competencia.",
+        "Te enseño dónde mirar"
+      ],
+      "se_ve": "Pedro, y a su alrededor cuatro anuncios de muestra",
+      "se_mueve": "Los anuncios salen de detrás de Pedro y se colocan a su alrededor",
+      "composicion": "cara con piezas alrededor",
+      "fuente": {
+        "que": "Pedro, YouTube NxLc-ILHAmg (13 dic 2026): «pueden ver la biblioteca de anuncios activos de sus competidores, pueden espiarla». Es la de Meta, abierta a cualquiera",
+        "minuto": "10:53",
+        "permiso": "publico"
+      },
+      "vivo": "los anuncios activos"
+    },
+    {
+      "n": 2,
+      "funcion": "muestra",
+      "se_lee": [
+        "Si un anuncio lleva\n*meses encendido,*\nfíjate en qué dice.",
+        "La biblioteca pone el día en que empezó cada uno. Nadie paga siete meses algo que no le trae nada."
+      ],
+      "rotulos": {
+        "a": "3 días encendido",
+        "b": "2 semanas encendido",
+        "c": "7 meses encendido"
+      },
+      "se_ve": "Tres anuncios con el tiempo que llevan, a escala",
+      "se_mueve": "Las tres barras salen a la vez y la de siete meses sigue cuando las otras ya pararon",
+      "composicion": "tres barras a escala",
+      "fuente": {
+        "que": "Biblioteca de anuncios de Meta. Los tres tiempos son un ejemplo nuestro, a escala",
+        "minuto": "",
+        "permiso": "publico"
+      }
+    }
+  ],
+  "estilo": "retrato",
+  "version": 1,
+  "portada": "cara con piezas alrededor"
+}

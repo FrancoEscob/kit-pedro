@@ -1,0 +1,15 @@
+{
+ "titulo": [
+  "Un sábado *sin WhatsApp*",
+  "y todo funciona"
+ ],
+ "tramos": [
+  {
+   "fuente": 1,
+   "desdeMs": 2100,
+   "hastaMs": 23700,
+   "texto": "Imagínate un sábado en el barco sin recibir ni un solo WhatsApp y luego llegar a casa por la noche, abrir, a lo mejor tenerlo todo conectado con tu agente de IA y decir: Anda, siguieron entrando los clientes, recibieron de forma automatizada, pudieron agendar su llamada. Cada uno, cada miembro de mi equipo o mi propio calendario está perfectamente conectado y todo funciona, todo está bien."
+  }
+ ],
+ "llamada": null
+}

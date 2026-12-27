@@ -1,0 +1,8 @@
+/* Mirada, de Miguel: negro, grabado de líneas y una palabra enorme en cursiva. */
+body{background:#05070B;color:#F6F8FA;font-family:'Inter Tight'}
+h1{left:72px;top:88px;font-weight:500;font-size:60px;line-height:1.14;letter-spacing:-.036em}
+h1 b{display:block;font-family:'Instrument Serif';font-style:italic;font-weight:400;font-size:5.2em;line-height:.9;letter-spacing:-.045em;color:#BFE0F0;margin-left:-14px}
+.p{position:absolute;left:72px;width:936px;font-weight:500;font-size:44px;line-height:1.28;letter-spacing:-.024em;color:#DCE4EA}
+canvas{position:absolute}
+.lado{position:absolute;left:0;right:0;background:linear-gradient(90deg,#05070B,rgba(5,7,11,0) 14%,rgba(5,7,11,0) 86%,#05070B)}
+.pase{left:72px;bottom:70px;font-weight:600;font-size:46px;letter-spacing:-.03em;color:#BFE0F0}

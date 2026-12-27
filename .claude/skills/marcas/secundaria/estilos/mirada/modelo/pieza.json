@@ -1,0 +1,64 @@
+{
+  "cuenta": "secundaria",
+  "red": "instagram",
+  "formato": "carrusel_animado",
+  "idea": "Lo que te dicen y lo que pasa",
+  "para_que": "Enseñar cómo se mueve y se compone el estilo. No se publica",
+  "cierre": {
+    "pide": "Nada: es una muestra del estilo",
+    "entrega": "",
+    "no_promete": "Es una muestra",
+    "confirmado_por": "",
+    "vence": ""
+  },
+  "pie": "",
+  "fotos": [],
+  "partes": [
+    {
+      "n": 1,
+      "funcion": "gancho",
+      "se_lee": [
+        "Si un cliente te contesta\n*sí, sí,* eso es que no.",
+        "Vuelve un paso atrás"
+      ],
+      "se_ve": "Los ojos de Pedro en grabado",
+      "se_mueve": "Las líneas engordan desde el centro y aparecen los ojos de Pedro",
+      "composicion": "ojos y palabra enorme",
+      "fuente": {
+        "que": "Pedro, YouTube YYwyR_pYYiY: «si me dices sí, sí, eso es que no. Vuelve para atrás»",
+        "minuto": "26:53",
+        "permiso": "publico"
+      },
+      "vivo": "sí, sí, eso es que no"
+    },
+    {
+      "n": 2,
+      "funcion": "muestra",
+      "se_lee": [
+        "Imagina que te escriben 400.\n¿Cuántos te compran?"
+      ],
+      "rotulos": {
+        "n1": "400",
+        "n2": "200",
+        "n3": "150",
+        "n4": "30",
+        "e1": "escriben",
+        "e2": "agendan",
+        "e3": "aparecen",
+        "e4": "compran"
+      },
+      "se_ve": "Cuatro columnas de líneas, a escala",
+      "se_mueve": "Cada columna de líneas pierde a los que se van: 400, 200, 150 y 30",
+      "composicion": "cuatro columnas a escala",
+      "fuente": {
+        "que": "Pedro, YouTube NxLc-ILHAmg: de 400 contactos agenda el 50 %, aparece el 75 % y compra el 20 %. Es su ejercicio de pizarra",
+        "minuto": "5:33",
+        "permiso": "publico",
+        "cuenta": "400 × 50 % = 200. 200 × 75 % = 150. 150 × 20 % = 30"
+      }
+    }
+  ],
+  "estilo": "mirada",
+  "version": 1,
+  "portada": "ojos y palabra enorme"
+}

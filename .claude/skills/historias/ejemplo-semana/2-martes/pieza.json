@@ -1,0 +1,248 @@
+{
+  "cuenta": "secundaria",
+  "red": "instagram",
+  "formato": "historias",
+  "fecha": "2026-12-29",
+  "funcion": "demostracion",
+  "idea": "Casi nadie vuelve a escribir después de un no. La venta media en inmobiliaria llega al noveno contacto.",
+  "para_que": "Enseñar cómo trabaja el seguimiento mientras llega un caso real con permiso.",
+  "mira": "Cuántos votan «Ninguna» y quién pregunta qué mandar.",
+  "cierre": null,
+  "si_falta": "Hoy tocaba prueba social. En cuanto haya un caso con permiso, ocupa este día y esta secuencia pasa a otro martes.",
+  "partes": [
+    {
+      "n": 1,
+      "tipo": "imagen",
+      "funcion": "La escena",
+      "se_lee": [
+        "Te contestan esto.",
+        "Gracias, pero de momento no.",
+        "¿Cuántas veces más *le escribes*?"
+      ],
+      "se_dice": "",
+      "se_ve": "Un mensaje de móvil, dibujado.",
+      "se_mueve": "",
+      "a_mano": "Encuesta con tres opciones: «Ninguna», «Una o dos» y «Las que hagan falta».",
+      "toca": {
+        "que": "encuesta",
+        "opciones": [
+          "Ninguna",
+          "Una o dos",
+          "Las que hagan falta"
+        ],
+        "x": 140,
+        "y": 1010,
+        "ancho": 800,
+        "alto": 400
+      },
+      "fuente": {
+        "que": "Vídeo «Cómo convertir a desconocidos en clientes», 13 dic",
+        "url": "https://www.youtube.com/watch?v=NxLc-ILHAmg",
+        "minuto": "31:22",
+        "cita": "Lo que significa que si el lead te dice que no, pero tú lo dejas ahí y nunca más le dices nada",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "fondo": "oscuro",
+        "plantilla": "charla",
+        "quien": [
+          "suyo"
+        ],
+        "con_pregunta": true,
+        "y": 330
+      }
+    },
+    {
+      "n": 2,
+      "tipo": "video",
+      "funcion": "La respuesta",
+      "se_lee": [],
+      "se_dice": "",
+      "se_ve": "La mano de Pedro cuenta los contactos sobre el papel, raya a raya.",
+      "se_mueve": "El vídeo original, con su voz.",
+      "a_mano": "",
+      "portada": 8,
+      "cifras": {},
+      "fuente": {
+        "que": "Vídeo «Cómo convertir a desconocidos en clientes», 13 dic",
+        "url": "https://www.youtube.com/watch?v=NxLc-ILHAmg",
+        "minuto": "31:11",
+        "cita": "la venta en promedio en real estate ocurre, y lo voy a dibujar, 1 2 3 4 5 6 7 8 9",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "marco": {
+          "x": 0,
+          "y": 0,
+          "ancho": 1080,
+          "alto": 1300
+        },
+        "y": 1340,
+        "tomas": [
+          {
+            "archivo": "../material/13dic-noveno.mp4",
+            "desde": 2.1,
+            "hasta": 16,
+            "recorte": [
+              0.215,
+              0.443,
+              0.26
+            ],
+            "cara": null,
+            "dice": [
+              [
+                2.2,
+                "La venta, en promedio, en real estate ocurre,"
+              ],
+              [
+                5.12,
+                "y lo voy a dibujar:"
+              ],
+              [
+                6.24,
+                "1, 2, 3, 4, 5, 6, 7, 8, 9."
+              ],
+              [
+                9.28,
+                "Joder, cuántas líneas, ¿verdad?"
+              ],
+              [
+                10.58,
+                "Sí. Pues en real estate la venta en promedio,"
+              ],
+              [
+                13.52,
+                "promedio, ocurre al noveno recontacto."
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "tipo": "video",
+      "funcion": "Cómo no se hace",
+      "se_lee": [],
+      "se_dice": "",
+      "se_ve": "Pedro imita los mensajes de siempre: «Hola, ¿te acuerdas de mí?».",
+      "se_mueve": "El vídeo original, con su voz.",
+      "a_mano": "",
+      "portada": 7,
+      "fuente": {
+        "que": "Vídeo «Cómo convertir a desconocidos en clientes», 13 dic",
+        "url": "https://www.youtube.com/watch?v=NxLc-ILHAmg",
+        "minuto": "31:44",
+        "cita": "No te voy a seguir molestando. Hola, ¿lo has pensado mejor?",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "y": 1230,
+        "tomas": [
+          {
+            "archivo": "../material/13dic-hola.mp4",
+            "desde": 0.85,
+            "hasta": 1.92,
+            "x": 0.5,
+            "cara": null,
+            "tinta": "caja",
+            "dice": [
+              [
+                0.92,
+                "No te voy a seguir"
+              ]
+            ]
+          },
+          {
+            "archivo": "../material/13dic-hola.mp4",
+            "desde": 1.92,
+            "hasta": 16.95,
+            "x": 0.5,
+            "cara": [
+              190,
+              250,
+              700,
+              870
+            ],
+            "dice": [
+              [
+                1.92,
+                "molestando: «Hola, ¿lo has pensado mejor?»"
+              ],
+              [
+                3.2,
+                "«Hola, me llamo Ana.»"
+              ],
+              [
+                4.48,
+                "«¿Podemos hacer una llamada de nuevo?»"
+              ],
+              [
+                6.1,
+                "«Hola, estoy aquí, ¿cómo estás?»"
+              ],
+              [
+                8.02,
+                "«Hola, ¿te acuerdas de mí? Hola, hola.»"
+              ],
+              [
+                9.94,
+                "No, no, no, no, no, no, no, no, no, no, no."
+              ],
+              [
+                12.22,
+                "Yo diseño una secuencia de excusas"
+              ],
+              [
+                14.2,
+                "para seguir contactándote,"
+              ],
+              [
+                15.62,
+                "para seguir hablando contigo."
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "tipo": "imagen",
+      "funcion": "Qué mandar",
+      "se_lee": [
+        "Cada mensaje, *una excusa* que le sirva.",
+        "Gracias, pero de momento no.",
+        "¿Lo has pensado mejor?",
+        "Tenemos una calculadora que te puede servir.",
+        "Grabamos un pódcast con un asesor fiscal. Resuelve la duda que tenías.",
+        "Compres o no, te va a venir bien."
+      ],
+      "se_dice": "",
+      "se_ve": "La misma conversación, con dos mensajes que aportan algo.",
+      "se_mueve": "",
+      "a_mano": "",
+      "fuente": {
+        "que": "Vídeo «Cómo convertir a desconocidos en clientes», 13 dic",
+        "url": "https://www.youtube.com/watch?v=NxLc-ILHAmg",
+        "minuto": "32:37",
+        "cita": "compres o no este recursito, te va a venir bien",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "fondo": "oscuro",
+        "plantilla": "charla",
+        "quien": [
+          "suyo",
+          "gastado",
+          "mio",
+          "mio",
+          "mio"
+        ],
+        "y": 300
+      }
+    }
+  ],
+  "estilo": "historias",
+  "version": 1
+}

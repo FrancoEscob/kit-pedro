@@ -1,0 +1,10 @@
+<!-- El suelo de 400 se rompe en escalones: cada paso baja hasta los que quedan -->
+<h1>{{1}}</h1><svg class="li" id="g"></svg>
+<style>.v{color:#FFFFFF;font-size:84px;top:1120px}.e{color:#D2D4D8;font-size:35px;letter-spacing:-.03em;top:1212px}</style>
+<div class="l v" style="left:36px">{{n1}}</div><div class="l v" style="left:300px">{{n2}}</div><div class="l v" style="left:570px">{{n3}}</div><div class="l v" style="left:840px">{{n4}}</div>
+<div class="l e" style="left:38px">{{e1}}</div><div class="l e" style="left:302px">{{e2}}</div><div class="l e" style="left:572px">{{e3}}</div><div class="l e" style="left:842px">{{e4}}</div>
+<style>.v,.e{margin-left:36px}</style>
+<script>const V=[400,200,150,30],C=['#A6CAD6','#3D516C','#262626','#0F1024'],U=['#D2D4D8','#A6CAD6','#818687','#3D516C'],B=1080,K=1.55,W=270,R=46;
+const G=(t,p,f)=>`<${t} ${p} fill="${f}"/>`;anima(t=>{let h=400;const H=V.map((v,i)=>{if(i)h=mix(h,v,tr(t,.3+(i-1)*.5,.6,E.io));return h}),y=H.map(q=>B-q*K);let S='';
+for(let i=3;i>=0;i--){const x=i*W;S+=G('polygon',`points="${x},${y[i]} ${x+W},${y[i]} ${x+W+R},${y[i]-R} ${x+R},${y[i]-R}"`,U[i]);if(i<3&&y[i+1]-y[i]>1)S+=G('polygon',`points="${x+W},${y[i]} ${x+W+R},${y[i]-R} ${x+W+R},${y[i+1]-R} ${x+W},${y[i+1]}"`,'#818687');S+=G('rect',`x="${x}" y="${y[i]}" width="${W+1}" height="${B-y[i]+1}"`,C[i])}
+$('#g').innerHTML=S+G('rect',`x="0" y="${B}" width="1080" height="270"`,'#0A0A0A')},2)</script>

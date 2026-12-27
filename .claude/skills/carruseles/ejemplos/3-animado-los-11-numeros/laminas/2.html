@@ -1,0 +1,19 @@
+<!-- La barra del anuncio corre: aparece (1), pasa del segundo 3 (2) y le hacen clic (3) -->
+<style>
+#an{left:72px;top:318px;width:420px;height:850px;border-radius:44px;overflow:hidden;background:url({{marca}}/recursos/cristal-onda.webp) 22% 50%/auto 100%}
+#an::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.1),rgba(10,10,10,.2) 40%,rgba(10,10,10,.86) 86%)}
+#ba{position:absolute;left:30px;right:30px;top:32px;height:8px;border-radius:4px;background:rgba(247,247,247,.3);z-index:2}#ba i{position:absolute;left:0;top:0;height:8px;border-radius:4px;background:#F7F7F7}
+#ba u{position:absolute;left:42%;top:-10px;width:4px;height:28px;background:#0A0A0A}
+#pr{position:absolute;left:34px;right:30px;top:452px;z-index:2;font-weight:700;font-size:64px;line-height:1.04;letter-spacing:-.05em}
+#bo{position:absolute;left:30px;right:30px;bottom:34px;height:92px;border-radius:46px;background:#F7F7F7;color:#0A0A0A;z-index:2;display:grid;place-items:center;font-weight:600;font-size:38px;letter-spacing:-.04em}
+.f{position:absolute;left:548px;width:460px;height:260px;border-top:2px solid #3D516C}.f .num{position:absolute;left:0;top:24px}.f .nom{position:absolute;left:92px;top:44px;white-space:nowrap}.f .exp{position:absolute;left:92px;top:110px;width:368px}
+#de{position:absolute;width:74px;height:74px;border-radius:50%;background:rgba(166,202,214,.55);border:3px solid #F7F7F7;z-index:3}
+</style>
+<h1>{{1}}</h1>
+<div class="a" id="an"><div id="ba"><i></i><u></u></div><div id="pr">{{promesa}}</div><div id="bo"><span>{{boton}}</span></div></div><div id="de"></div>
+<div class="f" style="top:324px"><span class="num">{{n1}}</span><span class="nom">{{a1}}</span><p class="exp">{{e1}}</p></div>
+<div class="f" style="top:606px"><span class="num">{{n2}}</span><span class="nom">{{a2}}</span><p class="exp">{{e2}}</p></div>
+<div class="f" style="top:888px"><span class="num">{{n3}}</span><span class="nom">{{a3}}</span><p class="exp">{{e3}}</p></div>
+<div class="cadena" data-son="11" data-desde="1" data-hasta="3"></div>
+<script>const F=$$('.f');anima(t=>{cadena(s(t,.2,2.1)*1.02);$('#ba i').style.width=100*s(t,.1,2.4)+'%';[.2,1.15,2.1].forEach((a,i)=>{const k=tr(t,a,.35);F[i].style.opacity=k;F[i].style.transform=`translateX(${-60*(1-k)}px)`});
+ const d=tr(t,1.5,.55),c2=Math.sin(Math.PI*s(t,2.05,.3));pon($('#de'),{x:mix(520,330,d),y:mix(1330,1076,d),k:1-.2*c2,o:tr(t,1.5,.2)*(1-tr(t,2.3,.2))});$('#bo').style.transform=`scale(${1-.05*c2})`;$('#bo').style.background=t>2.15?'#A6CAD6':'#F7F7F7'},2.5)</script>

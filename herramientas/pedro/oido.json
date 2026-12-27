@@ -1,0 +1,24 @@
+{
+ "rapido": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-fast-conformer-transducer-es-1424.tar.bz2",
+ "fino": {
+  "de": "https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/",
+  "archivos": [
+   "config.json",
+   "model.bin",
+   "preprocessor_config.json",
+   "tokenizer.json",
+   "vocabulary.json"
+  ]
+ },
+ "sumas": {
+  "fastconformer-es/decoder.onnx": "507c45183b0fc55d461b6f64c3839a7371c3d139b47fdf4c307ae650b1374c8d",
+  "fastconformer-es/encoder.onnx": "f924f1ca1778e48d9a9a81a560e9825a277e7e4c614c9ad436961e093851dd88",
+  "fastconformer-es/joiner.onnx": "7306596c01a0f9b92252214038a18d779ce1dacc207a403c01a1404b76a2dd70",
+  "fastconformer-es/tokens.txt": "6191b4853e3654f053c42f6fd184ca53b402987aefdd6ff6baa68034d803ee85",
+  "whisper-turbo/config.json": "b0253ea6c0d3bea6b1e19e91a02acfd3b53f4467362efcb5a3e6b16c9b3a9b7e",
+  "whisper-turbo/model.bin": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
+  "whisper-turbo/preprocessor_config.json": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
+  "whisper-turbo/tokenizer.json": "297b13372ac43916285644fb9687add3cc62ee2a1adb60da3dc25cc94c1871fd",
+  "whisper-turbo/vocabulary.json": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1"
+ }
+}

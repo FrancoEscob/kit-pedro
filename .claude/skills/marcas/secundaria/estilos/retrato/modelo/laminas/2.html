@@ -1,0 +1,8 @@
+<!-- Las tres barras salen a la vez y la de siete meses sigue cuando las otras ya pararon -->
+<style>.im{position:absolute;left:72px;width:176px;height:176px;border-radius:20px;background-size:cover}.q{left:288px;font-weight:600;font-size:46px;letter-spacing:-.034em}.ba{position:absolute;left:288px;height:26px;border-radius:13px}</style>
+<h1>{{1}}</h1>
+<div class="im" style="top:404px;background-image:url({{bib}}/anuncios/oferta.webp)"></div><div class="l q" style="top:432px">{{a}}</div><div class="ba" data-d="3" style="top:510px;background:#77736C"></div>
+<div class="im" style="top:614px;background-image:url({{bib}}/anuncios/tarro.webp)"></div><div class="l q" style="top:642px">{{b}}</div><div class="ba" data-d="14" style="top:720px;background:#77736C"></div>
+<div class="im" style="top:824px;background-image:url({{bib}}/anuncios/persona2.webp)"></div><div class="l q" style="top:852px">{{c}}</div><div class="ba" data-d="210" style="top:930px;background:#A6CAD6"></div>
+<div class="p" style="top:1090px">{{2}}</div>
+<script>anima(t=>{const d=210*tr(t,.25,1.9,E.io);$$('.ba').forEach(e=>e.style.width=Math.max(13,Math.min(+e.dataset.d,d)/210*720)+'px')},2.2)</script>

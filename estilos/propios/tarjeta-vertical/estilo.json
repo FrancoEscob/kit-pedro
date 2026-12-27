@@ -1,0 +1,19 @@
+{
+ "nombre": "Tarjeta vertical sobre negro",
+ "estado": "a prueba",
+ "cuentas": [
+  "secundaria"
+ ],
+ "descripcion": "Pedro en un marco vertical redondeado sobre negro, con subtítulo de una o dos palabras, palabras que crecen sobre el pecho, tarjetas blancas donde una frase se escribe sola y planos de apoyo en blanco y negro. Para opiniones a cámara, en plano medio, con una frase para recordar y algo que se niega. No sirve si casi todo es pizarra: lo que Pedro escribe cae donde va el subtítulo. Tampoco para pasos ni cifras.",
+ "programa": true,
+ "exige": {
+  "gancho": false,
+  "dibujos": true,
+  "marco": [
+   88,
+   420,
+   992,
+   1500
+  ]
+ }
+}

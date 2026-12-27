@@ -1,0 +1,13 @@
+{
+ "nombre": "Pulso",
+ "estado": "en uso",
+ "cuentas": [
+  "secundaria"
+ ],
+ "descripcion": "Pedro a pantalla completa, subtítulo blanco que se enciende con la voz y cortes con ritmo. En la pizarra, lo que él escribe, en grande. Para tramos que se entienden solos: con mucho gesto, en primer plano o de pizarra.",
+ "programa": false,
+ "exige": {
+  "gancho": true,
+  "dibujos": true
+ }
+}

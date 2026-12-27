@@ -1,0 +1,15 @@
+<!-- El tique sale línea a línea: un cliente, tres, nueve -->
+<body class="tinta"><style>
+#f{left:0;top:176px;width:1080px}
+#so{left:0;right:0;top:0;height:560px;background:linear-gradient(180deg,#0A0A0A 58%,rgba(10,10,10,0))}
+#ba{left:0;right:0;bottom:0;height:330px;background:linear-gradient(0deg,#0A0A0A 30%,rgba(10,10,10,.8) 52%,rgba(10,10,10,0))}
+#ve{left:676px;top:704px;width:332px;height:480px;overflow:hidden}
+#ti{left:12px;top:0;width:308px;height:432px;background:#F7F7F7;color:#0A0A0A;--z:14px;-webkit-mask:linear-gradient(#000 0 0) 0 0/100% calc(100% - var(--z)) no-repeat,conic-gradient(from -45deg at 50% 100%,#000 90deg,transparent 0) 0 100%/calc(var(--z)*2) var(--z) repeat-x}
+.fi{position:absolute;left:28px;right:28px;height:128px;border-bottom:3px dashed #D2D4D8}.fi:last-child{border:0}
+.fi .r{position:absolute;left:0;top:18px;font-size:34px;font-weight:500;color:#3D516C}#ti span{white-space:nowrap}.fi .v{position:absolute;left:0;top:56px;font-weight:700;font-size:62px;letter-spacing:-.06em;line-height:1;white-space:nowrap}
+#bo{left:664px;top:690px;width:356px;height:30px;border-radius:15px;background:linear-gradient(180deg,#262626,#0A0A0A);border:2px solid rgba(166,202,214,.5);box-shadow:0 14px 34px rgba(0,0,0,.6)}
+</style>
+<img data-foto="camara-rotulador" style="left:0;top:330px;width:1080px;height:1020px;object-position:66% 0"><div class="a" id="so"></div><div class="a" id="ba"></div>
+<h1 style="font-size:84px">{{1}}</h1>
+<div class="a" id="ve"><div class="a" id="ti"><div class="fi" style="top:14px"><span class="r">{{c3}}</span><span class="v">{{v3}}</span></div><div class="fi" style="top:148px"><span class="r">{{c2}}</span><span class="v">{{v2}}</span></div><div class="fi" style="top:282px"><span class="r">{{c1}}</span><span class="v">{{v1}}</span></div></div></div><div class="a" id="bo"></div>
+<script>anima(t=>{const k=1+tr(t,.4,.6,E.io)+tr(t,1.4,.6,E.io);$('#ti').style.transform=`translateY(${-444+k*(444-4)/3}px)`},2.1)</script></body>

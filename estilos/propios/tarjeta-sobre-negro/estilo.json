@@ -1,0 +1,19 @@
+{
+ "nombre": "Tarjeta sobre negro",
+ "estado": "a prueba",
+ "cuentas": [
+  "principal"
+ ],
+ "descripcion": "Pedro en un marco horizontal redondeado sobre negro, sin ningún corte, con un texto pequeño fijo a su lado; en la última frase la imagen se oscurece y el texto pasa a rojo. Para una reflexión a cámara que se sostiene de un tirón y termina en una conclusión, con un lado del plano libre. No sirve para pizarra, pasos, cifras, primeros planos ni tramos que haya que recortar.",
+ "programa": true,
+ "exige": {
+  "gancho": false,
+  "dibujos": false,
+  "marco": [
+   80,
+   615,
+   1000,
+   1305
+  ]
+ }
+}

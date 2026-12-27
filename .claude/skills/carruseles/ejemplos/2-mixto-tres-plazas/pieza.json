@@ -1,0 +1,223 @@
+{
+  "cuenta": "secundaria",
+  "red": "instagram",
+  "formato": "carrusel_mixto",
+  "estilo": "base",
+  "portada": "cifra",
+  "idea": "Con el cliente que sabe negociar no valen las plazas de mentira: se cambia descuento por algo",
+  "para_que": "Que quien vende deje la urgencia inventada y sepa qué pedir cuando le regatean",
+  "se_parece_a": "Nada en la lista de publicados que llegó",
+  "publica": null,
+  "cierre": {
+    "pide": "Contar en comentarios qué piden a cambio de un descuento",
+    "entrega": "",
+    "no_promete": "Las plazas son las de la frase que se critica. El cierre solo pide un comentario",
+    "confirmado_por": "",
+    "vence": ""
+  },
+  "fotos": [
+    {
+      "archivo": "img/plazas.mp4",
+      "quien": "Pedro",
+      "se_ve": "De tres cuartos, imitando a un cliente",
+      "de": "YouTube YYwyR_pYYiY (16 dic 2026), minuto 10:46 a 10:59",
+      "permiso": "publico",
+      "boca": "hablando"
+    }
+  ],
+  "pie": "Un curso online no tiene plazas. Quien ha vendido alguna vez lo sabe, y en cuanto lo lee se va.\n\nCon ese cliente funciona otra cosa: decirle qué necesitas tú para bajarle el precio. Más entrada, un pago más rápido o que firme esta semana.\n\nSale de mi vídeo sobre los cuatro tipos de cliente. Está en mi canal.",
+  "partes": [
+    {
+      "n": 1,
+      "funcion": "gancho",
+      "sale": "imagen",
+      "se_lee": [
+        "Solo quedan",
+        "3",
+        "plazas para este\n*curso online.*"
+      ],
+      "vivo": "curso online",
+      "composicion": "cifra gigante",
+      "se_ve": "Un 3 enorme en rojo dentro de la frase",
+      "fuente": {
+        "que": "Pedro, YouTube YYwyR_pYYiY (16 dic 2026): «Es que solo quedan tres plazas para este curso online». Imita la escasez falsa",
+        "minuto": "10:42 a 10:45",
+        "permiso": "publico"
+      }
+    },
+    {
+      "n": 2,
+      "funcion": "la respuesta",
+      "sale": "video",
+      "se_lee": [
+        "Esto te contesta\n*un cliente tiburón:*"
+      ],
+      "vivo": "no me vendas la moto",
+      "composicion": "su voz",
+      "se_ve": "Pedro imita al cliente",
+      "se_mueve": "Pedro contesta con su voz lo que piensa ese cliente y acaba en «yo sé cómo funciona esto por detrás»",
+      "clip": {
+        "archivo": "img/plazas.mp4",
+        "de": 0,
+        "dura": 12.92,
+        "fps": 25,
+        "subtitulos": [
+          {
+            "de": 0,
+            "a": 1.45,
+            "dice": "Oye, el curso es online,"
+          },
+          {
+            "de": 1.45,
+            "a": 3.18,
+            "dice": "lo tienes subido\na una nube,"
+          },
+          {
+            "de": 3.18,
+            "a": 4.68,
+            "dice": "yo sé que no hay plazas,"
+          },
+          {
+            "de": 4.68,
+            "a": 5.56,
+            "dice": "no me vendas la moto,"
+          },
+          {
+            "de": 5.56,
+            "a": 7.58,
+            "dice": "porque ahí directamente\nlo detecto"
+          },
+          {
+            "de": 7.58,
+            "a": 8.76,
+            "dice": "y me voy,"
+          },
+          {
+            "de": 8.76,
+            "a": 10.48,
+            "dice": "porque yo soy un tiburón"
+          },
+          {
+            "de": 10.48,
+            "a": 12.93,
+            "dice": "y yo sé cómo funciona\nesto por detrás."
+          }
+        ]
+      },
+      "fuente": {
+        "que": "Pedro, YouTube YYwyR_pYYiY (16 dic 2026): «Oye, el curso es online, lo tienes subido a una nube, yo sé que no hay plazas, no me vendas la moto»",
+        "minuto": "10:46 a 10:59",
+        "permiso": "publico"
+      }
+    },
+    {
+      "n": 3,
+      "funcion": "reconocerlo",
+      "sale": "imagen",
+      "se_lee": [
+        "3 prisas que\n*no se cree nadie.*"
+      ],
+      "rotulos": {
+        "a1": "Quedan 3 plazas",
+        "b1": "De algo que está subido a una nube.",
+        "a2": "Solo hasta esta noche",
+        "b2": "Y el lunes lo vuelves a abrir.",
+        "a3": "Mañana sube el precio",
+        "b3": "Y dentro de un mes sigue igual."
+      },
+      "vivo": "subido a una nube",
+      "composicion": "lista tachada",
+      "se_ve": "Tres frases de venta tachadas con rotulador rojo",
+      "fuente": {
+        "que": "Pedro, YouTube YYwyR_pYYiY (16 dic 2026): «no le metas escasez falsa, no metas urgencia falsa», «lo tienes subido a una nube»",
+        "minuto": "10:46 a 11:02",
+        "permiso": "publico",
+        "nuestro": "La segunda y la tercera prisa son ejemplos nuestros"
+      }
+    },
+    {
+      "n": 4,
+      "funcion": "el giro",
+      "sale": "imagen",
+      "se_lee": [
+        "Te va a pedir descuento\n*aunque le sobre el dinero.*",
+        "Está acostumbrado a negociar.\nLe gusta, lo disfruta."
+      ],
+      "vivo": "le gusta, lo disfruta",
+      "composicion": "foto a sangre y frase abajo",
+      "se_ve": "Pedro de lado, desconfiando",
+      "fuente": {
+        "que": "Pedro, YouTube YYwyR_pYYiY (16 dic 2026): «siempre negocia, está acostumbrado a negociar», «Puede que tengan dinero», «lo hace por defecto, quiere hacerlo, le gusta, lo disfruta»",
+        "minuto": "9:23 a 9:55",
+        "permiso": "publico"
+      }
+    },
+    {
+      "n": 5,
+      "funcion": "la regla",
+      "sale": "video",
+      "dura": 6,
+      "se_lee": [
+        "Nunca le descuento\n*sin algo a cambio.*"
+      ],
+      "rotulos": {
+        "tu": "Tú",
+        "el": "Él",
+        "d": "Un descuento",
+        "c": "Firma esta semana"
+      },
+      "vivo": "nunca le descuento sin algo a cambio",
+      "composicion": "intercambio",
+      "se_ve": "Una mesa con tu descuento a un lado y lo que él pone al otro",
+      "se_mueve": "El descuento sale hacia el centro, no hay nada enfrente y se vuelve. Cuando él pone su firma, los dos cruzan y cambian de lado",
+      "fuente": {
+        "que": "Pedro, YouTube YYwyR_pYYiY (16 dic 2026): «Nunca le descuento sin algo a cambio a este perfil», «necesitas que firme esta semana»",
+        "minuto": "9:55 a 10:08",
+        "permiso": "publico"
+      }
+    },
+    {
+      "n": 6,
+      "funcion": "para copiar",
+      "sale": "imagen",
+      "se_lee": [
+        "Se lo dices *así:*"
+      ],
+      "rotulos": {
+        "a": "Más entrada",
+        "m1": "Si me das más entrada, te lo ajusto.",
+        "b": "Un pago más rápido",
+        "m2": "Si lo pagas de una vez, te lo bajo.",
+        "c": "Que firme esta semana",
+        "m3": "Si lo firmamos el viernes,\nte respeto ese precio."
+      },
+      "vivo": "un pago más rápido",
+      "composicion": "tres mensajes para copiar",
+      "se_ve": "Lo que pides y la frase para pedirlo",
+      "fuente": {
+        "que": "Pedro, YouTube YYwyR_pYYiY (16 dic 2026): «necesitas más entrada, necesitas un pago más rápido», «necesitas que firme esta semana»",
+        "minuto": "9:58 a 10:08",
+        "permiso": "publico",
+        "nuestro": "Las tres frases para copiar son nuestras"
+      }
+    },
+    {
+      "n": 7,
+      "funcion": "cierre",
+      "sale": "imagen",
+      "se_lee": [
+        "¿Tú qué pides\ncuando te piden\n*un descuento?*",
+        "Ponlo en comentarios."
+      ],
+      "composicion": "foto a un lado",
+      "se_ve": "Pedro mirando a cámara, esperando respuesta",
+      "fuente": {
+        "nuestro": "El cierre. No promete nada",
+        "que": "",
+        "minuto": "",
+        "permiso": ""
+      }
+    }
+  ],
+  "version": 1
+}

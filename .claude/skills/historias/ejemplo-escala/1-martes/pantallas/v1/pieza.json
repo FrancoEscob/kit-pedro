@@ -1,0 +1,174 @@
+{
+  "cuenta": "escala",
+  "red": "instagram",
+  "formato": "historias",
+  "fecha": "2026-12-29",
+  "funcion": "demostracion",
+  "idea": "Qué monta Escala entre que alguien agenda y la llamada, para que aparezca.",
+  "para_que": "Que quien dirige ventas mida cuánta gente se le cae ahí.",
+  "mira": "Cuántos votan «No lo mido».",
+  "cierre": null,
+  "partes": [
+    {
+      "n": 1,
+      "tipo": "imagen",
+      "funcion": "Poner nombre al problema",
+      "se_lee": [
+        "De los que agendan contigo, ¿cuántos *se presentan*?",
+        "Eso es el *show up rate*: los que aparecen en la llamada, de todos los que la agendaron."
+      ],
+      "se_dice": "",
+      "se_ve": "El cristal estriado de Escala.",
+      "se_mueve": "",
+      "a_mano": "Encuesta con tres opciones: «Casi todos», «La mitad» y «No lo mido».",
+      "toca": {
+        "que": "encuesta",
+        "opciones": [
+          "Casi todos",
+          "La mitad",
+          "No lo mido"
+        ],
+        "x": 140,
+        "y": 1090,
+        "ancho": 800,
+        "alto": 400
+      },
+      "fuente": {
+        "que": "Vídeo «Cómo convertir a desconocidos en clientes», 13 dic",
+        "url": "https://www.youtube.com/watch?v=NxLc-ILHAmg",
+        "minuto": "27:21",
+        "cita": "el show up rate, es decir, lo contrario al show up rate es que te dejen tirado",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "fondo": "cristal",
+        "plantilla": "frase",
+        "cuerpo": "grande",
+        "y": 300
+      }
+    },
+    {
+      "n": 2,
+      "tipo": "video",
+      "funcion": "Por qué pasa",
+      "se_lee": [
+        "¿A quién *deja tirado* tu cliente?",
+        "*Pedro Buerbaum*, de Escala"
+      ],
+      "se_dice": "",
+      "se_ve": "Pedro, dentro de una tarjeta de Escala y con su nombre.",
+      "se_mueve": "El vídeo original, con su voz.",
+      "a_mano": "",
+      "fuente": {
+        "que": "Vídeo «Cómo convertir a desconocidos en clientes», 13 dic",
+        "url": "https://www.youtube.com/watch?v=NxLc-ILHAmg",
+        "minuto": "29:11",
+        "cita": "No es lo mismo dejar tirado o tirada a una entidad abstracta, a una marca",
+        "permiso": "publico"
+      },
+      "portada": 1.2,
+      "diseno": {
+        "fondo": "oscuro",
+        "titular": true,
+        "cuerpo": "",
+        "y_rotulo": 290,
+        "y_pie": 1262,
+        "y": 1348,
+        "marco": {
+          "x": 84,
+          "y": 520,
+          "ancho": 912,
+          "alto": 712,
+          "radio": 56,
+          "fondo": "oscuro"
+        },
+        "tomas": [
+          {
+            "archivo": "../material/13dic-marca.mp4",
+            "desde": 8.3,
+            "hasta": 13.42,
+            "recorte": [
+              0.33,
+              0.02,
+              0.56
+            ],
+            "cara": [
+              300,
+              540,
+              520,
+              600
+            ],
+            "dice": [
+              [
+                8.5,
+                "No es lo mismo dejar tirado o tirada"
+              ],
+              [
+                10.76,
+                "a una entidad abstracta, a una marca."
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "tipo": "video",
+      "dura": 8,
+      "funcion": "Cómo lo montamos",
+      "se_lee": [
+        "Qué recibe quien *agenda* con nosotros",
+        "Agenda",
+        "*WhatsApp.* Automático, desde el número de quien lo va a atender.",
+        "*Email.* El mismo recordatorio.",
+        "*Retargeting.* Anuncios con testimonios, para que confíe y no se olvide.",
+        "Llamada"
+      ],
+      "se_dice": "",
+      "se_ve": "Una línea de cristal que va de la agenda a la llamada, con tres avisos.",
+      "se_mueve": "La línea baja y enciende cada aviso cuando llega a él.",
+      "a_mano": "",
+      "fuente": {
+        "que": "Vídeo «Cómo convertir a desconocidos en clientes», 13 dic",
+        "url": "https://www.youtube.com/watch?v=NxLc-ILHAmg",
+        "minuto": "28:53",
+        "cita": "te podemos enviar un mensaje de WhatsApp automatizado desde el número del closer",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "fondo": "oscuro",
+        "dibujo": "sistema.html"
+      }
+    },
+    {
+      "n": 4,
+      "tipo": "imagen",
+      "funcion": "Para medirlo",
+      "se_lee": [
+        "Saca el tuyo de *diciembre*.",
+        "Show up rate",
+        "Los que se presentaron",
+        "Los que agendaron",
+        "Por mucho que mejores el anuncio, quien no aparece no compra."
+      ],
+      "se_dice": "",
+      "se_ve": "La cuenta, dentro de la tarjeta con filo de luz del manual.",
+      "se_mueve": "",
+      "a_mano": "",
+      "fuente": {
+        "que": "Vídeo «Cómo convertir a desconocidos en clientes», 13 dic",
+        "url": "https://www.youtube.com/watch?v=NxLc-ILHAmg",
+        "minuto": "1:31",
+        "cita": "por mucho que estés puliendo y haciendo la mejor publicidad o formando continuamente a tus vendedores, la gente no está apareciendo en tu llamada de venta",
+        "permiso": "publico"
+      },
+      "diseno": {
+        "fondo": "oscuro",
+        "dibujo": "tarjeta.html"
+      }
+    }
+  ],
+  "estilo": "historias",
+  "version": 1
+}

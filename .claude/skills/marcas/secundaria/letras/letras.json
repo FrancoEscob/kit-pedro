@@ -1,0 +1,53 @@
+{
+ "Open Sauce One": [
+  {
+   "archivo": "os400.woff2",
+   "peso": "400",
+   "estilo": "normal"
+  },
+  {
+   "archivo": "os500.woff2",
+   "peso": "500",
+   "estilo": "normal"
+  },
+  {
+   "archivo": "os600.woff2",
+   "peso": "600",
+   "estilo": "normal"
+  },
+  {
+   "archivo": "os700.woff2",
+   "peso": "700",
+   "estilo": "normal"
+  },
+  {
+   "archivo": "os800.woff2",
+   "peso": "800",
+   "estilo": "normal"
+  },
+  {
+   "archivo": "osi400.woff2",
+   "peso": "400",
+   "estilo": "italic"
+  }
+ ],
+ "Instrument Serif": [
+  {
+   "archivo": "instrument-serif-400-normal.woff2",
+   "peso": "400",
+   "estilo": "normal"
+  },
+  {
+   "archivo": "instrument-serif-400-italic.woff2",
+   "peso": "400",
+   "estilo": "italic"
+  }
+ ],
+ "Inter Tight": [
+  {
+   "archivo": "inter-tight-wght-normal.woff2",
+   "peso": "100 900",
+   "estilo": "normal"
+  }
+ ]
+}

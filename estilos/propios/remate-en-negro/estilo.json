@@ -1,0 +1,9 @@
+{
+ "nombre": "Remate en negro",
+ "estado": "a prueba",
+ "cuentas": [
+  "secundaria"
+ ],
+ "descripcion": "Una frase dicha a cámara, en una tarjeta en blanco y negro sobre negro, con una palabra cada vez y el remate en silencio. Para una idea seria que se cierra sola en 8 a 14 segundos, con una pausa de verdad antes del final y sitio a un lado de la cara. No sirve para pasos, listas, humor ni fondos claros.",
+ "programa": true
+}
