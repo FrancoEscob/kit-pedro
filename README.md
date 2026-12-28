@@ -4,18 +4,17 @@ Con este kit, Claude Code hace los reels, carruseles, historias, textos y miniat
 
 ## Instalarlo
 
-Necesitas Claude Code con tu cuenta de Claude de pago ([se baja aquí](https://claude.com/claude-code)), unos 7 GB libres y haber recibido la invitación a este repositorio en tu cuenta de GitHub.
+Necesitas Claude Code con tu cuenta de Claude de pago ([se baja aquí](https://claude.com/claude-code)) y unos 7 GB libres. No hace falta cuenta de GitHub.
 
 Abre Claude Code en cualquier carpeta y pégale esto:
 
 ```text
-Instálame el kit de contenido de Pedro. Está en https://github.com/FrancoEscob/kit-pedro, un repositorio privado al que me han invitado con mi cuenta de GitHub.
+Instálame el kit de contenido de Pedro. Está en https://github.com/FrancoEscob/kit-pedro, un repositorio público.
 
-1. Si faltan Git, GitHub CLI (gh) o Node.js 22 o posterior, instálalos.
-2. Entra en mi cuenta de GitHub con gh. Dime qué página abrir y qué código pegar, y espera a que lo haga. Si la invitación al repositorio está pendiente, acéptala.
-3. Clona el repositorio en C:\kit-pedro si esto es Windows, o en la carpeta kit-pedro de mi carpeta personal si es Mac o Linux. Nunca dentro de OneDrive, iCloud ni Dropbox.
-4. Entra en esa carpeta, lee CLAUDE.md y .claude/skills/herramientas/SKILL.md, y sigue la guía hasta que `node kit.mjs instalar` diga «Todo listo».
-5. Abre estilos.html, dime en qué carpeta ha quedado el kit y pregúntame qué quiero hacer primero.
+1. Si faltan Git o Node.js 22 o posterior, instálalos.
+2. Clona el repositorio en C:\kit-pedro si esto es Windows, o en la carpeta kit-pedro de mi carpeta personal si es Mac o Linux. Nunca dentro de OneDrive, iCloud ni Dropbox.
+3. Entra en esa carpeta, lee CLAUDE.md y .claude/skills/herramientas/SKILL.md, y sigue la guía hasta que `node kit.mjs instalar` diga «Todo listo».
+4. Abre estilos.html, dime en qué carpeta ha quedado el kit y pregúntame qué quiero hacer primero.
 
 No sé programar: haz tú los pasos y cuéntame cada uno en una línea, sin palabras técnicas. Si algo falla, lee el error, arréglalo y sigue. Párate solo si hace falta mi contraseña o que yo pulse algo, y dime exactamente qué tengo que hacer.
 ```
