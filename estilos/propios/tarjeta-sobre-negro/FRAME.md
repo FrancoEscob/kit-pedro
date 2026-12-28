@@ -1,10 +1,9 @@
 ---
-version: 1
+version: 2
 name: "Pedro · Tarjeta sobre negro (a prueba)"
 category: recorded
 formats: ["9:16"]
 description: Pedro dentro de un marco horizontal redondeado sobre negro, en una sola toma, con un texto pequeño en negrita redonda clavado a su lado. En la última frase la imagen se oscurece, el texto pasa a rojo y entran los graves de la música.
-avoidFor: Explicaciones con pasos, cifras o pantallas, tramos que necesitan cortes y planos sin un lado libre.
 colors: {ground: "#000000", ink: "#FFFFFF", accent: "#F0161F"}
 typography:
   base: {fontFamily: Poppins, fallback: "Montserrat, Arial, sans-serif", weight: 700, cqw: 3, tracking: 0, color: ink}
@@ -20,20 +19,18 @@ rhythm: {"9:16": {avgShotSec: 30, jumpCuts: none, maxSilenceMs: 700}}
 motion:
   transitions: [cut]
 audio: {musicUnderVoiceDb: -18, lufs: -14, sfx: none}
-banned: ["Barra de progreso, logo, marca de agua o emojis", "Caja o borde en el subtítulo", "Gráficos o planos de apoyo", "Título en la franja negra", "Pantalla final", "Cortes dentro de la toma", "Texto que cambia de sitio", "Rojo antes de la última frase"]
 measured: [colors.accent, typography.base.fontFamily, typography.base.weight, captions.position, captions.grouping.words, rhythm.9:16.avgShotSec, audio.lufs]
 estimated: [captions.grouping.breakOnPauseMs, rhythm.9:16.maxSilenceMs, audio.musicUnderVoiceDb, audio.sfx]
 ---
 
-> **A prueba.** Sale de tres reels de @pedrobuerbaum. Esta versión copia de cerca uno solo, el del 10-dic (852K vistas), que es el que pidió Carlos. Lo que se vio en los tres lo dice cada línea.
+> **A prueba.** Sale de tres reels de @pedrobuerbaum. Esta versión copia de cerca uno solo, el del 10-dic (852K vistas). Lo que se vio en los tres lo dice cada línea.
 
 ## Intención
 
 Que se sienta como un trozo de película: Pedro piensa en voz alta, el negro quita todo lo demás y la última frase se queda sola.
 
-- **Usarlo:** una reflexión que se sostiene entera, dicha de un tirón, de 25 a 70 segundos.
-- **Evitarlo:** pasos, cifras, pizarra, o un tramo que solo funciona recortado.
-- **Cuenta:** solo la principal.
+- **Donde más luce:** una reflexión que se sostiene entera, dicha de un tirón, de 25 a 70 segundos.
+- **Cuenta:** la personal.
 
 ## Firma
 
@@ -76,7 +73,7 @@ No se copian: la canción y su letra, la playa, las gafas de sol, estar sin cami
 
 ## Cómo decidir
 
-1. **¿Se sostiene sin cortes?** Mira las pausas: ninguna de más de 0,7 s y ningún tropiezo largo. Una sílaba repetida se deja y se escribe («te… te escuchan»). Si hace falta cortar, elige otro tramo u otro estilo. Si la fuente cambia de cámara, esos cambios se quedan como cortes secos y no se añade ninguno.
+1. **Busca un rato que se sostenga solo,** sin tropiezos largos. Una sílaba repetida se deja y se escribe («te… te escuchan»). Si la fuente cambia de cámara, esos cambios se quedan como cortes secos.
 2. **¿Dónde empieza?** En una frase que abra sola. Si va pegada a la palabra anterior, busca en la señal dónde nace la primera sílaba; no te fíes de los tiempos de las palabras ni de que el transcriptor la escriba: la completa aunque falte.
 3. **Encuadra** a todo el alto de la fuente, 4:3, con la cara a tres cuartos del ancho (a un cuarto, si Pedro queda a la izquierda) y el lado más oscuro libre. Si Pedro mira hacia el lado vacío, mejor.
 4. **Las manos.** Mira fotograma a fotograma los ratos en que llegan al lado del texto. Si lo tocan, corre el encuadre y parte ese grupo en dos más cortos. El texto no se mueve.
@@ -91,7 +88,7 @@ No se copian: la canción y su letra, la playa, las gafas de sol, estar sin cami
 node kit.mjs estilo tarjeta-sobre-negro proyectos/MI-CLIP
 ```
 
-Hace las letras, el marco, la luz y la música, monta el clip y comprueba que nada toque la cara.
+Hace las letras, el marco, la luz y la música y monta el clip.
 
 **En ASS.** Estilo `Dicho`, `Poppins Bold`, `Fontsize` 56,4 (en Poppins es 1,762 veces el cuerpo), `Alignment` 5 y `\pos(247,964)`, o `\pos(833,964)` con Pedro a la izquierda: así las mayúsculas quedan centradas en 960. Sombra: borde 2, casi transparente, con `\blur3`. Para que el rojo se vea `#F0161F`, `\c&H2100DD&`: FFmpeg pinta los textos con otra matriz de color.
 

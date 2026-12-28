@@ -1,10 +1,9 @@
 ---
-version: 1
+version: 2
 name: "Pedro · Tarjeta vertical sobre negro (a prueba)"
 category: recorded
 formats: ["9:16"]
 description: "A PRUEBA, dos reels. Pedro dentro de un marco vertical redondeado sobre negro. Subtítulo de una o dos palabras, palabras que crecen sobre el pecho, tarjetas blancas donde una frase se escribe sola y planos de apoyo en blanco y negro. Para @pedrobuerbaum.business."
-avoidFor: "Tramos de pizarra, explicaciones con pasos o cifras, y primeros planos sin pecho donde poner el texto."
 colors: {ground: "#000000", ink: "#FFFFFF", accent: "#FFFFFF", card: "#FFFFFF", label: "#000000"}
 typography:
   base: {fontFamily: "Schibsted Grotesk", fallback: "Inter, Arial, sans-serif", weight: 600, cqw: 4.45, color: ink}
@@ -23,7 +22,6 @@ motion:
   broll: {everySec: 12, maxSec: 6, kind: [stock]}
 surfaces: {background: solid, shadow: soft, radiusPx: 64}
 audio: {musicUnderVoiceDb: -20, lufs: -14, sfx: none}
-banned: ["Sacar algo fuera del marco", "Color en los textos o en los planos de apoyo", "Fundidos entre planos", "Zoom sobre Pedro", "Logo, barra de progreso o pantalla final"]
 measured: [colors.ground, colors.card, captions.position, captions.grouping.words, surfaces.radiusPx, audio.lufs]
 estimated: [typography.base.fontFamily, typography.base.cqw, typography.emphasis.cqw, typography.small.cqw, captions.emphasis.rate, captions.grouping.breakOnPauseMs, rhythm.9:16.avgShotSec, rhythm.9:16.maxSilenceMs, motion.broll, audio.musicUnderVoiceDb]
 ---
@@ -34,8 +32,7 @@ estimated: [typography.base.fontFamily, typography.base.cqw, typography.emphasis
 
 Que una frase corta suene a sentencia. El negro aísla a Pedro, y el blanco de las tarjetas da el golpe.
 
-- **Usarlo:** una opinión a cámara, en plano medio, que tenga una frase para recordar y algo que se niegue.
-- **Evitarlo:** pizarra, pasos, cifras o un plano tan cerrado que no quede pecho.
+- **Donde más luce:** una opinión a cámara, en plano medio, que tenga una frase para recordar y algo que se niegue.
 
 ## Firma
 
@@ -58,7 +55,7 @@ Sobre 1080 × 1920, 25 fotogramas por segundo. Lo que no lleva etiqueta está me
 
 ### La frase que se recuerda va en blanco
 - **Función:** quitar la cara un momento y obligar a leer.
-- **Cuándo entra:** con una orden, la tesis o lo que se niega. Una o dos por clip, con 8 s o más entre ellas. La primera, si se puede, antes del segundo 5.
+- **Cuándo entra:** con una orden, la tesis o lo que se niega. En los reels hay una o dos, y la primera llega en los primeros segundos.
 - **Se mantiene:** palabras textuales de Pedro, de tres a cinco, y la que importa abajo en negrita. Se pueden dejar fuera «y» o «que».
 - **Formas vistas:** el final de la primera frase («contra la / irrelevancia»); una negación con la palabra tachada («No depende / de un contrato»).
 - **Por qué:** después de tanto negro, un cuadro blanco no se puede pasar por alto.
@@ -78,25 +75,24 @@ Sobre 1080 × 1920, 25 fotogramas por segundo. Lo que no lleva etiqueta está me
 - **Se mantiene:** blanco y negro, manos, espaldas o gente movida; ninguna cara reconocible ni marca. Zona de abajo tranquila, para que se lea el subtítulo.
 - **Formas vistas:** alguien con su bolso que sale del trabajo; un oficinista de espaldas frente a su ordenador.
 - **Por qué:** el gris separa lo ajeno de lo de Pedro.
-- **En un tema nuevo:** un plano por cosa nombrada, y que entre ellos cuenten algo: una caja que se dibuja y después se cierra. Hasta 6 s seguidos y un tercio del clip `[decisión]`; si necesitas más, falta Pedro: elige otro tramo.
+- **En un tema nuevo:** un plano por cosa nombrada, y que entre ellos cuenten algo: una caja que se dibuja y después se cierra.
 
 ## Anécdotas
 
 - La luz de sol, las gafas, el puerto, el bolso y el ascensor.
-- Un golpe grave de medio segundo con cada tarjeta. Está en el reel (medido, sin escuchar), pero las reglas de Pedro no admiten efectos de sonido: **no va**.
+- Un golpe grave de medio segundo con cada tarjeta. Está en el reel (medido, sin escuchar). El kit no trae ninguno.
 - Se salta palabras en el subtítulo («gente dispuesto trabajar»). Aquí se escribe todo lo que se oye.
 - Cinco cambios de imagen en los primeros diez segundos: solo en una de las dos piezas.
 
 ## Cómo decidir
 
-1. **Mira quién está en cámara.** Pedro tiene que estar a cámara, en plano medio, en la primera y la última frase y en más de la mitad del tramo. Si no, este estilo no va.
-2. **Reparte los recursos antes de montar:** qué crece al abrir, qué va en blanco, qué se tacha, qué se ve, qué crece al cerrar.
-3. **Si una tarjeta y un plano de apoyo coinciden,** gana la tarjeta.
-4. **Nada escrito toca la cara.** Si Pedro mira la hoja, la barbilla baja: baja el bloque hasta 30 px (renglón grande en y = 1374) o cambia el encuadre.
-5. **Las manos sí pueden pasar por detrás del texto:** en el reel pasa todo el tiempo y con el subtítulo fijo no se evita. Es una excepción a las reglas generales y Pedro no la aprobó.
-6. **Los planos claros se bajan** hasta que el blanco del subtítulo se lea en un móvil.
-7. **Material oscuro:** aclarar los medios de todo el plano por igual, sin tocar el color.
-8. **Se monta con su programa** y un plan. No animes las tarjetas a mano.
+1. **Reparte los recursos antes de montar:** qué crece al abrir, qué va en blanco, qué se tacha, qué se ve, qué crece al cerrar.
+2. **Si una tarjeta y un plano de apoyo coinciden,** gana la tarjeta.
+3. **La barbilla.** Si Pedro mira la hoja, la barbilla baja: baja el bloque hasta 30 px (renglón grande en y = 1374) o cambia el encuadre.
+4. **Las manos pasan por detrás del texto:** en el reel pasa todo el tiempo, porque el subtítulo está fijo.
+5. **Los planos claros se bajan** hasta que el blanco del subtítulo se lea en un móvil.
+6. **Material oscuro:** aclarar los medios de todo el plano por igual, sin tocar el color.
+7. **Se monta con su programa** y un plan. No animes las tarjetas a mano.
 
 ## Cómo se monta
 
@@ -115,9 +111,9 @@ Si el tramo no nombra nada que se vea, el clip va sin planos de apoyo: solo Pedr
 
 ## Planos de apoyo
 
-**El kit no los trae: sus licencias dejan usarlos en un clip, pero no repartirlos sueltos.** El ejemplo nombra cuatro, que se bajan gratis y sin cuenta y se dejan en `proyectos/MI-CLIP/planos/`:
+**El kit no los trae: sus licencias dejan usarlos en un clip, pero no repartirlos sueltos.** Cuatro que van bien, gratis y sin cuenta. Se dejan en `proyectos/MI-CLIP/planos/` y se nombran en `imagenes` así: `{"tipo": "apoyo", "hasta": 21.56, "archivo": "planos/portatil.mp4", "desde": 1.0, "recorte": [800, 0, 904, 1080], "luz": 1.35, "techo": 225, "contraste": 1.15}`.
 
-| Archivo del ejemplo | Dónde está |
+| Archivo | Dónde está |
 |---|---|
 | `portatil.mp4` | Coverr, «A casual man typing on a laptop» |
 | `dibujo.mp4` | Coverr, «Sketching a 3D rectangle» |

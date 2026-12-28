@@ -1,6 +1,0 @@
-<!-- Cada columna de líneas pierde a los que se van: 400, 200, 150 y 30 -->
-<h1 style="line-height:1.1;font-size:76px">{{1}}</h1><canvas id="cv" width="1080" height="700" style="left:0;top:360px"></canvas>
-<style>.n{top:1076px;font-weight:700;font-size:72px;letter-spacing:-.05em}.e{top:1156px;font-weight:500;font-size:35px;letter-spacing:-.03em;color:#DCE4EA}</style>
-<div class="l n" style="left:72px">{{n1}}</div><div class="l n" style="left:310px">{{n2}}</div><div class="l n" style="left:548px">{{n3}}</div><div class="l n" style="left:786px;color:#BFE0F0">{{n4}}</div>
-<div class="l e" style="left:72px">{{e1}}</div><div class="l e" style="left:310px">{{e2}}</div><div class="l e" style="left:548px">{{e3}}</div><div class="l e" style="left:786px">{{e4}}</div>
-<script>const X=$('#cv').getContext('2d'),V=[400,200,150,30],P=10;anima(t=>{X.clearRect(0,0,1080,700);V.forEach((v,i)=>{const k=tr(t,.2+i*.35,.8,E.io),h=mix(400,v,k)/400*670,x0=72+i*238,x1=x0+222;for(let y=695;y>0;y-=P){const den=695-y<h,g=den?.8*P/2:.09*P/2;X.fillStyle=i===3&&den?'#BFE0F0':'#F6F8FA';const q=x=>y+2.4*Math.sin(x/1080*9.7+.6+y/440)+Math.sin(x/1080*20.7+2.5);X.beginPath();for(let m=0;m<=8;m++)X.lineTo(mix(x0,x1,m/8),q(mix(x0,x1,m/8))-g);for(let m=8;m>=0;m--)X.lineTo(mix(x0,x1,m/8),q(mix(x0,x1,m/8))+g);X.fill()}})},2.3)</script>

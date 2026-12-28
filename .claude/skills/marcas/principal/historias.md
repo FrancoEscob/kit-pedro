@@ -1,13 +1,10 @@
 # Historias de la principal, @pedrobuerbaum
 
-De dónde sale: **P** propuesta nuestra que nadie ha confirmado. **No hay ninguna historia de esta cuenta entre lo que se ha estudiado.**
+**P** es propuesta nuestra que nadie ha confirmado. No se ha estudiado ninguna historia real de esta cuenta: mira lo último que publicó antes de hacer una.
 
 ```json
 {"dias": {},
- "si_falta": {"prueba": "dia_a_dia", "invitacion": "dia_a_dia"},
- "ventas_por_semana": 0,
- "espanol": "de_tu",
- "prohibido": {"leads": "aquí no van palabras del oficio", "closer": "aquí no van palabras del oficio", "high ticket": "aquí no van palabras del oficio"}}
+ "si_falta": {"prueba": "dia_a_dia", "invitacion": "dia_a_dia"}}
 ```
 
 ```css
@@ -17,35 +14,22 @@ De dónde sale: **P** propuesta nuestra que nadie ha confirmado. **No hay ningun
 
 ## Para qué es
 
-**Esta cuenta no enseña: cuenta.** Actitud ante la vida, lo que está haciendo y decisiones suyas. Lo que se explica con un esquema o una cuenta va en la secundaria.
+**Esta cuenta cuenta; la de negocios enseña y vende.** Aquí va su vida: lo que está haciendo, lo que decide, el rancho, el deporte, los hábitos, sus negocios como parte de sus días. Se habla como con un amigo que no tiene empresa.
+
+**Varias historias abiertas a la vez,** para que cueste dejar de seguirlo: empezar algo y no cerrarlo, contar qué salió mal hoy, volver otro día.
 
 ## De dónde sale
 
-- **Casi todo lo graba él con el móvil, ese día.** El trabajo aquí es elegir, ordenar y quitar. Sin material suyo de esa semana, no hay historias: no se rellena con cortes de los vídeos de negocio.
-- Una frase suya de un vídeo sirve si detrás hay una escena o una decisión.
-- Su vida, su familia, dónde está y con quién: se le pregunta cada vez.
+Lo mejor lo graba él con el móvil, ese día. El trabajo es elegir, ordenar y quitar. Si no hay nada grabado, vale algo que haya contado de su vida en un vídeo, y se le puede pedir lo que haría falta.
 
-## Sin días fijos
-
-Cuando hay algo que contar. Formas que le van (P):
-
-| Forma | Cómo |
+| Forma (P) | Cómo |
 |---|---|
-| **Historia abierta** | Empieza algo y no lo cierra: qué está intentando, qué salió mal hoy. Sigue otro día |
-| **Una decisión** | Qué eligió, qué dejó y por qué. De una a tres pantallas |
+| **Historia abierta** | Qué está intentando. Sigue otro día |
+| **Una decisión** | Qué eligió, qué dejó y por qué |
 | **Un momento** | Una sola pantalla, sin explicarla |
 
-## Cómo se ve
+## Cómo se ve (P)
 
-- Su foto o su vídeo a pantalla completa. **Que la edición no se note**.
+- Su foto o su vídeo a pantalla completa. Es algo que le está pasando, así que se toca poco.
 - Una frase pequeña y blanca, sin caja. O ninguna.
-- Negro o crema si no hay imagen. Sin papel marrón, sin azul y sin dibujos.
-- Nada se mueve, salvo lo que él grabó.
-
-## Cómo se acaba
-
-No pide nada. Una pregunta de vez en cuando, si de verdad quiere saberlo. **Aquí no se vende.**
-
-## Qué no
-
-Nada que parezca de quien vende humo, ni frases sentimentales, ni coches, relojes o lujo.
+- Negro o crema si no hay imagen.

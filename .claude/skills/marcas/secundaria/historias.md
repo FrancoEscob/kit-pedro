@@ -1,13 +1,10 @@
 # Historias de la secundaria, @pedrobuerbaum.business
 
-De dónde sale: **P** propuesta nuestra que nadie ha confirmado. No se ha estudiado todavía ninguna historia real de esta cuenta.
+Pedro explica negocios a quien ya tiene uno. Lo marcado con **P** es propuesta nuestra: todavía no se ha estudiado ninguna historia real de esta cuenta.
 
 ```json
 {"dias": {"lunes": "dolor", "martes": "prueba", "miercoles": "creencias", "jueves": "invitacion", "viernes": "ligera", "sabado": "dia_a_dia", "domingo": "valor"},
- "si_falta": {"prueba": "demostracion", "invitacion": "valor"},
- "ventas_por_semana": 1,
- "espanol": "de_tu",
- "prohibido": {"un ejemplo": "se dice con «imagina»", "mi pollería": "se llama La Pollería"}}
+ "si_falta": {"prueba": "demostracion", "invitacion": "valor"}}
 ```
 
 ```css
@@ -17,47 +14,22 @@ De dónde sale: **P** propuesta nuestra que nadie ha confirmado. No se ha estudi
 
 ## Los días
 
-Es una propuesta: manda el orden que acuerde el equipo.
+Lunes, dolor. Martes, prueba social. Miércoles, cambio de creencias. Jueves, la venta. Viernes, algo ligero. Sábado, su vida. Domingo, valor. Si te dicen otro orden, manda ese.
 
-| Día | Función | Pantallas |
-|---|---|---|
-| Lunes | Dolor | 3 o 4 |
-| Martes | Prueba social. Sin caso con permiso, demostración | 3 o 4 |
-| Miércoles | Cambio de creencias | 2 o 3 |
-| Jueves | Invitación. Sin oferta confirmada, valor | 4 |
-| Viernes | Ligera | 1 |
-| Sábado | Día a día | 1 o 2 |
-| Domingo | Valor | 3 o 4 |
-
-**Se vende un día por semana.**
+Se sale a diario y no se pide algo todos los días: así, el jueves, quien lo sigue lleva una semana recibiendo.
 
 ## Quién habla y cuánto se le ve
 
-Pedro, en primera persona y sin suavizar. Que se le vea.
+Pedro, en primera persona. Que se le vea: los mejores cortes son cuando imita a alguien, cuando dibuja y cuando se le escapa un taco.
 
-- **Casi la mitad de las pantallas son un corte suyo.** Los mejores: cuando imita a alguien, cuando dibuja y cuando se le escapa un taco.
-- El texto escrito, con sus palabras de ese minuto. *Leads* se queda.
-- Fotos de `fotos/`, una vez por semana cada una. Con la boca cerrada.
+## Cómo se ve (P)
 
-## Cómo se ve
-
-- **Su papel marrón, su letra y sus manos** antes que un fondo liso. `papel` es el suyo, vacío; `papel-mano.webp` lleva su mano con el rotulador.
-- **Oscuro**, para conversaciones y pasos. **Claro**, para una cuenta con dos caminos. Dos seguidas del mismo fondo, solo si una sigue a la otra.
-- Open Sauce One, y una sola expresión en Instrument Serif cursiva: la que cambia la frase.
-- El azul claro, solo como acento sobre negro.
-- Texto a la izquierda. Los subtítulos, centrados. Con caja negra sobre papel escrito o una pared de color claro.
+- **Su papel marrón, su letra y sus manos** cuentan más que un fondo liso. `papel` es el suyo, vacío; `papel-mano.webp` lleva su mano con el rotulador.
+- **Oscuro**, para conversaciones y pasos. **Claro**, para una cuenta con dos caminos.
+- Open Sauce One, y en Instrument Serif cursiva la expresión que cambia la frase.
+- El azul claro, como acento sobre negro.
+- Texto a la izquierda. Los subtítulos, centrados, y con caja negra sobre papel escrito o pared clara.
 
 ## Cómo se acaba
 
-La secuencia no se despide. Solo la invitación pide algo, y una cosa. Lo demás acaba en una encuesta, una caja o algo que hacer mañana.
-
-## Qué no
-
-- Pantallas cargadas: pocas cosas, y sobrias.
-- Nada que parezca de quien vende humo, ni frases sentimentales, ni coches, relojes o lujo.
-- Suavizar lo que dice.
-- Frases de consultora, barras que no dicen qué miden y secuencias sin nada que tocar.
-
-## Muestras
-
-`historias/ejemplo-semana/ver.html`.
+La secuencia no se despide. El jueves pide una cosa y dice qué se lleva quien la haga. Los demás días acaba en la escena, en una pregunta que apetece contestar o en algo que hacer mañana.

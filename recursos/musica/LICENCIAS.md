@@ -9,4 +9,4 @@ Una sola pista, para las dos cuentas. **Nadie la ha escuchado todavía:** se eli
 - `node kit.mjs mezclar` ya sabe usarla: lee desde el segundo 20, porque antes sube desde el silencio, y no llega al 101, donde sube de golpe.
 - Queda entre 18 y 22 dB por debajo de la voz, según la ficha del estilo. Todo junto sale a −14 LUFS.
 
-El detalle de la licencia está en `contemplacion.licencia.txt`. «Remate en negro» no usa esta pista: su música la genera el propio programa.
+El detalle de la licencia está en `contemplacion.licencia.txt`.

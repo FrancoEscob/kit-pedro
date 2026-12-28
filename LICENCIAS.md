@@ -4,11 +4,11 @@ Este kit es para el equipo de Pedro y Escala. Lo de fuera que trae se puede usar
 
 ## Letras
 
-Todas, con licencia **SIL Open Font License 1.1**: Inter, Inter Tight, Fraunces, Playfair Display, Poppins, Schibsted Grotesk y Arimo (`recursos/letras/`), y Open Sauce One, Instrument Serif, Archivo, Caveat e Inter Tight (carruseles, historias y miniaturas). Se pueden usar y repartir, y no se pueden vender sueltas. Playfair Display tiene el nombre reservado: su archivo está sin modificar, y quien lo cambie tiene que ponerle otro nombre. Autores y textos, en `recursos/letras/` y en `.claude/skills/carruseles/letras/LICENCIAS.md`.
+Todas, con licencia **SIL Open Font License 1.1**: Inter, Inter Tight, Fraunces, Playfair Display, Poppins y Schibsted Grotesk (`recursos/letras/`), y Open Sauce One, Instrument Serif, Archivo, Caveat e Inter Tight (carruseles, historias y miniaturas). Se pueden usar y repartir, y no se pueden vender sueltas. Playfair Display tiene el nombre reservado: su archivo está sin modificar, y quien lo cambie tiene que ponerle otro nombre. Autores y textos, en `recursos/letras/` y en `.claude/skills/carruseles/letras/LICENCIAS.md`.
 
 ## Música
 
-`contemplacion.mp3`, de Joth: **CC0**, dominio público. La de «Remate en negro» la genera el programa.
+`contemplacion.mp3`, de Joth: **CC0**, dominio público.
 
 ## Estilos
 
@@ -19,7 +19,7 @@ Todas, con licencia **SIL Open Font License 1.1**: Inter, Inter Tight, Fraunces,
 
 - **Fotos y vídeos de Pedro:** salen de sus vídeos y reels públicos. Cada una dice de cuál en su `fotos.json`. Son para sus cuentas y Escala, no para otras marcas.
 - **Logo, cristal e iconos de Escala:** de su manual de marca. Solo para Escala y la secundaria.
-- **Objetos en 3D, imprenta y anuncios** de `.claude/skills/carruseles/biblioteca/`: vienen de los carruseles de Miguel. Los anuncios son inventados.
+- **Las muestras de `galeria/`:** hechas por nosotros con sus vídeos públicos. Las personas que no son Pedro están generadas con IA y no existen.
 
 ## Programas
 
@@ -29,5 +29,5 @@ Todas, con licencia **SIL Open Font License 1.1**: Inter, Inter Tight, Fraunces,
 
 ## Lo que no viene, y por qué
 
-- **Los planos de apoyo** de «Tarjeta vertical» son de Coverr y Mixkit: se pueden usar en un clip, pero no repartir sueltos. La ficha del estilo dice dónde están.
+- **Los planos de apoyo** que recomienda «Tarjeta vertical» son de Coverr y Mixkit: se pueden usar en un clip, pero no repartir sueltos. La ficha del estilo dice dónde están.
 - **Los reels ajenos** que se estudiaron para hacer los estilos.

@@ -1,103 +1,90 @@
 ---
 name: carruseles
-description: Hace carruseles de cualquier tipo (quietos, animados, mezcla de imagen y vídeo, o solo texto) para las marcas que tienen carpeta en `marcas/`, y los corrige lámina a lámina. Elige la idea, escribe, dibuja, comprueba y deja un archivo por lámina, y PDF para LinkedIn. Úsala con «hazme un carrusel de este vídeo», «diez para esta semana», «ideas para carruseles», «cambia la lámina 3», «uno como este», un carrusel hecho en Figma que hay que retocar, o una nota de Carlos, Miguel o Pedro. No es para copiar el diseño de otra cuenta (`diseno-carruseles`), ni para reels, historias o miniaturas.
+description: Hace carruseles de principio a fin para las marcas de `marcas/` (Escala y las dos cuentas de Pedro Buerbaum). Encuentra qué merece guardarse de un material, lo cuenta, inventa la imagen, dibuja las láminas y las corrige. Úsala con «hazme un carrusel de este vídeo», «ideas para carruseles», «cambia la lámina 3», «uno como este», o una nota del equipo sobre un carrusel. No es para reels, historias ni miniaturas.
 ---
 
 # Carruseles
 
-Un carrusel es una carpeta: `pieza.json` (el texto, las fuentes, el cierre), un dibujo por lámina y sus imágenes. El programa lo comprueba y lo saca. **Esta guía vale para todas las marcas. Lo propio de cada una está en `../marcas/<marca>/`: `marca.md` y `carruseles.md`. Si no coinciden, manda la marca.**
+Alguien está en el sofá pasando el dedo. No te estaba buscando. Un carrusel funciona cuando esa persona se para, quiere ver la siguiente y al final lo guarda porque el lunes le va a hacer falta, o se lo manda a su socio porque ahí está lo que lleva meses intentando decirle.
 
-## Lo que manda
+Trabajas como director creativo: piensas, dibujas, miras y cambias. Esta guía te da criterio, no pasos. Si alguien del equipo pide algo que choca con ella, se hace lo que pide.
 
-1. **El permiso va primero.** Cada fuente y cada foto dicen si se pueden usar, en qué cuenta y hasta cuándo. Sin eso el programa no dibuja nada.
-2. **Nada inventado.** Ni en boca de Pedro, ni una cifra, ni una oferta. Lo nuestro se escribe como nuestro en `fuente`.
-3. **Cada lámina deja algo que se puede usar:** un paso, una cuenta, un ejemplo o una frase para copiar. Si se tapa y no se pierde nada, sobra.
-4. **Tiene que ser de esa marca.** En las cuentas de Pedro, al menos la mitad de las láminas conservan palabras suyas de ese minuto. No se le suaviza.
-5. **La portada funciona quieta**, en su primer fotograma.
-6. **Ninguna lámina repite la composición de la anterior.**
-7. **Una nota cambia lo que dice la nota.** Lo demás queda idéntico, byte por byte.
-8. **Nada se publica desde aquí.**
+**Lee antes:** `marcas/<marca>/marca.md` y `carruseles.md`, el `estilo.md` del estilo que vayas a usar con sus ejemplos, en `galeria/carruseles/` del kit, y `comun/voz-de-pedro.md` si habla él. `marcas/` y `comun/` están al lado de esta carpeta. Cómo se dibuja está en `referencias/tecnica.md`. El carrusel va en `proyectos/`, con un `PROYECTO.md` que dice qué te pidieron y de qué vídeo y minuto sale.
 
-## Primero, qué te han pedido
+## Qué se lleva quien lo lee
 
-Abre `referencias/pedidos.md` y busca el pedido: una pieza suelta, varias juntas, corregir, algo ya publicado, lo que manda Pedro por el móvil, un lanzamiento, un Figma, una reunión, «uno como el de este», otra marca, o una semana sin material nuevo. Cada uno dice qué preguntar y dónde parar.
+Lee el material entero antes de elegir. El resumen de un vídeo no le sirve a nadie; lo que vale es cómo lo hace esa persona, con sus números, y qué pasa cuando sale mal.
 
-Hacen falta tres datos: **la cuenta**, **el material** (un vídeo con su transcripción por minutos, o el texto ya escrito) y **el cierre** (qué se pide, qué se entrega, quién lo confirmó y hasta cuándo). Si falta uno que cambia el resultado, se pregunta todo junto y una sola vez. Sin cierre confirmado se hace uno que no promete nada, y se dice.
+Quien lee dirige un negocio y es listo. Si ante una lámina puede contestar «ya, claro», le has dado un consejo. «Contesta rápido» lo sabe todo el mundo. En cambio, cuánto se tarda de media, qué cuesta esa demora en sus propias cuentas y qué mensaje se manda en el primer minuto es algo que no tenía. Cuando una lámina se queda en qué hacer, vuelve a la fuente a por el cómo y el porqué. Se da entero, sin guardarse la parte buena.
 
-## Qué tipo de carrusel
+Se guarda lo que se va a consultar: una cuenta que uno rehace con lo suyo, un mensaje para copiar, un criterio para decidir, un orden. Se manda lo que retrata a alguien: ese comercial, ese socio, uno mismo. Antes de escribir, di a quién le pasa esto, en qué momento, y qué hará distinto mañana. Si no sale en una frase, todavía no tienes el carrusel.
 
-Lo deciden la cuenta, la red y la idea, por este orden.
+## Cómo se cuenta esta idea
 
-| Tipo | Cuándo |
-|---|---|
-| **Quieto** | Una lista, una tabla, mensajes para copiar, una opinión con su foto. En LinkedIn, siempre |
-| **Solo texto** | Una escena o un argumento que se sostiene leyéndolo |
-| **Animado** | Hay que ver cómo pasa algo: una cuenta que se reparte, un recorrido que se corta |
-| **Mixto** | De una a tres láminas lo necesitan, o hay un trozo de Pedro que vale más con su voz |
+La estructura sale de la forma que tiene la idea. Mira cómo cambian estos, todos de verdad:
 
-**La prueba:** si la imagen quieta del final cuenta lo mismo, va quieta.
+- **Un método que se destapa.** La portada enseña el esquema completo, tapado. Cada lámina descubre una pieza y se pasa el dedo para completarlo (Hormozi con su guion de venta; Cameron England con el organigrama de una agencia).
+- **Una escalera.** Cuatro frases construidas igual en las que cambia una palabra: qué pregunta el principiante, el intermedio, el experto y el maestro. Cada una deja en mal lugar a la anterior. Cuatro láminas, sin pedir nada (Hormozi).
+- **Una verdad incómoda, golpeada desde varios sitios.** Cada lámina se sostiene sola y aprieta más, hasta que la última la convierte en una tarea para esta noche (Hormozi).
+- **Un caso.** Lo que esa persona decía, lo que de verdad pasaba, lo que se cambió, y la cifra de antes tachada junto a la de después.
+- **Una cuenta.** Cada lámina empieza en el número donde acabó la anterior, y quien lee va gastando el dinero contigo.
 
-## Los pasos
+No es una carta para elegir. Pregúntate qué tiene tu idea: ¿algo que se completa, que se cae, dos personas que no se entienden, una excusa que se repite? Ahí está tu orden, tu ritmo y cuántas láminas pide.
 
-`C` es `node kit.mjs carrusel`, desde la carpeta del kit. La pieza va en `proyectos/`, nunca dentro de la guía. **Se crea con `C nuevo proyectos/mi-carrusel …`** y las demás órdenes llevan esa misma ruta.
+**La portada abre y la segunda cumple.** La portada deja una pregunta concreta en la cabeza, y si contesta sola nadie pasa. La segunda empieza a contestarla y se entiende sin haber visto la primera, porque Instagram vuelve a enseñar el carrusel por ahí.
 
-**1. Leer** `../comun/voz-de-pedro.md` si habla él, `../comun/fuentes-y-permisos.md`, la carpeta de la marca, las reglas vivas de `../comun/notas-y-reglas.md` y el material entero.
+**Cada lámina sale de la anterior.** Lee los titulares seguidos: tienen que contarlo ellos solos, en el orden en que las cosas ocurren. La que se puede quitar sin que se note, sobra. Acaba donde acaba la idea.
 
-**2. Elegir la idea** con `referencias/guion.md`. Si piden ideas, se entregan diez y se para. Se descarta lo publicado o en marcha.
+**El cierre es el paso siguiente de esa misma idea**, y uno solo. Si hay algo que ofrecer, dice qué va a saber o conseguir quien lo pida; lo que recibe va después. No te inventes una oferta que nadie te ha dado. A veces el mejor final no pide nada.
 
-**3. Escribir todo el texto antes de dibujar.**
+## Cómo se escribe
 
-```bash
-C esqueletos                  # las composiciones para partir
-C nuevo proyectos/mi-carrusel --cuenta secundaria --formato quieto --laminas 7 --portada foto-con-chat
-C textos proyectos/mi-carrusel --transcripciones CARPETA    # titulares seguidos, permisos, cifras y citas
-```
+Empieza por lo que pasa, con quien le pasa, y deja la conclusión para después. Frases enteras, con su verbo, como se dirían en voz alta. Quitar letra no es quitar contenido: lo que desaparece son los rodeos; el dato y el porqué se quedan, y casi siempre caben mejor dentro del dibujo que en un párrafo debajo.
 
-Si los titulares solos no cuentan la idea, no se dibuja nada.
+Lo que firma Pedro se escribe con él delante: abre el minuto y parte de cómo lo dijo. Se acorta y se ordena, sin cambiar lo que dice. Si dices que hizo algo, que ganó algo o que un cliente suyo consiguió algo, es porque lo contó. Un ejemplo tuyo para que se entienda mejor es bienvenido y se nota que es un ejemplo: «imagina que…».
 
-**4. Dibujar.** Con el estilo que diga la marca, `referencias/estilos.md` para componer, `referencias/formato.md` para los nombres y, si algo se mueve, `referencias/movimiento.md`. Se parte de un esqueleto, de la muestra de un estilo o de un ejemplo. Primero la portada y la lámina más difícil.
+## El concepto visual
 
-**5. Comprobar y mirar.**
+La imagen no ilustra el tema. Pone delante de los ojos **lo que le está pasando** a esa persona. Para llegar ahí:
 
-```bash
-C comprueba proyectos/mi-carrusel       # ERROR se arregla, EN ESPERA lo confirma alguien, AVISO se decide
-C foto proyectos/mi-carrusel            # todas, en grande y a tamaño de móvil
-C tira proyectos/mi-carrusel 2 4        # la acción en nueve fotogramas
-```
+1. **Dilo en una frase con alguien, un verbo y algo en juego.** «Vender más» es un tema. «Gasta en traer gente a una puerta que nadie abre» ya se puede ver.
+2. **Busca muchas y muy separadas entre sí** antes de quedarte con una. Tomar al pie de la letra una frase suya. Hacerle a la cosa lo que dice el titular. Cambiarla de tamaño o ponerla donde no toca. Enseñar el segundo de antes, o el de después. La cara de quien lo está sufriendo. Que las letras, o la propia lámina, hagan lo que dicen. Las primeras que salen son las que se le ocurren a cualquiera.
+3. **Quédate con la que solo vale para esta idea.** Si serviría para otro carrusel, si hay que explicarla o si es una metáfora encima de otra, sigue buscando.
+4. **Tapa el titular:** se tiene que ver que pasa algo, y dar curiosidad. **Tapa la imagen:** al titular le tiene que faltar algo. Si dicen lo mismo, sobra uno. El titular pone lo que la imagen no puede enseñar: la cifra, quién, la consecuencia.
 
-**Se abren todas**, con la lista de `referencias/revisar.md`. El programa no ve si una idea es floja, si Pedro sale mal o si algo da vergüenza.
+Cuatro muy distintos, de temas que no son los nuestros:
 
-**6. Sacar y entregar.**
+- *Cada reunión semanal cuesta dinero.* Un taxímetro encendido en medio de la mesa de juntas: «Esta va por 380 €». La imagen es el gasto corriendo; la frase, lo que marca.
+- *La web tarda seis segundos en abrir.* La portada, casi vacía, con la ruedecita de carga en el centro. En la segunda: «Ya se ha ido». Quien pasa el dedo acaba de hacer de cliente.
+- *Subió los precios y se quedó sin el cliente que más se quejaba.* Una mujer cena sola en su restaurante lleno, feliz, con el teléfono boca abajo. El titular pone lo que no se ve: a quién ha dejado de coger las llamadas.
+- *Nadie lee las condiciones.* Solo letra: empieza enorme y se va encogiendo hasta que hay que acercarse. Lo importante está en la última línea.
 
-```bash
-C saca proyectos/mi-carrusel                    # versiones/v1/instagram/para-subir/01.png, 02.mp4…
-C saca proyectos/mi-carrusel --red linkedin     # imágenes y PDF, con lo que cambie en redes/linkedin.json
-C pagina proyectos/ver.html proyectos/mi-carrusel         # una sola página para mirarlo en el móvil
-```
+Una lámina de dentro puede no llevar imagen. Una cuenta, una tabla o un mensaje para copiar mandan ellos solos, y lo que se escribe en un papel o una pantalla se tiene que poder leer.
 
-Lo que tiene que confirmar una persona frena la salida. Con `--borrador` sale para enseñarlo, con `EN-ESPERA.txt` al lado. Un permiso que falta no tiene borrador.
+## Al pasar de lámina
 
-Se entrega la carpeta de la versión y tres líneas: de qué va, qué falta confirmar y qué duda queda.
+El carrusel es un solo mundo: la misma letra, los mismos colores, los mismos protagonistas. Dentro de él, cada lámina tiene otro trabajo, y por eso cambian la luz, lo cerca que estás, cuánto hay y dónde cae el texto. Después de una que grita, una que respira. Si ves la hoja entera y podrías intercambiar dos sin que se note, a una le falta motivo.
 
-## Una nota
+Lo que cambia significa algo: si la historia avanza, se ve qué ha avanzado; si algo se repite, se ve lo que desgasta. Repetir la misma composición es un recurso cuando la comparación es la idea.
 
-```bash
-C nota proyectos/mi-carrusel --lamina 3 --quien Carlos --dice "esto no se entiende"
-# se cambia esa parte de pieza.json y su dibujo
-C resuelve proyectos/mi-carrusel --resumen "La 3 dice ahora cuánto cuesta traer un cliente."
-```
+En cada lámina hay algo que se mira primero, algo después y algo al final. Eso se decide con el tamaño, el sitio y el aire, y se comprueba entornando los ojos.
 
-- La nota va con sus palabras. **Primero se entiende qué falla:** el texto, el dibujo o un dato que falta. Si no dice qué lámina, se pregunta.
-- Si cambió, falta o sobra una lámina que nadie pidió, `resuelve` para y lo dice. A propósito, se escribe el motivo: `--tambien 4 "…"`, `--quita 5 "…"`, `--suma 6 "…"`.
-- Sale una versión nueva con el antes y el después. `C vuelve proyectos/mi-carrusel v1` recupera una anterior.
-- Un fallo propio en algo que nadie vio todavía: `C saca proyectos/mi-carrusel --rehace "por qué"`.
+**Se mueve lo que se entiende mejor en movimiento:** algo se cae, se llena, llega tarde. Si la imagen quieta cuenta lo mismo, va quieta.
 
-## Qué hay en esta carpeta
+## Míralo como quien pasa el dedo
 
-| Dónde | Qué |
-|---|---|
-| `referencias/` | `pedidos`, `guion`, `estilos`, `formato`, `movimiento`, `revisar`, `instalar` |
-| `esqueletos/` | 15 composiciones neutras: toman los colores y las letras de cada marca |
-| `estilos/base/` | El estilo general. Los propios de una marca están en `../marcas/<marca>/estilos/` |
-| `biblioteca/INDICE.md` | Objetos en 3D, imprenta y texturas |
-| `ejemplos/` | Un quieto, un mixto, un animado y uno de solo texto. Se miran en `ver.html` |
+Dibuja, abre la hoja a tamaño de teléfono y después cada lámina en grande, al lado de los ejemplos del estilo. No busques errores todavía. ¿Te habrías parado? ¿Pasarías a la siguiente, o ya lo has visto todo? ¿Cuál guardarías, y a quién se la mandarías? ¿Aguanta al lado de los ejemplos, o parece una diapositiva?
+
+Cuando algo no convence, casi nunca se arregla con más adornos: falta concepto, falta tamaño o sobra texto. Vuelve ahí. La primera versión enseña qué querías hacer; la buena suele ser la que viene después.
+
+Luego sí, la vista de cerca: letras cortadas, un titular que se pierde sobre la foto, un recorte con halo, una mano imposible, dos líneas que se tocan, una cuenta que no da. Quien pasa el dedo no sabe si la foto es real o generada. Si le parece rara, lo es.
+
+## Cuando llega una nota
+
+La nota dice dónde duele, no siempre qué falta. Antes de tocar nada, entiende qué no funcionó para quien la puso y arregla eso: puede estar en el dibujo aunque hable del texto. Lo demás se queda como estaba, salvo que al cambiar una se corte el hilo con la de al lado. Si te dan una frase deprisa, es la idea y tú la escribes bien; si te dan el texto, va tal cual.
+
+La versión nueva se saca con `saca`: la lámina que no tocaste sale idéntica, y las versiones de antes se quedan en `versiones/`. Para meter una entre la 2 y la 3, llámala `2b.html`.
+
+## El vídeo del que sale
+
+`node kit.mjs escuchar VIDEO proyectos/mi-carrusel/transcripcion.txt` deja lo que se dice, por minutos y con sus tacos. Si solo hay un enlace de YouTube, `node kit.mjs herramientas/bajar.mjs --texto ENLACE` baja sus subtítulos, que son más rápidos y borran los tacos: para una frase que va en pantalla, escucha ese minuto.

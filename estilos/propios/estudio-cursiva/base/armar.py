@@ -2,18 +2,17 @@
 
   node kit.mjs estilo estudio-cursiva CARPETA
 
-En CARPETA están fuente-1.mp4, vista-1.mp4 y voz-1.wav, que deja `preparar`, y dos archivos que se copian de `ejemplo/` y se cambian:
+Usa solo fuente-1.mp4, con su vista, y dos archivos que se copian de `ejemplo/` y se cambian:
   cortes.json   `cortes`: los trozos de la fuente que quedan, en segundos. `zoom`: puntos [segundo del clip, zoom, forma], con forma `corte`,
                 `empuje` o `lento`. `fijo`, fotogramas quietos al final. `negro`, los del fundido final. `barbilla`, hasta dónde puede bajar:
                 la línea de base del texto menos 75
   grupos.json   los subtítulos: qué dice cada grupo, cuándo (en segundos del clip), a qué altura y cómo entra
-Deja en CARPETA/salida: clip.mp4 y sus capas (limpio.mp4 y textos.ass).
+Deja en CARPETA/salida el clip y sus capas.
 """
 import subprocess, sys
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
-sys.path[:0] = [str(AQUI), str(AQUI.parents[3] / "herramientas" / "pedro")]
 from comun import con_sonido, ff, lee, montar, programa
 import numpy as np
 from limpio import FPS, limpio
@@ -54,4 +53,4 @@ if subprocess.run([sys.executable, str(AQUI / "textos.py"), str(d / "grupos.json
 con_sonido(sal / "imagen.mp4", sal / "mezcla.wav", sal / "limpio.mp4")
 for sobra in ("imagen.mp4", "mezcla.wav"):
     (sal / sobra).unlink()
-montar(sal, {"gancho": False, "dibujos": False, "altura": [1170, 1520]})
+montar(sal)

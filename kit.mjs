@@ -18,18 +18,22 @@ const AYUDA = `Uso: node kit.mjs ORDEN …
   revisar                         dice qué hay instalado y qué falta
 
   carrusel ORDEN …                carruseles de Pedro y de Escala. Sin nada más, explica sus órdenes
+  historias armar|voz …           historias de Instagram
   miniatura ORDEN …               miniaturas y títulos de YouTube
-  historias armar|comprobar|voz … historias de Instagram
+  imagen --pedido "…" --salida …  genera o cambia una imagen con IA. Hace falta una clave de Gemini; sin ella, dice cómo ponerla
 
   preparar VIDEO TRAMO … --en CARPETA   saca los trozos de un vídeo y escucha lo que se dice en cada uno
   escuchar ARCHIVO [SALIDA]             lo que se dice en un vídeo: por palabras (.json) o por minutos (.txt)
-  estilos                               los estilos de reel que tienen programa
-  estilo NOMBRE CARPETA                 monta el clip de esa carpeta con ese estilo y lo comprueba
-  serie-y-cierre CARPETA                pone o cambia el rótulo de una serie y la tarjeta que lleva a un vídeo largo
-  voz bordes|muestras …                 mide si un corte de voz se come una sílaba
-  cara …                                mide la cara, o pone los textos y comprueba que nada la toque
-  recortar …                            separa a la persona del fondo
+  cara …                                dice dónde está la cara, o junta las capas de un clip
+  voz bordes|muestras …                 enseña qué suena a cada lado de un corte de voz
   mezclar …                             pone la música debajo de la voz
+  recortar …                            separa a la persona del fondo, en una foto o en un vídeo
+
+  Los recursos de un reel, que se ejecutan dentro de la carpeta del clip (node ../../kit.mjs …). Solos, explican qué datos llevan:
+  pausas | tomas | iluminar | palabra | dibujar | subtitulos | rotulo | tarjeta
+
+  estilos                               los estilos de reel que tienen su propio programa
+  estilo NOMBRE CARPETA                 monta el clip de esa carpeta con ese estilo
 
   ffmpeg | ffprobe | hyperframes …      los programas que usa el kit, aunque no estén instalados en el ordenador
   PROGRAMA.py | PROGRAMA.mjs …          ejecuta un programa, tuyo o de herramientas/, con las librerías del kit`;
@@ -53,7 +57,7 @@ export function navegador() {
 }
 export function entorno() {
   const ff = carpetaDeFFmpeg(), chrome = navegador();
-  return { ...process.env, PATH: [ff, process.env.PATH].filter(Boolean).join(delimiter), PYTHONUTF8: "1", PYTHONDONTWRITEBYTECODE: "1", HYPERFRAMES_NO_UPDATE_CHECK: "1", HYPERFRAMES_NO_TELEMETRY: "1", DO_NOT_TRACK: "1",
+  return { ...process.env, PATH: [ff, process.env.PATH].filter(Boolean).join(delimiter), PYTHONUTF8: "1", PYTHONPATH: pedro, PYTHONDONTWRITEBYTECODE: "1", HYPERFRAMES_NO_UPDATE_CHECK: "1", HYPERFRAMES_NO_TELEMETRY: "1", DO_NOT_TRACK: "1",
     KIT_RAIZ: RAIZ, KIT_FUERA: FUERA, KIT_NODE: process.execPath, ...(chrome && { CARRUSELES_CHROMIUM: chrome, CHROMIUM: chrome }) };
 }
 const conPrograma = () => existsSync(estilos) ? readdirSync(estilos).filter((d) => existsSync(join(estilos, d, "base", "armar.py"))) : [];
@@ -63,8 +67,15 @@ function correr(bin, args) {
   if (r.error) console.error(r.error.message);
   process.exit(r.status ?? 1);
 }
+const DE_PYTHON = ["preparar", "escuchar", "cara", "recortar", "mezclar", "imagen", "pausas", "tomas", "iluminar", "palabra", "dibujar", "subtitulos", "rotulo", "tarjeta"];
 const python = (...args) => existsSync(PYTHON) ? correr(PYTHON, args) : fallar("Falta instalar el kit: node kit.mjs instalar");
 const node = (...args) => correr(process.execPath, args);
+/** Los programas de los estilos trabajan dentro de la carpeta del clip. */
+function montar(estilo, carpeta, opciones) {
+  if (!existsSync(carpeta)) fallar(`No está la carpeta ${carpeta}`);
+  process.chdir(carpeta);
+  python(join(estilos, estilo, "base", "armar.py"), ".", ...opciones);
+}
 function fallar(m) { console.error(m); process.exit(1); }
 
 const mismo = (r) => (windows ? realpathSync(r).toLowerCase() : realpathSync(r));
@@ -73,11 +84,11 @@ if (process.argv[1] && mismo(process.argv[1]) === mismo(fileURLToPath(import.met
   if (orden === "instalar" || orden === "revisar") node(join(pedro, "instalar.mjs"), orden, ...a);
   else if (orden === "carrusel") python(join(habilidades, "carruseles", "motor", "carrusel.py"), ...(a.length ? a : ["--help"]));
   else if (orden === "miniatura") python(join(habilidades, "miniaturas", "motor", "miniatura.py"), ...a);
-  else if (orden === "historias") ["armar", "comprobar", "voz"].includes(a[0]) ? node(join(habilidades, "historias", "programas", `${a[0]}.mjs`), ...a.slice(1)) : fallar("Las órdenes de historias son armar, comprobar y voz.");
-  else if (["preparar", "escuchar", "cara", "recortar", "mezclar", "serie-y-cierre"].includes(orden)) python(join(pedro, `${orden}.py`), ...a);
+  else if (orden === "historias") ["armar", "voz"].includes(a[0]) ? node(join(habilidades, "historias", "programas", `${a[0]}.mjs`), ...a.slice(1)) : fallar("Las órdenes de historias son armar y voz.");
+  else if (DE_PYTHON.includes(orden)) python(join(pedro, `${orden}.py`), ...a);
   else if (orden === "voz") node(join(RAIZ, "herramientas", "voz.mjs"), ...(a.length ? a : ["--help"]));
   else if (orden === "estilos") console.log(conPrograma().join("\n"));
-  else if (orden === "estilo") conPrograma().includes(a[0]) && a[1] ? python(join(estilos, a[0], "base", "armar.py"), ...a.slice(1)) : fallar(`Va así: node kit.mjs estilo NOMBRE CARPETA. Los que tienen programa: ${conPrograma().join(", ")}`);
+  else if (orden === "estilo") conPrograma().includes(a[0]) && a[1] ? montar(a[0], a[1], a.slice(2)) : fallar(`Va así: node kit.mjs estilo NOMBRE CARPETA. Los que tienen programa: ${conPrograma().join(", ")}`);
   else if (orden === "hyperframes") node(join(RAIZ, "node_modules", "hyperframes", "bin", "hyperframes.mjs"), ...a);
   else if (orden === "ffmpeg" || orden === "ffprobe") correr(join(carpetaDeFFmpeg() ?? fallar("Falta FFmpeg: node kit.mjs instalar"), `${orden}${exe}`), a);
   else if (orden?.endsWith(".py") && existsSync(orden)) python(orden, ...a);

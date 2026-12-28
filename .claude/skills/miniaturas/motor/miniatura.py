@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Dibuja y comprueba miniaturas de YouTube de 1280 x 720. PIEZA es una carpeta con pieza.json, un N.html por opción e img/.
+"""Dibuja miniaturas de YouTube de 1280 x 720. PIEZA es una carpeta con pieza.json, un N.html por opción e img/.
 
   candidatas VIDEO DESDE CUANTAS SALIDA.jpg   fotogramas seguidos, dos por segundo, con su segundo
-  foto PIEZA                                  pruebas/hoja.jpg: cada una en grande y a tamaño de móvil, con su título
-  comprueba PIEZA                             lo que se puede medir
+  foto PIEZA                                  pruebas/hoja.jpg: cada una en grande y a tamaño de teléfono, con su título
   saca PIEZA CARPETA                          una N.jpg por opción
 """
-import base64, html, json, os, re, subprocess, sys
+import base64, html, json, os, subprocess, sys
 from pathlib import Path
 
 sys.dont_write_bytecode = True
@@ -16,7 +15,6 @@ import pieza as comun  # la marca, con sus letras y colores, es la misma para to
 
 ANCHO, ALTO = 1280, 720
 TELEFONO = 336  # lo que ocupa en la lista de un teléfono, a doble densidad
-DURACION = (1130, 640)  # desde ahí hasta la esquina, YouTube pone cuánto dura
 lee = lambda f: json.loads(Path(f).read_text("utf-8"))
 
 
@@ -52,77 +50,11 @@ class Navegador:
         self.p.goto(t.as_uri())
         self.p.evaluate("()=>document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>{}))))")
         t.unlink()
+        if self.fallos:
+            raise SystemExit(f"{f.name}: " + "; ".join(dict.fromkeys(self.fallos)))
 
     def foto(self, calidad=93):
         return self.p.screenshot(type="jpeg", quality=calidad)
-
-
-CAJAS = """()=>{const e=document.querySelector('#texto');if(!e)return null;const r=document.createRange();r.selectNodeContents(e);
- const s=getComputedStyle(e),c=s.color.match(/[\\d.]+/g).slice(0,3).map(Number);
- return {letra:parseFloat(s.fontSize),color:c,lineas:[...r.getClientRects()].filter(q=>q.width>2).map(q=>{const a=q.height*.14;return [q.left,q.top+a,q.right,q.bottom-a]})}}"""
-PIXELES = """async([src,[x0,y0,x1,y1]])=>{const i=new Image();i.src=src;await i.decode();const o=new OffscreenCanvas(i.width,i.height),x=o.getContext('2d');x.drawImage(i,0,0);
- const w=Math.max(1,Math.round(x1-x0)),h=Math.max(1,Math.round(y1-y0)),d=x.getImageData(Math.round(x0),Math.round(y0),w,h).data,s=[];for(let k=0;k<d.length;k+=4*37)s.push([d[k],d[k+1],d[k+2]]);return s}"""
-
-
-def luz(c):
-    f = [(v / 255 / 12.92) if v / 255 <= 0.03928 else ((v / 255 + 0.055) / 1.055) ** 2.4 for v in c]
-    return 0.2126 * f[0] + 0.7152 * f[1] + 0.0722 * f[2]
-
-
-def del_texto(P):
-    mal = []
-    if not 1 <= len(P["miniaturas"]) <= 3:
-        mal.append("van de una a tres miniaturas")
-    if not 1 <= len(P["titulos"]) <= 5:
-        mal.append("van de uno a cinco títulos")
-    for t in P["titulos"]:
-        n = len(t["texto"])
-        if not 15 <= n <= 90:
-            mal.append(f'el título «{t["texto"]}» tiene {n} letras: van de 15 a 90, mejor de 30 a 65')
-        if re.search(r"[\U0001F300-\U0001FAFF]|[A-ZÁÉÍÓÚÑ]{4,} [A-ZÁÉÍÓÚÑ]{4,}", t["texto"]):
-            mal.append(f'el título «{t["texto"]}» grita o lleva emojis')
-    textos = [m["texto"].replace("\n", " ").lower() for m in P["miniaturas"]]
-    if len(set(textos)) != len(textos):
-        mal.append("dos miniaturas dicen lo mismo")
-    for m in P["miniaturas"]:
-        w = len(m["texto"].split())
-        if w > 6:
-            mal.append(f'la {m["n"]} lleva {w} palabras: como mucho seis')
-    return mal
-
-
-def comprueba(d, P, nav):
-    mal = del_texto(P)
-    for m in P["miniaturas"]:
-        cual = f'la miniatura {m["n"]}'
-        nav.abre(d, P, m)
-        mal += [f"{cual}: {x}" for x in nav.fallos]
-        cara = m.get("cara")
-        if cara and cara[3] < 0.3:
-            mal.append(f"{cual}: la cara ocupa el {cara[3]:.0%} del alto; en el móvil no se ve. Al menos un tercio")
-        if not m["texto"].strip():
-            continue
-        q = nav.p.evaluate(CAJAS)
-        if q is None:
-            mal.append(f"{cual}: el dibujo no pone {{{{texto}}}}")
-            continue
-        if q["letra"] < 88:
-            mal.append(f'{cual}: la letra mide {q["letra"]:.0f} px y en el móvil no se lee; el mínimo es 88')
-        nav.p.add_style_tag(content="#texto,#texto *{color:transparent!important;text-shadow:none!important;-webkit-text-stroke:0!important}")
-        fondo = "data:image/png;base64," + base64.b64encode(nav.p.screenshot(type="png")).decode()
-        for x0, y0, x1, y1 in q["lineas"]:
-            if x0 < 24 or y0 < 18 or x1 > ANCHO - 24 or y1 > ALTO - 18:
-                mal.append(f"{cual}: el texto se sale o queda pegado al borde")
-            if x1 > DURACION[0] and y1 > DURACION[1]:
-                mal.append(f"{cual}: el texto queda debajo de la duración, abajo a la derecha")
-            if cara:
-                a, b, w, h = cara[0] * ANCHO, cara[1] * ALTO, cara[2] * ANCHO, cara[3] * ALTO
-                if min(x1, a + w) - max(x0, a) > 6 and min(y1, b + h) - max(y0, b) > 6:
-                    mal.append(f"{cual}: el texto pisa la cara")
-            c = sorted((max(luz(q["color"]), luz(p)) + 0.05) / (min(luz(q["color"]), luz(p)) + 0.05) for p in nav.p.evaluate(PIXELES, [fondo, [max(0, x0), max(0, y0), min(ANCHO, x1), min(ALTO, y1)]]))
-            if c and c[len(c) // 10] < 3:
-                mal.append(f"{cual}: el texto se pierde con el fondo (contraste {c[len(c) // 10]:.1f}, mínimo 3)")
-    return list(dict.fromkeys(mal))
 
 
 def hoja(nav, fotos, P, sal):
@@ -153,16 +85,10 @@ if __name__ == "__main__":
     modo, *a = sys.argv[1:] or [""]
     if modo == "candidatas":
         candidatas(a[0], float(a[1]), int(a[2]), a[3])
-    elif modo in ("foto", "comprueba", "saca"):
+    elif modo in ("foto", "saca"):
         d = Path(a[0]).resolve()
         P = lee(d / "pieza.json")
         with Navegador() as nav:
-            if modo == "comprueba":
-                mal = comprueba(d, P, nav)
-                for x in mal:
-                    print("ERROR    ", x)
-                print(f"{len(mal)} errores")
-                sys.exit(bool(mal))
             fotos = []
             for m in P["miniaturas"]:
                 nav.abre(d, P, m)

@@ -1,9 +1,0 @@
-<!-- Sube solo el paso de los que aparecen, y las ventas suben con él -->
-<h1>{{1}}</h1><div class="p" style="top:300px">{{2}}</div><svg class="li" id="g"></svg>
-<style>.v{color:#FFFFFF;font-size:104px;top:1090px}.e{color:#D2D4D8;font-size:38px;letter-spacing:-.03em;top:1204px}</style>
-<div class="l v" style="left:72px">{{n1}}</div><div class="l v" style="left:432px" id="a">{{n2}}</div><div class="l v" style="left:792px" id="b">{{n3}}</div>
-<div class="l e" style="left:74px">{{e1}}</div><div class="l e" style="left:434px">{{e2}}</div><div class="l e" style="left:794px">{{e3}}</div>
-<script>const B=1050,K=2.4,W=360,R=46,C=['#A6CAD6','#3D516C','#0F1024'],U=['#D2D4D8','#A6CAD6','#3D516C'],G=(t,p,f)=>`<${t} ${p} fill="${f}"/>`;
-anima(t=>{const k=tr(t,.4,.9,E.io),q=tr(t,1.1,.9,E.io),H=[200,mix(150,180,k),mix(30,36,q)],y=H.map(h=>B-h*K);let S='';
-for(let i=2;i>=0;i--){const x=i*W;S+=G('polygon',`points="${x},${y[i]} ${x+W},${y[i]} ${x+W+R},${y[i]-R} ${x+R},${y[i]-R}"`,U[i]);if(i<2)S+=G('polygon',`points="${x+W},${y[i]} ${x+W+R},${y[i]-R} ${x+W+R},${y[i+1]-R} ${x+W},${y[i+1]}"`,'#818687');S+=G('rect',`x="${x}" y="${y[i]}" width="${W+1}" height="${B-y[i]+1}"`,C[i])}
-S+=`<path d="M396 ${B-150*K}H684" stroke="#F7F7F7" stroke-width="4" stroke-dasharray="4 12" stroke-linecap="round"/>`;$('#g').innerHTML=S+G('rect',`x="0" y="${B}" width="1080" height="300"`,'#0A0A0A');cuenta($('#a'),k,150);cuenta($('#b'),q,30)},2.1)</script>

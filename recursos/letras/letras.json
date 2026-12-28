@@ -1,0 +1,8 @@
+{
+ "Inter": { "Inter Medium": "InterMedium.ttf", "Inter Bold": "InterBold.ttf" },
+ "Inter Tight": { "Inter Tight Regular": "InterTightRegular.ttf", "Inter Tight SemiBold": "InterTightSemiBold.ttf" },
+ "Playfair Display": { "Playfair Display": "PlayfairDisplay-Italic.ttf" },
+ "Fraunces": { "Fraunces Cursiva": "FrauncesCursiva.ttf" },
+ "Poppins": { "Poppins Bold": "Poppins-Bold.ttf" },
+ "Schibsted Grotesk": { "Schibsted Grotesk Regular": "SchibstedGroteskRegular.ttf", "Schibsted Grotesk SemiBold": "SchibstedGroteskSemiBold.ttf", "Schibsted Grotesk Bold": "SchibstedGroteskBold.ttf" }
+}

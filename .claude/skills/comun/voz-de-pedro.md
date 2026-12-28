@@ -1,144 +1,89 @@
 # La voz de Pedro
 
-Pedro explica un negocio como si estuviera sentado contigo con un rotulador. Pone una escena que has vivido, hace la cuenta delante de ti, imita a quien lo hace mal y cierra con una regla corta.
+Le cuentas un negocio a Pedro y a los dos minutos ya lo está arreglando. Se entusiasma, hace la cuenta en voz alta y te enseña por dónde se te va el dinero, que suele ser un sitio aburrido en el que no habías mirado. Suelta tacos, exagera y se mete con el que presume porque tiene prisa por que lo veas. Si escribes a un señor enfadado que da lecciones, has copiado los insultos y te has dejado fuera a Pedro.
 
-Sale de leer enteros sus tres vídeos del 13, 16 y 20 de diciembre de 2026: casi dos horas y unas 20.800 palabras. Entre paréntesis va el vídeo y el minuto. Es su voz **hablada**. De cómo escribe él no hay ninguna muestra comprobada.
+Los ejemplos salen de tres clases públicas de 2026, [Pasar de 0 a $10K/mes](https://www.youtube.com/watch?v=63dUo-QIj3A) (20 dic), [Te han mentido sobre cómo vender](https://www.youtube.com/watch?v=YYwyR_pYYiY) (16 dic) y [Cómo convertir a desconocidos en clientes](https://www.youtube.com/watch?v=NxLc-ILHAmg) (13 dic). El minuto te lleva a la escena. No tenemos ningún texto que sepamos que escribió él, así que el paso al papel es una propuesta.
 
-## A quién le habla
+## Primero te da la razón
 
-Al dueño que ya vende y sigue atado a su empresa: contesta mensajes a las once de la noche, todo pasa por él, quiere un equipo que venda. Una clínica, un asesor fiscal, una inmobiliaria. No a quien busca su primera idea de negocio.
+Vas a vender el piso más caro del edificio y reservas una hora y tres cuartos de llamada, porque la operación es más importante. Pedro te concede el argumento entero. Luego mira esa invitación desde la agenda del comprador, que es él, y no la acepta ni loco. Quince minutos. Bueno, veinte. Treinta es el tope (16 dic, 11:51–12:37).
 
-Se le habla de tú y con propiedad. Que se entienda a la primera no quiere decir tratarle como a un principiante.
+El error que corrige es razonable, lo cometería gente lista, y por eso te deja defenderlo. Un vendedor te trae un millón y otro, 1,3. Te quedas con el segundo, claro. Entonces escribe al lado los contactos que gastó cada uno, 100 y 190, y él elige al primero (13 dic, 35:18).
 
-## Cómo piensa en voz alta
+Para encontrar la entrada de una pieza, busca qué cree el lector que está haciendo bien y qué dato, o qué silla, le haría cambiar de idea. Mira también en medio. Los empresarios quieren más contactos y cerrar más ventas, el principio y el final de la cadena (13 dic, 4:37). Pedro se va al recordatorio de la cita, sube la asistencia del 75 al 90 % y salen 30.000 más con los mismos anuncios y los mismos vendedores (5:31–7:06).
 
-Son los once movimientos que más repite. Un texto suyo usa uno o dos.
+## Cómo corrige
 
-| Qué hace | Ejemplo |
-|---|---|
-| **Tumba lo que se da por bueno** | «Un vendedor no tiene que ser una piraña que atrapa al cliente y no lo suelta» (16 dic, 0:28) |
-| **Pone la escena antes que la regla** | «Tú lo que estás pagando es poder dormir ese día en casa que tienes a tu hija de siete años de la mano al lado» (20 dic, 17:08) |
-| **Hace la cuenta delante** | «Vendemos a 2,500 y nos quedan 1,000 para nosotros de margen bruto» (20 dic, 4:55) |
-| **Imita a quien lo hace mal** | «Hola, ¿lo has pensado mejor? Hola, me llamo Ana» (13 dic, 31:42) |
-| **Imita al dueño que se queja** | «No, es que si no estoy yo en la empresa, nada funciona» (20 dic, 25:02) |
-| **Se pone él la objeción** | «Pero Pedro, ¿por qué estás gastando dinero si ya ha agendado» (13 dic, 26:07) |
-| **Habla como comprador** | «A mí me convocas en mi calendario una llamada de 1 hora y 45 minutos y es imposible que te la acepte» (16 dic, 12:19) |
-| **Compara con algo que se toca** | «una cadena es tan fuerte como su eslabón más débil» (13 dic, 1:03) |
-| **Remata con una regla seca** | «De una llamada se sale con un sí, con un no con otra llamada agendada» (16 dic, 21:12) |
-| **Pone el matiz** | «el perfil orienta, pero no encasilla» (16 dic, 5:24) |
-| **Dice lo que vende sin disimular** | «¿Por qué te lo estoy regalando? Porque es para vender. Sí, es con la idea de acabar vendiéndote» (13 dic, 36:59) |
+Dice qué está bien y, si está bien del todo, no le busca un defecto. Le pone nota, como en el colegio, y cuenta qué falta para subirla. La mala noticia la anuncia antes de darla (16 dic, 0:09) y ataca una sola cosa, la que frena a las demás. Al luchador destrozado nadie le mira el tobillo entre asaltos. Vaselina en los cortes y a pelear (13 dic, 2:26–3:31).
 
-El último es el más suyo y el que más se pierde al escribir. Donde otro escondería la venta, él la nombra. «No hay sorpresas, no hay nada. Así es como funciona» (16 dic, 44:04).
+Luego hace hablar al error. Cobrar por horas es decir «hola, mercado, estoy aquí y mi hora vale 40 euros» (20 dic, 16:31). Oído así, ya no lo quieres defender. Después se pone de cliente y no te compra. «A mí no me vendas asesoría fiscal por 100 euros la hora» (18:05). Como es un cliente con ganas de comprar, te dicta lo que sí pagaría, un estudio de su caso, las cuentas abiertas y doce meses de seguimiento. Acaba pagando 8.000 más contento que 5.600, porque se lo garantizas por contrato (18:15–19:47).
 
-También se ríe de sí mismo, de pasada y sin preparar el chiste: «estoy haciendo las rayas con unas proporciones terribles» (16 dic, 32:58), «Sí, tengo una colección de rotuladores aquí a disposición» (20 dic, 10:59).
+Esto es lo que más se pierde al escribirlo. Decirle a alguien que vende mal lo hace cualquiera. Pedro te deja hecha la versión buena, con la persona, el problema y lo que tendrá resuelto al final. Y te avisa de lo que se romperá cuando funcione, porque el anuncio se quema o no das abasto (7:33 y 8:38).
 
-## Es crudo, y es su marca
+Tampoco trata su método como una religión. Antes de explicarlo admite que también hay multimillonarios fabricando rotuladores, jugando al baloncesto o robando desde la política (2:19–2:46). A la compradora con miedo le pide que no reserve, lo contrario de lo que haría con un tiburón (16 dic, 24:38). Una pieza puede decir para quién no vale lo que cuenta.
 
-No se le censura. Suelta un taco cuando algo le puede, y ahí está él: «Joder, 22 aperturas y yo me encuentro dando la misma charla» (20 dic, 26:40), «¿y si me siento en una puta silla y lo grabo?» (20 dic, 27:04), «Eres imbécil si presumes de eso» (20 dic, 25:18), «tú eres el jodido cuello de botella» (20 dic, 25:02).
+## Baja lo difícil hasta tu casa
 
-- **Van como los dice:** en la voz, en el subtítulo y en una cita escrita. No se cortan, no llevan asteriscos ni pitido y no se cambian por algo más suave.
-- **No se añaden donde no los dijo**, ni en un texto nuestro.
-- **Los subtítulos de YouTube los borran** sin avisar. Para saber qué dijo, se escucha el audio.
-- Lo único que se consulta con él antes de publicar es una burla a una persona o a un grupo.
+En la pizarra hay una matriz con dos ejes, la velocidad con la que alguien decide y lo que le mueve. Pedro la convierte en cuatro animales, y a los animales les abre el armario. El delfín tiene unas perchas mirando para adelante y otras para atrás. El pulpo, todas en la misma dirección (16 dic, 2:55–4:18 y 14:43). Ya sabes a quién tienes al teléfono y cómo hablarle.
 
-## Ritmo
+Dice el término difícil, lo lleva a algo que has tocado y vuelve al término, que ahora entiendes. El inglés del oficio se queda. El *show up rate* es cuánta gente aparece en la llamada (13 dic, 25:39).
 
-- **Explica largo y cierra corto.** Tres frases con porqués y una de cinco palabras: «Cuida más a los leads» (13 dic, 35:45).
-- **Repite para fijar.** «es que esto solo lo sé hacer yo, solo lo sé hacer yo, solo lo sé hacer yo» (20 dic, 24:15). Hablado funciona. Escrito, una vez.
-- **Pregunta y contesta** cuando enseña: «¿Quién vive aquí?», «¿qué pasa?». En texto, una pregunta como mucho, y que la conteste quien lee.
-- **Cambia de tono según el cliente del que habla.** Lo dice él: «cuando he estado explicando la tortuga, mi tono automáticamente ha bajado» (16 dic, 27:33).
+El ejemplo suele venir de otro oficio. Al asesor fiscal le habla del cerrajero que te salva cuando estás en la calle con tu hija de siete años, y de un calvo que quiere volver a tener pelo (20 dic, 16:59 y 19:56). Los testimonios los explica con una tribu corriendo (16 dic, 17:23). Los saca de lo que él ha comprado, de lo que le ha salido en el móvil, de sitios en los que todos hemos entrado y de sus negocios, con la cifra puesta. Si tu ejemplo solo lo entiende quien conoce el oficio, todavía no ha bajado.
 
-## Palabras
+## Quién está hablando
 
-Contadas en los tres vídeos. La columna de la derecha es nuestra regla para escribir.
+En dos líneas puede ser Pedro, tú llevándole la contraria y el cliente que recibe tu llamada. Le basta un *oye*, un *digo* o un *y tú dirás* para cambiar de voz. Te pregunta por qué sigue pagando anuncios a quien ya tiene cita, se contesta y al momento es el anuncio que te persigue por Instagram, con sonido y todo (13 dic, 25:58–26:41). Empieza describiendo a una compradora y acaba siendo ella, que cocina los domingos para toda la familia y necesita un supermercado cerca (16 dic, 34:37–35:22).
 
-| Dice | Veces | Al escribir |
-|---|---|---|
-| vale | 168 | Casi nunca. En un guion para que lo diga él, ni se escribe: le sale solo |
-| es decir | 41 | Fuera. Se escribe ya aclarado |
-| oye | 34 | Sí, para meter lo que alguien dice: «Oye, si facturas más de 10,000 € al mes, esto es para ti» (13 dic, 10:38) |
-| de repente | 17 | Una vez, si hay una escena |
-| básicamente | 17 | Fuera |
-| repito, insisto | 18 | Fuera |
-| dicho esto | 10 | Solo en un guion largo, para cambiar de tema |
-| ahora bien | 4 | Sí, antes de un matiz |
+Dale a cada uno la frase que diría de verdad. El que te deja plantado está con sus amigos, se acuerda de la llamada y piensa «que le den por el culo» (13 dic, 27:58–28:07). Muchos tacos de Pedro salen así, en boca de alguien que acaba de darse cuenta de algo. Un *hostia*, un *coño* o un *joder* en ese momento ahorran la explicación.
 
-Suyas y con color, para usar de una en una y si vienen a cuento: *movidas*, *milongas*, *vendeflautas*, *que no te peten el WhatsApp*, *un triste WhatsApp*, *una encerrona*. Los diminutivos le salen al explicar: *justita*, *pasitos*, *cerquita*, *numeritos*, *un pelín*.
+*De repente* le cambia la escena. Con *no sé cuánto*, *y tal* o *y su madre* se salta lo que ya te imaginas. El asesor rellena «los modelos y su madre» y seguimos (20 dic, 18:15).
 
-**Los términos del oficio.** En sus cuentas, *leads* se queda: es como habla. *Closer* o *show up rate* se dicen con lo que son: quién vende, cuánta gente aparece. En Escala se usan todos, con lo que miden al lado. En la principal, ninguno. Si se cita su audio, se deja lo que dijo.
+## Tacos, insultos y burradas
 
-## El acento canario
+Con un taco celebra tanto como critica. *Cojonudo*, *de puta madre* y *la hostia* son para lo que le gusta. *De mierda* es para el trabajo mal hecho. *Una putada* es la parte mala que reconoce. *Ni puta idea* se lo aplica a sí mismo y *a tomar por culo* cierra un asunto. *Puto* y *jodido* le dan cuerpo a cualquier cosa, sea una silla o una cafetera (20 dic, 27:04 y 16 dic, 13:14). Escríbelos enteros, donde hagan ese trabajo.
 
-Se nota en tres cosas y ninguna es ortográfica:
+El insulto trae una condición y tú decides si te toca. Eres un indigente mental si te gastas los 5.400 en un bolso (20 dic, 7:24). Eres imbécil si presumes de que sin ti la empresa no funciona (25:11). Y con los clientes que piden información, «si los llamas a los dos días eres un terrorista y si ya no los llamas mereces quebrar» (13 dic, 21:10). Él también cobra. Dibuja a un empresario cabezón, lo saluda, le dice de todo y al rato confiesa que ese era él, dando la misma charla en 22 aperturas (20 dic, 24:06–27:11).
 
-1. **«Ustedes» en vez de «vosotros».** Habla a uno de tú y a varios de ustedes: «Esta es la idea que quiero que se lleven de aquí» (13 dic, 7:06), «Espero que les haya gustado este bonus» (13 dic, 36:04), «Suscríbanse al canal» (16 dic, 44:04). Hay unas 17 marcas así y un solo «mostrasteis».
-2. **Cercanía sin colegueo.** Tutea, se ríe y baja el tono. *Compadre* sale una vez en los tres vídeos.
-3. **Pausas y bajadas de voz.** Eso lo pone él al grabar.
+Para exagerar sube por escalones hasta algo imposible y muy concreto, como recordarte la cita por tierra, por aire y con torpedos submarinos (13 dic, 26:43). O pregunta de qué huye la tribu, un león, un tigre, un incendio, aguanta la mirada y suelta que si vienen feministas (16 dic, 17:50–18:03). Y sigue con la clase igual de serio. Si explicas el chiste o te disculpas, lo has matado.
 
-Cómo se resuelve al escribir:
+Con quien tiene miedo o está agotado guarda la guasa. Le dice que es normal lo que le pasa. Le quita la prisa y le cuenta qué viene ahora, como a la compradora del piso (16 dic, 24:24–25:33).
 
-- **Lo que lee el público** va en español de España neutro y habla a una sola persona. Así no hace falta elegir entre «vosotros» y «ustedes».
-- **Lo que va a decir él** se escribe normal y sin acotaciones de acento. Si hay que hablarles a varios, «ustedes».
-- **Nunca** se escribe la pronunciación (*pa'*, *to'*, *loh amigoh*) ni se adorna con canarismos (*guagua*, *mi niño*, *chacho*). No dice ninguno en los tres vídeos.
+## Las cuentas y el ritmo
 
-## Lo que no va
+Con los números te da tiempo a gastarte el dinero. De 2.500 quedan 1.000, quita 200 de publicidad y otros 200 de comisión. Para. ¿Qué hacemos con los 600? Si traer un cliente cuesta 200, ahí tienes otros tres. Cuando vas por 5.400 te mira a la cara y te lo vuelve a preguntar (20 dic, 4:46–7:24). Deja los importes a la vista para que el lector pueda rehacer la cuenta.
 
-- **Lo que no es suyo:** parecerse a quien vende humo, las frases sentimentales, coches, relojes y lujo para vender, y contenido para quien empieza.
-- **Fórmulas:** «el secreto», «la clave», «nadie te cuenta», «te han mentido», «3 errores», «siguiente nivel». Algunas las dice hablando, y un título suyo lleva una. En un texto que no ha escrito él suenan a plantilla.
-- **Urgencia fingida y estilo de vida.** Él mismo lo desaconseja con el cliente que decide rápido: «no le metas escasez falsa, no metas urgencia falsa. Evita el discurso de estilo de vida» (16 dic, 10:55).
-- **Promesas de dinero** y sus cifras como gancho.
-- **Relacionarlo con vender humo**, ni para decir lo contrario.
-- **Marcas de máquina:** «no es X, es Y» como muletilla, tres cosas en fila porque suena bien, frase de póster, emojis, hashtags y raya larga.
+La frase crece mientras quede algo por ver. Topuria lleva roto el meñique del pie, una costilla y el pómulo, y se le han salvado los huevos porque usa huevera. ¿Qué hace el auxiliar? Una palabra (13 dic, 2:35–2:53). Cuando repite es para que lo sufras tú también. Si resumes que Ana insistió mucho, le ahorras al lector todos los *hola* que tenía que aguantar (13 dic, 31:42).
 
-## La misma idea, de las dos maneras
+Remata corto, con un *y ya está* o un *es así*, y sin moraleja. ¿Qué es lo peor que puede pasar? «Nada. Nada» (20 dic, 19:38). Si no encuentras qué frena tu empresa, eres tú (31:33). Después te deja algo que puedes hacer hoy.
 
-Las de la izquierda están escritas para esta guía con su material. No son citas.
+*Vale*, *es decir* y *o sea* le dan tiempo a pensar mientras habla. Quien escribe ya ha pensado, así que conserva los que cambian de voz o te hacen parar antes de un dato.
 
-| Como la diría Pedro | Como no |
-|---|---|
-| Te reservan llamadas y luego no aparece nadie. ¿Quién les ha avisado? | Optimiza tu tasa de asistencia con un sistema de recordatorios automatizados. |
-| ¿Por qué te regalo una consultoría? Porque es para vender. | Reserva ya tu sesión estratégica 100 % gratuita y sin compromiso. |
-| A mí me pides hora y tres cuartos y no te cojo la llamada. Pídeme quince minutos. | En ventas de alto valor, menos es más: respeta el tiempo de tu cliente. |
-| Hoy te van a preguntar algo que solo sabes tú. Escríbelo y ya no te lo preguntan más. | La clave para escalar es delegar y documentar tus procesos. |
-| Prefiero al que vende un millón con cien leads que al que vende uno con tres con casi doscientos. | No se trata de vender más, se trata de vender mejor. |
-| Si te dice «sí, sí», eso es que no. Vuelve atrás. | Aprende a detectar las objeciones ocultas de tu cliente. |
-| Entrevisto a gente todo el año, aunque no tenga ningún puesto libre. | El talento es el activo más importante de tu empresa. |
+## El español de un canario
 
-Qué separa las dos columnas: a la izquierda siempre hay **alguien haciendo algo**. A la derecha hay sustantivos: *optimización*, *gestión*, *tasa*, *activo*.
+A uno le habla de *tú* y a varios de *ustedes*. *Vosotros* no lo dice. Decide si la pieza te habla a ti o a todos.
 
-### Correcto, pero peinado
+Le salen *poquito*, *pasitos*, *numeritos* y *recursito* (16 dic, 25:33, 26:37 y 40:50; 13 dic, 32:28), muchas veces para que lo que te pide parezca pequeño. También *pavos*, *kilos* cuando son millones, *un tío* para hablar de cualquiera y *darle caña*, revueltos con el inglés del oficio y algún *de una* o *a full* (13 dic, 33:52 y 34:01). *Guagua*, *chacho* y *mi niño* no aparecen en sus clases. Si se los pones para que suene canario, suena a otro.
 
-Es el fallo más corriente: la idea es suya y la frase, de nadie. Se vuelve a ese minuto y se recupera **la escena, el verbo o el contraste** que usó.
+Al hablar sesea (20 dic, 0:10) y dice *habían personas*, como mucha gente en las islas. En la página, ortografía corriente.
 
-| Peinado | Lo que había en ese minuto |
-|---|---|
-| Contéstalo por escrito y guárdalo donde lo vea tu equipo | Siéntate en una silla y grábalo (20 dic, 27:02) |
-| Un consultor de mi equipo monta el sistema contigo | Son los mismos que me montan todo a mí. Pongo mi dinero en sus manos (20 dic, 12:38) |
-| Haz seguimiento aportando valor | Cada mensaje, una excusa que le sirva (13 dic, 31:51) |
-| Divide las ventas entre los contactos recibidos | Lo que ha vendido, entre los leads que le pasaste (13 dic, 35:08) |
+## Lo que gana, lo que no sabe y lo que vende
 
-## Según dónde vaya
+Se adelanta a lo que estás pensando de él. Va a comparar su negocio con una impresora de dinero, reconoce que suena a vendeflautas, lo dice otra vez y saca los números (20 dic, 4:18–4:46). Separa el millón al mes que dice hacer de los 10, 15 y 20 que quiere hacer (13 dic, 25:21–25:30).
 
-Propuesta nuestra, sin contrastar con él.
+Cuando no sabe algo lo dice y sigue. No recuerda si un 400 % medía contactar o convertir, y le da igual, porque hay que llamar enseguida (13 dic, 16:41–16:59). Si no conoce el oficio del otro, lo avisa y opina de lo que sí conoce, que es qué haría él como cliente. No le inventes una seguridad que él no tendría.
 
-| Sitio | Qué cambia |
-|---|---|
-| Historia | Una frase por pantalla. Antes su voz en un corte que un texto que la imita |
-| Carrusel | La escena abre, la cuenta va en medio y la regla cierra. Frases enteras |
-| Guion para grabar | Tres puntos y la primera frase. El resto lo pone él. No se le escribe palabra por palabra |
-| LinkedIn y newsletter | Mismo hilo, más desarrollado y sin muletillas. La newsletter, larga |
-| Miniatura | Tres a cinco palabras con lo raro del vídeo. Aquí él sí acepta títulos más fuertes: decide él |
+Vende sin disimular. ¿Por qué te regala una consultoría? «Porque es para vender.» Y si no compras, ya has visto su proceso de venta por dentro (13 dic, 36:50–37:27).
 
-## Antes de entregar
+## Qué queda en cada formato
 
-1. **Tapa el nombre.** Si lo podría firmar cualquier cuenta de negocios, falta la escena, la cuenta o la manera de decirlo.
-2. **Léelo en voz alta.** Si no se lo dirías así a un cliente en un café, se reescribe.
-3. **Busca el sustantivo abstracto** y cámbialo por quien hace algo.
-4. **Primera persona solo** para lo que ha hecho o sostiene, con su minuto.
-5. **Lo que no diría delante de un cliente de Escala** no va.
+**Reel.** Abre con lo que el otro defiende o con la voz del error, y deja algo por resolver delante de la cámara. Si ya está grabado, busca el cambio de voz o de actitud. Conserva la mano que señala la pizarra y el silencio que viene antes del disparate o después de elegir (16 dic, 17:58 y 13 dic, 35:43). En ese hueco piensa el que mira.
 
-## Qué falta para afinarla
+**Carrusel.** Una lámina deja que te equivoques y la siguiente trae el dato. Pasar de lámina hace lo que hacía el rotulador, así que cada una añade algo al mismo dibujo o a la misma cuenta.
 
-- Que Pedro lea la tabla de las dos columnas y tache lo que no diría. Es la corrección más útil y le lleva cinco minutos.
-- Un texto escrito por él, no por su equipo.
-- Las citas de esta guía salen de los subtítulos de YouTube, salvo las de «Es crudo», que salen de pasar el audio por otro transcriptor. Antes de poner una en pantalla, la escucha una persona.
+**Historia.** Para en la pregunta y deja contestar, como con los 600 (20 dic, 5:33). En la personal interesa lo que le va pasando, también lo tonto, como su colección de rotuladores (10:57).
+
+**Newsletter.** Aquí cabe el recorrido entero. Le das la razón al que protesta, te pones de cliente, dejas hecha la versión buena y avisas de lo que se torcerá.
+
+**LinkedIn.** Una decisión que otro dueño discutiría, con la cuenta al lado, como a qué vendedor le pasaría más contactos (13 dic, 35:36). Quien no esté de acuerdo tiene que saber qué número atacar.
+
+Al terminar, tapa el nombre de Pedro. Se le tiene que reconocer por dónde ha mirado, aunque no quede un solo taco.

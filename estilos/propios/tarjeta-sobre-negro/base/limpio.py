@@ -1,9 +1,8 @@
 """limpio.py FUENTE SONIDO.wav SALIDA.mp4 — la imagen dentro del marco, sin nada escrito. Un fotograma cada vez en memoria."""
 import os, subprocess, sys
-from pathlib import Path
 import cv2
 import numpy as np
-sys.path[:0] = [os.environ["DATOS"], str(Path(__file__).resolve().parents[4] / "herramientas" / "pedro")]
+sys.path.insert(0, os.environ["DATOS"])
 from comun import a_4k
 from datos import *
 

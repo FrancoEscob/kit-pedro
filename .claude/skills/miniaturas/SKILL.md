@@ -1,56 +1,61 @@
 ---
 name: miniaturas
-description: Hace la miniatura y el título de un vídeo largo de YouTube de Pedro Buerbaum, hasta tres opciones para comparar, con fotogramas del propio vídeo, y las corrige con las notas del equipo. Úsala con «la miniatura de este vídeo», «dame títulos» o «la cara más grande». No es para portadas de reels, carruseles ni historias.
+description: Hace la miniatura y el título de un vídeo largo de YouTube de Pedro Buerbaum, con varias opciones para comparar, y las corrige con las notas del equipo. No es para portadas de reels, carruseles ni historias.
 ---
 
 # Miniatura y título
 
-Se miran juntos y en pequeño: en el móvil la miniatura mide lo que un pulgar, con el título debajo. **Cada uno dice una mitad.** Si dicen lo mismo, sobra uno.
+Alguien baja con el pulgar por una lista de vídeos. Ve la miniatura del tamaño de una caja de cerillas y el título debajo, y en medio segundo decide. **Los dos se leen como una sola frase partida en dos,** así que si dicen lo mismo has perdido la mitad del sitio.
 
-Cómo habla Pedro está en `../comun/voz-de-pedro.md`, y sus colores, letras y fotos, en `../marcas/<marca>/marca.md`.
+| Título | En la miniatura | Qué pasa al juntarlos |
+|---|---|---|
+| Por qué tu empresa se para si faltas tú | «Eres un cabezón», y el monigote de la cabeza enorme | El título explica; la miniatura insulta, y quieres saber por qué |
+| 400 € por 20 minutos: por qué el cerrajero tiene razón | Pedro, tranquilísimo. «Es barato» | Una cifra que escuece y alguien que te lleva la contraria |
+| Prefiero al comercial que vende menos | Su papel, con 100 y 190 rodeados | Hay una cuenta que no entiendes todavía |
 
-## El título
+Cómo habla Pedro está en `../comun/voz-de-pedro.md`. Sus colores, letras y fotos, en `../marcas/<marca>/marca.md`.
 
-- Entre 30 y 65 letras. En el móvil se ven unas 50: lo importante, delante.
-- **Con las palabras con las que él lo dice en el vídeo.** Suele estar en el primer minuto, cuando promete de qué va, o en su frase más fuerte. Se apunta el minuto.
-- Promete solo lo que el vídeo da. Aquí Pedro acepta títulos más fuertes que en un texto, y decide él; inventar, no.
-- Tres opciones que empujen por sitios distintos: lo que gana quien mira, lo que está haciendo mal, la frase rara. No la misma con otro orden.
-- Sin mayúsculas para gritar, sin emojis, sin «(NO TE LO PIERDAS)».
+## Encontrarla
 
-## La miniatura
+**Busca lo raro de esa idea.** El tema ya lo tienen otros mil. Lo que no tiene nadie es lo que dijo Pedro que te hizo parar: el insulto, la cuenta que no cuadra, la escena absurda. Suele estar en una frase suya, y esa frase casi siempre gana a la que escribirías tú.
 
-- **Una cara, de una a cinco palabras y nada más.** O una cosa que se reconozca de lejos: su papel lleno de rotulador, con la mano encima.
-- **La cara, grande:** al menos un tercio del alto, y mejor la mitad. Con una expresión que diga lo que dice el texto. **Ojos abiertos y nunca a media palabra.** Se miran muchos fotogramas antes de elegir.
-- **El texto es lo raro del vídeo,** no su tema: «Eres un cabezón» y no «Delegar tu negocio». Suyo, si puede ser.
-- Letra gruesa, de una a tres líneas, y que se lea a 168 píxeles de ancho.
-- Nada en la esquina de abajo a la derecha: YouTube pone ahí la duración.
-- Fuera flechas rojas, círculos, bocas abiertas de asombro, billetes, coches y logos.
-- La cara, el cuerpo y la ropa no se retocan. Se puede recortar, encuadrar, oscurecer el fondo y darle un poco más de luz al fotograma entero.
-- **Las tres son tres ideas,** no tres tamaños: otra foto y otro texto. Si una es la pizarra, otra es la cara.
+**Busca el momento, no la pose.** Pasa muchos fotogramas y quédate con el que cuenta algo aunque quites el texto: la cara con la que imita al empresario, el dedo encima de la cifra, la mano a medio dibujar. Un gesto a media palabra o con los ojos a medio cerrar parece un error.
+
+**Las opciones se distinguen de lejos.** Sirven para elegir por dónde entrar: por lo que ganas, por lo que estás haciendo mal, por lo que no te cuadra. La misma foto con otra frase es una sola opción.
+
+**Promete fuerte y que el vídeo lo cumpla.** Pedro acepta en YouTube títulos más duros que en un texto. Lo que no hace es prometer algo que luego no está, ni enseñar como un caso real una cuenta de ejemplo.
+
+## Que funcione en pequeño
+
+- Mírala al tamaño del teléfono antes que en grande. Si hay que esforzarse para leerla o para entender la cara, sobra algo.
+- El título se corta en el teléfono hacia las 50 letras: lo que engancha va delante.
+- YouTube tapa la esquina de abajo a la derecha con la duración.
+- La cara de Pedro es la suya: no se genera ni se retoca. Encuadrar, recortarlo del fondo, cambiar o apagar lo de detrás y corregir la luz, sí.
 
 ## Cómo se hace
 
-`M` es `node kit.mjs miniatura`, desde la carpeta del kit. La carpeta de la pieza:
+`M` es `node kit.mjs miniatura`, desde la carpeta del kit. La carpeta de la pieza, dentro de `proyectos/`:
 
 ```
-proyectos/mi-video/
+miniaturas/
   pieza.json
-  1.html 2.html 3.html    un dibujo de 1280 × 720 por opción
-  img/                    los fotogramas elegidos
+  1.html 2.html …    un dibujo de 1280 × 720 por opción
+  img/               las imágenes que usan
 ```
 
 ```json
 {
   "marca": "secundaria",
-  "titulos": [{ "texto": "La forma más fácil de ganar dinero en 2027", "minuto": "0:09" }],
+  "titulos": [{ "texto": "Por qué tu empresa se para si faltas tú" }],
   "miniaturas": [
-    { "n": 1, "texto": "Eres un\ncabezón", "se_ve": "Pedro mira de lado, serio", "foto": "img/1.jpg", "de": "24:06", "cara": [0.42, 0.08, 0.24, 0.52] }
+    { "n": 1, "texto": "Eres un\ncabezón", "se_ve": "Pedro señala el monigote", "foto": "img/1.jpg", "de": "24:06" }
   ]
 }
 ```
 
-- `cara` es dónde queda la cara **en la miniatura terminada**: izquierda, arriba, ancho y alto, de 0 a 1. `null` si no sale ninguna. De ahí se mide el tamaño y que nada la pise: hay que ponerla bien.
-- En el dibujo, el texto se pide con `{{texto}}` y no se escribe. Las letras de la marca son `var(--titular)` y `var(--texto)`; para una miniatura va mejor **Archivo**, que se puede apretar: `font-family:Archivo;font-weight:800;font-stretch:75%`.
+`de` es de qué minuto del vídeo sale la foto, o «marca» si es de las suyas.
+
+El dibujo es HTML y admite lo que se te ocurra. El texto se pide con `{{texto}}`, para que una corrección cambie las palabras sin tocar el dibujo. Las letras de la marca son `var(--titular)` y `var(--texto)`; `Archivo` se puede apretar y llena bien un hueco estrecho. Para un fondo o un objeto que no está en el vídeo, `node kit.mjs imagen` lo genera si hay clave de Gemini. Un ejemplo de por dónde empezar:
 
 ```html
 <img src="img/1.jpg" style="position:absolute;width:1420px;left:-60px;top:-40px">
@@ -59,18 +64,6 @@ proyectos/mi-video/
 ```
 
 ```bash
-M candidatas VIDEO 12 24 proyectos/mi-video/fotos.jpg    # veinticuatro fotogramas, desde el segundo 12, con su segundo
-M foto proyectos/mi-video             # pruebas/hoja.jpg: cada una en grande y al tamaño del móvil, con su título
-M comprueba proyectos/mi-video
+M candidatas VIDEO 12 24 fotos.jpg    # veinticuatro fotogramas desde el segundo 12, con su segundo
+M foto miniaturas                     # pruebas/hoja.jpg: cada una en grande y al tamaño del teléfono, con su título
 ```
-
-## Una nota
-
-Cambia la opción que señala, o el título si es sobre él. Las demás quedan como estaban, y el orden también: la primera es la elegida. «La cara más grande» es acercar o cambiar de fotograma, no solo estirar.
-
-## Antes de entregar
-
-1. Mirando solo la versión pequeña, ¿se lee el texto y se entiende la cara?
-2. Título y miniatura juntos, ¿dejan una pregunta? ¿Dicen dos cosas distintas?
-3. ¿El vídeo contesta esa pregunta?
-4. Entre otras diez miniaturas de negocios, ¿se sabe que es él?

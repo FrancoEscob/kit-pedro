@@ -40,7 +40,7 @@ test("un calco puede ser una sola toma larga, con letra chica y junta, sin desta
 });
 
 test("dice todos los problemas juntos", () => {
-  const r = validar(["version: 1", "version: 2"], ["lufs: -16", "lufs: alto"], ["color: accent", "color: dorado"], ["estimated: [rhythm.9:16.avgShotSec]", "estimated: [no.existe]"], ["- **Por qué:**", "-"], ["## Anécdotas", "## Otra"], ["Piezas estudiadas: 0.", ""]);
+  const r = validar(["version: 1", "version: 3"], ["lufs: -16", "lufs: alto"], ["color: accent", "color: dorado"], ["estimated: [rhythm.9:16.avgShotSec]", "estimated: [no.existe]"], ["- **Por qué:**", "-"], ["## Anécdotas", "## Otra"], ["Piezas estudiadas: 0.", ""]);
   assert.equal(r.codigo, 1);
   for (const p of ["version:", "audio.lufs:", "typography.emphasis.color:", "no.existe", "Por qué", "## Anécdotas", "Piezas estudiadas"]) assert.ok(r.texto.includes(p), `falta «${p}» en:\n${r.texto}`);
 });

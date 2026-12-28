@@ -6,8 +6,7 @@ VOZ es la voz sola, ya cortada. La mezcla dura SEGUNDOS, lo mismo que la imagen:
 al final. DEBAJO es cuántos dB queda la música por debajo de la voz (20 si no se dice). Sale a -14 LUFS y -1,5 dBTP.
 """
 import re, subprocess, sys
-from pathlib import Path
-from comun import MUSICA, escribe
+from comun import MUSICA
 
 if len(sys.argv) not in (4, 5):
     raise SystemExit(__doc__)
@@ -45,5 +44,4 @@ for _ in range(3):  # El limitador se come un poco del nivel: se corrige midiend
     if abs(lufs + 14) < 0.3:
         break
     sube += -14 - lufs
-escribe(Path(mezcla).with_name("mezcla.json"), {"debajo": debajo})  # Lo usa la tarjeta de cierre, para alargar la música.
 print(f"{mezcla}: {dura} s, {lufs} LUFS, pico {pico} dBTP; música {debajo:.0f} dB por debajo de la voz")

@@ -10,8 +10,10 @@ export { SKILL };
 export const ANCHO = 1080, ALTO = 1920, CUADROS = 25;
 
 function ejecutable() {
-  const uno = process.env.CHROMIUM;
-  if (!uno || !existsSync(uno)) throw new Error('No aparece el navegador del kit. Se ejecuta con «node kit.mjs historias …» y, si falta, «node kit.mjs instalar».');
+  const lista = [process.env.CHROMIUM, '/usr/bin/chromium', '/usr/bin/chromium-browser', '/usr/bin/google-chrome',
+    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'];
+  const uno = lista.find((x) => x && existsSync(x));
+  if (!uno) throw new Error('No aparece Chromium. Se ejecuta con «node kit.mjs historias …» y, si falta, «node kit.mjs instalar».');
   return uno;
 }
 

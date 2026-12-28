@@ -2,17 +2,30 @@
 
 Colores, letras, fondos y cuánta cara: en la carpeta de la marca. Aquí, lo que vale para todas.
 
-## Lo que se cuida
+## Lo que hace que se vea bien
 
-- **El fondo cuenta algo.** Su papel, su mano, su cara o el recurso de la marca. Un fondo liso, para una conversación, una cuenta o los pasos.
-- **La pantalla se usa hasta abajo.** El límite de 1500 es para las letras, no para la imagen: el vídeo y la foto siguen hasta el borde.
-- Una idea por pantalla. Si dudas entre añadir o quitar, se quita.
-- **El dibujo enseña lo que nombra el texto y no lo contradice.** Si no hay foto de alguien, no se dice «con su foto». Nada de siluetas, monigotes nuestros ni iconos de relleno.
-- Una foto fija, con la boca cerrada o sonriendo. La misma foto, una vez por semana.
-- Una conversación dibujada no lleva nombre, foto ni hora. No se falsifica una captura.
-- Nunca se pinta una encuesta en la imagen: se deja el sitio.
-- Dos días seguidos no abren con la misma composición.
-- Se mueve una sola cosa, y solo si al moverse explica algo. El texto está desde el fotograma 0. Un dibujo mudo no da la respuesta antes que la persona.
+- **El fondo cuenta algo:** su papel, su mano, su cara, el recurso de la marca. Uno liso, cuando lo que importa es leer una conversación o una cuenta.
+- **La imagen llega hasta abajo.** Lo que tiene límite son las letras.
+- **El dibujo enseña lo que nombra el texto.** Si se mueve algo, es porque al moverse lo explica, y sin dar la respuesta antes que la persona.
+- **Una foto con la cara que toca.** Quieta se nota mucho una boca a media palabra.
+- **Una conversación dibujada parece una conversación,** no la captura de alguien real.
+- La encuesta, la caja o el enlace los pone una persona en Instagram: en la imagen se les deja el sitio.
+
+## Qué tapa Instagram
+
+| Zona | x | y |
+|---|---|---|
+| Lo que se tiene que leer | 65 a 1015 | 269 a 1248 |
+| Subtítulos, notas y etiquetas | 65 a 1015 | 269 a 1500 |
+
+La primera sale de la guía de Meta para anuncios en historias; la segunda es la que usan los reels. No hay una oficial para historias normales y nadie las ha probado en un teléfono: son una orientación.
+
+| Etiqueta | Sitio que suele ocupar |
+|---|---|
+| Encuesta de dos opciones | 800 × 280 |
+| Encuesta o cuestionario de tres | 800 × 400 |
+| Caja de preguntas | 800 × 350 |
+| Enlace | 600 × 115 |
 
 ## Fondos y foto
 
@@ -33,12 +46,12 @@ Si la foto y el fondo son el mismo papel, con `funde` no se nota dónde acaba un
 | `plantilla` | `se_lee`, en orden | Otros campos |
 |---|---|---|
 | `frase` | titular, apoyo, apoyo | |
-| `charla` | titular, mensajes… y la pregunta al final si lleva | `quien`: de quién es cada mensaje, `suyo`, `mio` o `gastado` (el que no funciona). `con_pregunta` |
+| `charla` | titular, mensajes… y la pregunta al final si lleva | `quien`: una lista, con de quién es cada mensaje: `suyo`, `mio` o `gastado` (el que no funciona). `con_pregunta: true`, si el último texto es la pregunta |
 | `dos` | titular, número, qué, número, qué, pie | Para una encuesta con dos caminos |
 | `pasos` | titular, pasos… y el pie al final si lleva | `con_pie` |
 | `formula` | titular, arriba, abajo, apoyo | |
 
-**Un dibujo propio** es un archivo HTML en la carpeta del día: `"dibujo": "sistema.html"` en vez de `plantilla`. El texto lo toma de `pieza.json` con `data-lee="0"`, `data-lee="1"`… y no se escribe dentro. Los colores, con las variables de la marca: `var(--tinta)`, `var(--acento)`. Para que algo se mueva, las clases `crece` y `aparece`, con `--entra` y `--dura`. Dos ejemplos en `ejemplo-escala/1-martes/`.
+**Un dibujo propio** es un archivo HTML en la carpeta del día: `"dibujo": "sistema.html"` en vez de `plantilla`. El texto lo toma de `pieza.json` con `data-lee="0"`, `data-lee="1"`…, para que una corrección cambie las palabras sin tocar el dibujo. Los colores, con las variables de la marca: `var(--tinta)`, `var(--acento)`. Para que algo se mueva, las clases `crece` y `aparece`, con `--entra` y `--dura`.
 
 ## Un corte de vídeo
 
@@ -46,23 +59,16 @@ Si la foto y el fondo son el mismo papel, con `funde` no se nota dónde acaba un
 
 | Campo | Qué es |
 |---|---|
-| `archivo`, `desde`, `hasta` | En segundos del archivo. Los bordes caen en un silencio: `voz.mjs` dice dónde |
+| `archivo`, `desde`, `hasta` | En segundos del archivo. Los bordes caen en un silencio: `historias voz` dice dónde. Las palabras se corren hasta medio segundo, y una f, una s o una t parecen silencio |
 | `x` o `recorte` | El centro del encuadre, de 0 a 1, o `[izquierda, arriba, ancho]` para acercarse |
 | `dice` | `[segundo, línea]`. Líneas cortas, que empiecen cuando se oyen |
-| `cara` | `[x, y, ancho, alto]` en la pantalla final, contando lo que se mueve. `null` si no se ve. **El programa se fía: si está mal, no avisa** |
-| `y`, `tinta: "caja"` | Dónde va el subtítulo, y con caja negra detrás cuando hay papel escrito o una pared de color claro |
-| `marco` | `x`, `y`, `ancho`, `alto`, `radio`, `funde`, `funde_arriba`. Mete el vídeo en una parte de la pantalla. Si no llega a un borde, se deshace en el fondo: una franja con el filo a la vista vale solo en la pizarra, sobre negro. Un primer plano de lado cabe con el subtítulo si `alto` es 1560 y `funde`, 300 |
+| `y`, `tinta: "caja"` | Dónde va el subtítulo, y con caja negra detrás cuando hay papel escrito o una pared clara |
+| `marco` | `x`, `y`, `ancho`, `alto`, `radio`, `funde`, `funde_arriba`. Mete el vídeo en una parte de la pantalla. Si no llega a un borde, se deshace en el fondo: una franja con el filo a la vista vale solo en la pizarra, sobre negro. Un primer plano de costado cabe con el subtítulo si `alto` es 1560 y `funde`, 300 |
 | `rotulo` | Un texto pequeño que se queda. `titular: true` en `diseno` lo pone grande |
 
 - **La pizarra llena la pantalla,** recortada vertical sobre lo que se está escribiendo, y el subtítulo va encima, con caja, donde no tape nada. Si lo que se lee es más ancho, son dos tomas que se tocan, una para cada lado.
-- **Si lo que se lee está en el borde de abajo del original,** a pantalla completa lo taparía Instagram. Se sube con `marco` desde arriba del todo (`y: 0`, `alto` de 900 a 1300) y **la franja que queda, en `oscuro`, es para el texto:** el subtítulo, hasta cerca de 1500, y si hay titular, entre los dos y sin pasar de 1248. El papel de la marca ahí no: al lado del papel del vídeo parece un error. Con el titular encima del vídeo y nada debajo, la pantalla queda a medias, y el programa la frena.
+- **Si lo que se lee está en el borde de abajo del original,** a pantalla completa lo taparía Instagram. Súbelo con `marco` desde arriba del todo (`y: 0`, `alto` de 900 a 1300) y usa la franja que queda, en `oscuro`, para el titular y el subtítulo. El papel de la marca ahí parece un error al lado del papel del vídeo.
 - **Si el vídeo cambia de cámara, son dos tomas que se tocan:** la segunda empieza en el mismo segundo en que acaba la primera. El sonido sigue entero.
-- Dos momentos distintos del mismo vídeo van en el orden en que se dijeron, y juntos no dicen nada que él no dijera.
-- Entre 3 y 20 segundos. Si pasa de 15, que se lo gane.
+- Dos momentos distintos pueden ir en el orden que mejor lo cuente, siempre que juntos no le hagan decir otra cosa.
+- Un trozo dura lo que dura la frase o la escena. Instagram admite hasta 60 segundos por pantalla.
 - Los vídeos de YouTube llevan un cartel de Escala abajo a la izquierda algunos segundos: se deja fuera del recorte.
-
-## Qué mide el programa
-
-Permisos, cuenta y vencimientos. Nombres reservados, con o sin tilde. Cada subtítulo contra lo que se oye y su momento. Los bordes del corte: si se cuela el final de otra frase, si una palabra del subtítulo quedó fuera y si entre dos cámaras se pierde voz. Citas contra la transcripción y números sin fuente. Zona segura, que un corte no deje vacía la parte de abajo, letra de 40 px o más, textos que se pisan, contraste contra el fondo real, texto sobre la cara. Formato, duración y volumen. En una corrección, qué cambió y qué falta. En la semana: una secuencia por día, su función, las ventas, los ejemplos, las tomas y las fotos que se repiten, y lo que ya salió.
-
-**No sabe** si una idea es floja, si algo da vergüenza, si Pedro sale mal ni si el transcriptor entendió bien.

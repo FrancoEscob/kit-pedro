@@ -2,14 +2,12 @@
 
   node kit.mjs estilo tarjeta-vertical CARPETA
 
-En CARPETA están `plan.json`, lo que deja `preparar` (fuente-1.mp4 y voz-1.wav) y los planos de apoyo que nombre el plan. Los tiempos
-del plan son segundos de la fuente; el programa los pasa a los del clip con `cortes`, que van en múltiplos de 0,04 s (un fotograma).
-Deja en CARPETA/salida: clip.mp4 y sus capas (limpio.mp4, dibujos.mov y textos.ass).
+Usa `plan.json`, fuente-1.mp4, voz-1.wav y los planos de apoyo que nombre el plan. Los tiempos del plan son segundos de la fuente; el programa los pasa a los del clip con `cortes`, que van en múltiplos de 0,04 s (un fotograma).
+Deja en CARPETA/salida el clip y sus capas.
 """
 import json, os, random, re, subprocess, sys, wave
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "herramientas" / "pedro"))
 from comun import LETRAS, a_4k, con_sonido, montar, programa
 import cv2
 import numpy as np
@@ -27,7 +25,7 @@ plan = json.load(open(os.path.join(aqui, "plan.json"), encoding="utf-8"))
 sal, letras, solo = os.path.join(aqui, "salida"), str(LETRAS), sys.argv[2] if len(sys.argv) > 2 else None
 archivo = lambda n: n if os.path.isabs(n) else os.path.join(aqui, n)
 if falta := [x for x in [plan["fuente"], plan["voz"], *(i["archivo"] for i in plan["imagenes"] if "archivo" in i)] if not os.path.exists(archivo(x))]:
-    raise SystemExit("Faltan en la carpeta: " + ", ".join(falta) + ". Los planos de apoyo se buscan como dice «Planos de apoyo», en la ficha del estilo")
+    raise SystemExit("Faltan en la carpeta: " + ", ".join(falta) + "")
 os.makedirs(sal, exist_ok=True)
 
 inicios, t = [], 0.0
@@ -335,4 +333,4 @@ for sobra in ("limpio.mov", "mezcla.wav"):
     os.remove(f"{sal}/{sobra}")
 print(f"clip de {DURA:.2f} s, {N} fotogramas")
 print("\n".join(avisos) or "cortes: ninguno deja voz fuera")
-montar(sal, {"gancho": False, "dibujos": True, "marco": [MX0, MY0, MX1, MY1]}, dibujos=True)
+montar(sal, dibujos=True)

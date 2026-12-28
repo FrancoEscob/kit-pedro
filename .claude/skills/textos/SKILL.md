@@ -1,51 +1,48 @@
 ---
 name: textos
-description: Escribe para LinkedIn y para la newsletter con las palabras de Pedro Buerbaum, a partir de un vídeo suyo transcrito, y los corrige párrafo a párrafo. Cada párrafo lleva el minuto en que lo dijo, o se marca como escrito por la IA. Úsala con «un post de LinkedIn con esto», «la newsletter de esta semana» o una nota sobre un párrafo. No es para carruseles, historias, guiones ni el texto que acompaña a un reel.
+description: Escribe para LinkedIn y para la newsletter en la voz de Pedro Buerbaum, a partir de un vídeo suyo transcrito, y los corrige con las notas del equipo. No es para carruseles, historias, guiones ni el texto que acompaña a un reel.
 ---
 
 # Textos
 
-Un texto de Pedro es lo que dijo, ordenado para leerse. No es un artículo sobre lo que dijo.
+Un vídeo de Pedro se sostiene con su cara, sus pausas y el rotulador. En un texto no hay nada de eso, así que copiar la transcripción sale plano y resumirla sale a manual. Hay que volver a contarlo escrito, de forma que quien lee haga el mismo recorrido: se ríe del empresario, hace la cuenta y al final se da cuenta de que hablaban de él.
 
-Cómo habla y qué nunca diría está en `../comun/voz-de-pedro.md`. De dónde puede salir un dato, en `../comun/fuentes-y-permisos.md`. Lo propio de cada sitio, en `referencias/linkedin.md` y `referencias/newsletter.md`. Se lee el de la voz entero y el del sitio que toque.
+Cómo piensa y cómo suena está en `../comun/voz-de-pedro.md`. Lo propio de cada sitio, en `referencias/linkedin.md` y `referencias/newsletter.md`.
 
-## Lo que manda
+## Encontrar el texto
 
-1. **Primero sus frases.** Se buscan en la transcripción (cómo se saca está en `../comun/fuentes-y-permisos.md`) los minutos de la idea y se copian sus frases. Después se ordenan. Lo que falta para unirlas se escribe corto.
-2. **Lo suyo va como lo dijo.** Se puede cortar por delante o por detrás y quitar un «vale» o una repetición. No se cambia una palabra por otra, no se juntan dos momentos en una frase y no se suaviza un taco.
-3. **Lo que no dijo se nota.** Cada frase suya se declara con su minuto. El párrafo sin ninguna se enseña al equipo como «IA». Eso no lo prohíbe: un puente, una pregunta o un ejercicio pueden ser nuestros. Una anécdota, una cifra, una opinión o un resultado, no.
-4. **Una idea.** Lo que sobra es otro texto.
-5. **Se entiende sin haber visto el vídeo,** y no lo nombra: ni «en el vídeo de hoy» ni «como te contaba».
+Relee los minutos de la idea y los de alrededor, y busca **qué discute**: con quién se está peleando, qué da por hecho esa gente y qué ve él que ellos no. Un tema («delegar») da un texto que firma cualquiera. Una discusión («presumes de que sin ti se para, y eso es el problema») da uno que solo firma Pedro.
 
-## Los pasos
+Después mira **con qué lo demuestra**: una cuenta, algo que le pasó, una llamada que imita. Eso ocupa el centro, y entero. Si la cuenta tiene cuatro pasos, se ven los cuatro, porque quien lee quiere comprobarla.
 
-1. **La frase que lo sostiene todo:** la que alguien le repetiría a su socio. Con ella se decide qué entra.
-2. **La primera línea.** Una escena, lo que dice un cliente o el dueño, o lo contrario de lo que se da por bueno. Nunca el tema: «Hoy quiero hablarte de…».
-3. **El orden:** qué pasa, por qué pasa, qué hace Pedro, qué puedes hacer tú. Si hay una cuenta, se ve entera.
-4. **El final:** algo que se hace mañana o una pregunta que se contesta con un dato. Sin moraleja y sin resumir. No se promete ni se ofrece nada que nadie haya confirmado.
-5. **Leerlo en voz alta** y pasar la lista de abajo.
+**La forma sale de ahí.** Una escena que se tuerce se cuenta en orden. Una objeción se deja hablar y se contesta. Un método va paso a paso, con lo que falla en cada uno. Una opinión sola a veces son cinco líneas. Si dos textos seguidos te salen con el mismo esqueleto, uno está copiado del otro y no de la idea.
 
-## Cómo se escribe
+## Escribirlo
 
-- Español de España, de tú, a una persona. Pedro habla en primera persona solo de lo que contó él.
-- Párrafos de una a cuatro frases. La mayoría, de dos.
-- Cada frase lleva a alguien haciendo algo. Si el sujeto es *la optimización*, *el proceso* o *la clave*, se reescribe.
-- Cifras en cifra: `2.500 $`, `80 %`. Un porcentaje dice de qué es.
-- Fuera: emojis, almohadillas, raya larga, negritas, listas de tres por sonar bien, «no es X, es Y», la pregunta que se contesta sola al lado, «el secreto», «la clave», «nadie te cuenta», «siguiente nivel».
-- Un nombre propio ajeno, solo si salió en público. En la duda, se le pregunta a Carlos: el kit no trae ninguna lista de nombres.
+**Sus frases primero.** Cuando la suya es mejor que la tuya, va la suya. Lo que en el vídeo hacía un gesto lo pones tú: quién habla, qué está mirando, qué acaba de pasar. Lo que escribas para unirlo suena a él, con su mala leche y sus tacos si le salen ahí. Lo que cuenta sí tiene que ser verdad: no se inventa una anécdota, un cliente, un resultado ni una opinión que no tiene. De lo que dijo se puede sacar una cuenta o un consejo que él firmaría. Lo que solo sabe él, como qué le salió mal la primera vez, se dice al entregar, para que alguien se lo pregunte.
 
-## Una nota
+**La primera línea ya está dentro.** Quien lee no ha pedido un texto sobre nada. Mira la diferencia:
 
-- Cambia los párrafos que señala la nota. Los demás se devuelven tal cual, por su número.
-- «Suena a manual», «no lo suavices», «esto no lo diría»: se vuelve a ese minuto y se pone lo que dijo. No se busca un sinónimo.
-- «Esto no lo dijo Pedro»: se cambia por algo suyo de ese vídeo que diga lo mismo o, si no lo hay, se quita.
-- Si al cambiar uno se cae la unión con el siguiente, se toca también ese, y se dice por qué.
-- Si pide un dato que no está en la transcripción, no se inventa: se contesta que falta y a quién pedírselo.
+| Avisa de qué va | Ya ha empezado |
+|---|---|
+| La importancia de documentar tus procesos | Joder, 22 aperturas y yo me encuentro dando la misma charla. |
+| Por qué no debes valorar a un comercial solo por lo que vende | Le pasaría más contactos al que vendió 300.000 menos. |
+| Cómo justificar tu precio ante un cliente | 400 euros por veinte minutos. Y encima te enfadas con el cerrajero. |
 
-## Antes de entregar
+**El porqué va siempre.** «Llama enseguida» lo dice cualquiera. Lo que se guarda es por qué el que esperó una hora ya está hablando con otro.
 
-1. Tapando el nombre, ¿lo podría firmar cualquier cuenta de negocios? Entonces falta la escena, la cuenta o su manera de decirlo.
-2. ¿La primera línea se entiende sola y da ganas de la segunda?
-3. ¿Hay algún párrafo que se pueda quitar sin que se note? Se quita.
-4. ¿Cada frase marcada como suya está así en su minuto?
-5. ¿Le dice algo que pueda usar a un dueño que ya vende?
+**Se entiende sin el vídeo,** y no lo nombra. Un apodo que se inventó allí se cambia por quién es esa persona.
+
+**Termina cuando ha caído.** Puede ser su remate, lo que harías mañana, una pregunta que de verdad quiera contestar o una oferta. El párrafo que explica la moraleja casi siempre sobra: si hace falta, es que el centro no lo contó bien.
+
+Los ejemplos de estas guías están para enseñar cómo se piensa. Si tu material trae el mismo caso, úsalo; si no, el tuyo está en tus minutos.
+
+## Leerlo como Pedro
+
+Léelo entero en voz alta. Donde se te va la cabeza, a quien lee también. Y busca el sitio donde deja de sonar a él: suele ser donde dejaste de contar algo que pasa y empezaste a explicar. Vuelve a ese minuto, mira qué hizo él y escríbelo otra vez.
+
+## El vídeo y la entrega
+
+`node kit.mjs escuchar VIDEO proyectos/mi-texto/transcripcion.txt` deja lo que se dice, por minutos y con sus tacos. Si solo hay un enlace de YouTube, `node kit.mjs herramientas/bajar.mjs --texto ENLACE` baja sus subtítulos, que los borran.
+
+El texto va en `proyectos/mi-texto/texto-v1.md`. Debajo, aparte, los minutos de donde salen sus frases, para que se puedan ir a oír, y lo que alguien tiene que confirmar o traer. Con una nota, sale una versión nueva: lo que nadie comentó se queda igual.
