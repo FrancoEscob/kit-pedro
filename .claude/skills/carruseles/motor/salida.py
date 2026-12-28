@@ -9,8 +9,9 @@ def filma(nav, P, f, dura, sale):
     """Un MP4, cuadro por cuadro. Un trozo con voz lleva su sonido."""
     clip = nav.p.evaluate("()=>document.querySelector('[data-clip]')?.dataset.clip")
     voz = ["-i", str(P.dir / clip), "-map", "0:v", "-map", "1:a?", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", "-c:a", "aac", "-b:a", "192k"] if clip else []
+    # Los `flags` van en los dos pasos: sin ellos, el ffmpeg 8.0 de Ubuntu deja en negro los últimos 8 píxeles de cada fila.
     q = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", str(FPS), "-i", "-", *voz,
-                          "-vf", "scale=in_range=pc:in_color_matrix=bt601,format=gbrp,scale=out_range=tv:out_color_matrix=bt709:flags=bicubic+accurate_rnd+full_chroma_int,format=yuv420p",
+                          "-vf", "scale=in_range=pc:in_color_matrix=bt601:flags=bicubic+accurate_rnd+full_chroma_int,format=gbrp,scale=out_range=tv:out_color_matrix=bt709:flags=bicubic+accurate_rnd+full_chroma_int,format=yuv420p",
                           "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-color_range", "tv",
                           "-movflags", "+faststart", "-t", str(dura), str(sale)], stdin=subprocess.PIPE)
     for i in range(round(dura * FPS)):
