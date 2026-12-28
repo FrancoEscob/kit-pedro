@@ -1,42 +1,13 @@
 # Carruseles de Escala
 
-De dónde sale: **M** el manual, **P** propuesta nuestra que nadie ha confirmado.
+Mira los ejemplos de Escala en `galeria/carruseles/` antes de pensar nada: fotografía de campaña, una sola idea por imagen y el titular metido dentro de la foto. Esa es la dirección de la cuenta.
 
-## Qué tipo
+**A quién le hablan.** A alguien que ya factura y nota que el negocio depende de él. Quiere sentir que Escala juega en otra liga, y a la vez que ha visto su problema por dentro. Lo primero lo hace la imagen; lo segundo, lo que se cuenta. Una portada preciosa con un consejo flojo dentro es peor que nada.
 
-- **Animado** cuando se ve un sistema funcionar o romperse. **Quieto** para tablas, listas y casos. En LinkedIn, siempre quieto y en PDF.
-- **Un solo mapa que se completa** de la portada al cierre: una cadena, una escalera, un recorrido. Lo que ya se vio queda encendido (P).
-- De 7 a 10 láminas. Quien lee dirige ventas o las paga: aguanta más detalle.
+**Quién sale.** Gente que se parece a su cliente: dueños y dueñas de treinta y muchos a cincuenta y tantos, su equipo, sus clientes. Pueden ser inventados, y entonces no llevan nombre ni se presentan como alguien de Escala. Un consultor o Pedro salen con su foto de verdad y con su nombre, cuando son ellos quienes hablan.
 
-## Estilos
+**Quién habla.** La empresa, de nosotros. Lo que dijo Pedro va entre comillas y con su nombre. Con los términos del oficio y, al lado, qué mide cada uno.
 
-| Estilo | Para qué | Qué lo hace suyo | Tope de cada diez |
-|---|---|---|---|
-| **escala-oscuro** | Un sistema, un proceso o una tabla | Negro, cristal con filo de luz y la cadena | 6 |
-| **escala-claro** | Un camino por pasos, con sus números | Perla y una escalera azul a escala | 5 |
-| **base** | Quietos y solo texto | Los colores del manual, y una frase en normal y negrita | 5 |
+**El cierre de la casa** es «Comenta ESCALA»: se le manda un diagnóstico que le dice en qué fase está su negocio y qué mejorar primero. Llega hilado con lo que acaba de leer y promete lo que va a saber. Si te dan otro, va ese. El logo firma ahí, una vez, pequeño: `{{marcas}}/escala/logo/escala-blanco.webp`; sobre claro, en negro con `filter:invert(1)`.
 
-## La portada
-
-Lo que pierde quien lee, dicho en una línea, y el sistema entero a la vista. Lo que se pierde **cae**. Un titular que serviría para un artículo («Los once números de…») se cambia por lo que le pasa a él: «La venta se te cae en uno de estos 11».
-
-## Texto
-
-- De nosotros. Los términos del oficio, con lo que miden al lado.
-- Pedro puede salir y se le cita con su nombre: `Pedro Buerbaum`. Es él quien opina, no la marca.
-- El azul claro va en lo bueno o en lo que se está contando. Lo que falla, en gris (P).
-
-## Personas
-
-- El manual pone personas y manos junto al cristal. Hoy solo hay fotos de Pedro. **Una o dos láminas con él** hasta que lleguen las del equipo (P).
-- Sin foto del consultor no se dibuja a nadie, y el texto no dice «con su foto».
-
-## El cierre
-
-- El natural es el formulario: diagnóstico gratis si el negocio encaja. **Solo si el encargo trae el enlace confirmado.**
-- Sin eso, uno que no promete: que digan cuál de los números no saben.
-- El logo, solo en la última lámina (P).
-
-## Muestras
-
-`carruseles/ejemplos/3-animado-los-11-numeros` y `estilos/escala-claro/modelo/`.
+**Dos estilos con el mismo ADN,** `escala-oscuro` y `escala-claro`. Se elige por lo que tiene que sentir quien lo ve: lo que se escapa sin que nadie lo vea pide noche; lo que se abre, se ordena o se entiende por fin pide luz. El que elijas lleva la portada y el tono; dentro, alguna lámina en el contrario da respiro.

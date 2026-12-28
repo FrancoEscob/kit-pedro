@@ -1,9 +1,0 @@
-<!-- La bombilla se funde, sube, y baja otra encendida: la han cambiado ellos -->
-<body class="grano"><style>#lu{left:110px;top:120px;width:1520px;height:1520px;background:radial-gradient(closest-side,rgba(255,214,150,.86),rgba(255,202,128,.4) 34%,rgba(255,190,110,.1) 66%,rgba(255,190,110,0) 90%)}</style>
-<div class="a" id="lu"></div><h1 style="font-size:78px" data-w="736">{{1}}</h1>
-<div class="esc" id="v" style="left:330px;top:-10px"><div data-obj="bombilla"></div><div data-obj="bombilla-on" data-sin-sombra id="on"></div></div>
-<div class="esc" id="n" style="left:330px;top:-10px"><div data-obj="bombilla"></div><div data-obj="bombilla-on" data-sin-sombra id="on2"></div></div>
-<div class="esc" style="left:330px;top:-10px"><div data-obj="etiqueta-derecha" id="et" style="transform-origin:560px 515px"><div class="es" style="left:128px;width:360px;top:646px;text-align:center;font-weight:500;font-size:37px;letter-spacing:-.035em">{{de}}</div><div class="es" style="left:128px;width:360px;top:690px;text-align:center;font-size:88px">{{quien}}</div></div></div>
-<div class="p" style="top:884px;width:590px;font-size:40px;line-height:1.3">{{2}}</div>
-<script>anima(t=>{const f=t<.3?.6:t<.4?.12:t<.55?.7:t<.64?.08:t<.78?.4:0,k=tr(t,2.15,.35);$('#on').style.opacity=f;$('#on2').style.opacity=k;$('#lu').style.opacity=Math.max(f,k);
- pon($('#v'),{y:-1150*tr(t,.95,.55,E.in3)});pon($('#n'),{y:mix(-1150,0,tr(t,1.4,.75,E.out))});pon($('#et'),{g:bal(t,.95,5,1.5,.9)})},3.3)</script></body>

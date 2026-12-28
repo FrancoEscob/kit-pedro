@@ -1,6 +1,6 @@
 {
- "kit": "1.1",
- "fecha": "2026-12-27",
+ "kit": "2.0",
+ "fecha": "2026-12-28",
  "de": "kit de vídeo v1.3.0 (41ab1f1)",
- "cambios": "Se añaden las guías reels-de-pedro, carruseles, historias, textos, miniaturas, marcas y comun, los estilos de estilos/propios, kit.mjs y herramientas/pedro. De las guías del kit de vídeo solo cambian la descripción de edicion, corregir, clips, crear-estilo, crear-marca y diseno-carruseles, y la guía herramientas entera."
+ "cambios": "Carruseles nuevos con seis estilos (Negocio, Rotulador, Imprenta, Sobrio, Escala oscuro y Escala claro). Reels con «Luz dorada» y «Pulso», montados con recursos sueltos: tomas, iluminar, palabra, dibujar, subtitulos, rotulo y tarjeta. Voz, historias, textos y miniaturas al día. Se generan imágenes con clave de Gemini propia. Se van los controles que rechazaban piezas y los estilos que se juntaron en otro."
 }

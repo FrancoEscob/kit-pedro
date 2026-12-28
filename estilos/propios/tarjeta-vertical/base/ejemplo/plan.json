@@ -1,497 +1,59 @@
 {
  "fuente": "fuente-1.mp4",
  "voz": "voz-1.wav",
- "recorte": [
-  1182,
-  230,
-  1506,
-  1800
- ],
+ "recorte": [1182, 230, 1506, 1800],
  "luz": 1.3,
  "cortes": [
-  [
-   10.4,
-   13.16
-  ],
-  [
-   13.44,
-   18.64
-  ],
-  [
-   18.8,
-   20.32
-  ],
-  [
-   20.48,
-   27.2
-  ],
-  [
-   27.6,
-   41.16
-  ]
+  [10.4, 13.16],
+  [13.44, 18.64],
+  [18.8, 20.32],
+  [20.48, 27.2],
+  [27.6, 41.16]
  ],
  "imagenes": [
-  {
-   "tipo": "pedro",
-   "hasta": 13.16
-  },
-  {
-   "tipo": "tarjeta",
-   "hasta": 15.48
-  },
-  {
-   "tipo": "pedro",
-   "hasta": 18.64
-  },
-  {
-   "tipo": "apoyo",
-   "hasta": 21.56,
-   "archivo": "planos/portatil.mp4",
-   "desde": 1.0,
-   "recorte": [
-    800,
-    0,
-    904,
-    1080
-   ],
-   "luz": 1.35,
-   "techo": 225,
-   "contraste": 1.15
-  },
-  {
-   "tipo": "apoyo",
-   "hasta": 23.56,
-   "archivo": "planos/calle.mp4",
-   "desde": 10.0,
-   "recorte": [
-    1104,
-    300,
-    652,
-    780
-   ],
-   "luz": 1.15,
-   "techo": 215,
-   "contraste": 1.15
-  },
-  {
-   "tipo": "tarjeta",
-   "hasta": 27.6
-  },
-  {
-   "tipo": "apoyo",
-   "hasta": 30.12,
-   "archivo": "planos/dibujo.mp4",
-   "desde": 2.0,
-   "recorte": [
-    680,
-    0,
-    904,
-    1080
-   ],
-   "luz": 0.72,
-   "techo": 205,
-   "contraste": 1.15
-  },
-  {
-   "tipo": "apoyo",
-   "hasta": 31.52,
-   "archivo": "planos/caja.mp4",
-   "desde": 1.5,
-   "recorte": [
-    0,
-    200,
-    1080,
-    1290
-   ],
-   "luz": 1.25,
-   "techo": 225,
-   "contraste": 1.2
-  },
-  {
-   "tipo": "apoyo",
-   "hasta": 34.72,
-   "archivo": "planos/caja.mp4",
-   "desde": 8.2,
-   "recorte": [
-    0,
-    330,
-    1080,
-    1290
-   ],
-   "luz": 1.25,
-   "techo": 225,
-   "contraste": 1.2
-  },
-  {
-   "tipo": "pedro",
-   "hasta": 41.16
-  }
+  {"tipo": "pedro", "hasta": 13.16},
+  {"tipo": "tarjeta", "hasta": 15.48},
+  {"tipo": "pedro", "hasta": 23.56},
+  {"tipo": "tarjeta", "hasta": 27.6},
+  {"tipo": "pedro", "hasta": 41.16}
  ],
  "crecen": [
-  {
-   "desde": 10.4,
-   "hasta": 13.16,
-   "sangria": 24,
-   "renglones": [
-    [
-     {
-      "t": 10.44,
-      "texto": "Deja de",
-      "cuerpo": 46
-     },
-     {
-      "t": 11.3,
-      "texto": "vender",
-      "cuerpo": 46
-     }
-    ],
-    [
-     {
-      "t": 11.8,
-      "texto": "tarifas",
-      "cuerpo": 124
-     }
-    ]
-   ]
-  },
-  {
-   "desde": 34.72,
-   "hasta": 36.04,
-   "sangria": 16,
-   "renglones": [
-    [
-     {
-      "t": 34.76,
-      "texto": "no te vendo",
-      "cuerpo": 46
-     }
-    ],
-    [
-     {
-      "t": 35.42,
-      "texto": "horas",
-      "cuerpo": 124
-     }
-    ]
-   ],
-   "base": 1374
-  },
-  {
-   "desde": 36.04,
-   "hasta": 37.38,
-   "sangria": 16,
-   "renglones": [
-    [
-     {
-      "t": 36.04,
-      "texto": "no te vendo",
-      "cuerpo": 46
-     }
-    ],
-    [
-     {
-      "t": 36.82,
-      "texto": "tiempo",
-      "cuerpo": 118
-     }
-    ]
-   ],
-   "base": 1374
-  },
-  {
-   "desde": 39.02,
-   "hasta": 41.16,
-   "base": 1309,
-   "renglones": [
-    [
-     {
-      "t": 39.02,
-      "texto": "porque tú",
-      "cuerpo": 46
-     }
-    ],
-    [
-     {
-      "t": 39.44,
-      "texto": "quieres",
-      "cuerpo": 86
-     },
-     {
-      "t": 39.68,
-      "texto": "una",
-      "cuerpo": 46
-     }
-    ],
-    [
-     {
-      "t": 39.9,
-      "texto": "solución",
-      "cuerpo": 122
-     }
-    ]
-   ]
-  }
+  {"desde": 10.4, "hasta": 13.16, "sangria": 24, "renglones": [[{"t": 10.44, "texto": "Deja de", "cuerpo": 46}, {"t": 11.3, "texto": "vender", "cuerpo": 46}], [{"t": 11.8, "texto": "tarifas", "cuerpo": 124}]]},
+  {"desde": 34.72, "hasta": 36.04, "sangria": 16, "renglones": [[{"t": 34.76, "texto": "no te vendo", "cuerpo": 46}], [{"t": 35.42, "texto": "horas", "cuerpo": 124}]], "base": 1374},
+  {"desde": 36.04, "hasta": 37.38, "sangria": 16, "renglones": [[{"t": 36.04, "texto": "no te vendo", "cuerpo": 46}], [{"t": 36.82, "texto": "tiempo", "cuerpo": 118}]], "base": 1374},
+  {"desde": 39.02, "hasta": 41.16, "base": 1309, "renglones": [[{"t": 39.02, "texto": "porque tú", "cuerpo": 46}], [{"t": 39.44, "texto": "quieres", "cuerpo": 86}, {"t": 39.68, "texto": "una", "cuerpo": 46}], [{"t": 39.9, "texto": "solución", "cuerpo": 122}]]}
  ],
  "tarjetas": [
-  {
-   "desde": 13.44,
-   "hasta": 15.48,
-   "renglones": [
-    {
-     "texto": "tienes que",
-     "peso": "Regular",
-     "cuerpo": 95,
-     "x": 220,
-     "margen": 24,
-     "alto": 142,
-     "renglon": 96,
-     "desde": 13.56,
-     "cada": 0.065,
-     "aire": 7
-    },
-    {
-     "texto": "paquetizar",
-     "peso": "Bold",
-     "cuerpo": 134,
-     "x": 150,
-     "margen": 18,
-     "alto": 158,
-     "renglon": 114,
-     "desde": 13.96,
-     "cada": 0.08
-    }
-   ]
-  },
-  {
-   "desde": 23.56,
-   "hasta": 27.6,
-   "renglones": [
-    {
-     "texto": "mi hora vale",
-     "peso": "Regular",
-     "cuerpo": 95,
-     "x": 220,
-     "margen": 24,
-     "alto": 123,
-     "renglon": 97,
-     "desde": 23.74,
-     "cada": 0.1,
-     "aire": 20
-    },
-    {
-     "texto": "40 euros",
-     "peso": "Bold",
-     "cuerpo": 160,
-     "x": 150,
-     "margen": 20,
-     "alto": 168,
-     "renglon": 143,
-     "desde": 25.28,
-     "cada": 0.1,
-     "tacha": {
-      "desde": 26.14
-     }
-    }
-   ]
-  }
+  {"desde": 13.44, "hasta": 15.48, "renglones": [{"texto": "tienes que", "peso": "Regular", "cuerpo": 95, "x": 220, "margen": 24, "alto": 142, "renglon": 96, "desde": 13.56, "cada": 0.065, "aire": 7}, {"texto": "paquetizar", "peso": "Bold", "cuerpo": 134, "x": 150, "margen": 18, "alto": 158, "renglon": 114, "desde": 13.96, "cada": 0.08}]},
+  {"desde": 23.56, "hasta": 27.6, "renglones": [{"texto": "mi hora vale", "peso": "Regular", "cuerpo": 95, "x": 220, "margen": 24, "alto": 123, "renglon": 97, "desde": 23.74, "cada": 0.1, "aire": 20}, {"texto": "40 euros", "peso": "Bold", "cuerpo": 160, "x": 150, "margen": 20, "alto": 168, "renglon": 143, "desde": 25.28, "cada": 0.1, "tacha": {"desde": 26.14}}]}
  ],
  "dicho": [
-  {
-   "entre": [
-    10.44,
-    13.16
-   ],
-   "texto": "Deja de vender tarifas.",
-   "dibujo": true
-  },
-  {
-   "entre": [
-    13.5,
-    15.06
-   ],
-   "texto": "Tienes que paquetizar,",
-   "dibujo": true
-  },
-  {
-   "entre": [
-    15.08,
-    15.48
-   ],
-   "texto": "tienes que",
-   "dibujo": true
-  },
-  {
-   "entre": [
-    15.48,
-    15.92
-   ],
-   "texto": "diseñar"
-  },
-  {
-   "entre": [
-    15.92,
-    17.36
-   ],
-   "texto": "una solución"
-  },
-  {
-   "entre": [
-    17.36,
-    17.92
-   ],
-   "texto": "y ponerle"
-  },
-  {
-   "entre": [
-    17.92,
-    18.64
-   ],
-   "texto": "un precio."
-  },
-  {
-   "entre": [
-    18.88,
-    20.48
-   ],
-   "texto": "Una tarifa"
-  },
-  {
-   "entre": [
-    20.56,
-    21.12
-   ],
-   "texto": "básicamente"
-  },
-  {
-   "entre": [
-    21.12,
-    21.56
-   ],
-   "texto": "es decir:"
-  },
-  {
-   "entre": [
-    21.56,
-    21.94
-   ],
-   "texto": "hola,"
-  },
-  {
-   "entre": [
-    21.94,
-    22.84
-   ],
-   "texto": "mercado,"
-  },
-  {
-   "entre": [
-    22.84,
-    23.56
-   ],
-   "texto": "estoy aquí"
-  },
-  {
-   "entre": [
-    23.64,
-    25.26
-   ],
-   "texto": "y mi hora vale",
-   "dibujo": true
-  },
-  {
-   "entre": [
-    25.28,
-    27.2
-   ],
-   "texto": "40 euros.",
-   "dibujo": true
-  },
-  {
-   "entre": [
-    27.68,
-    29.04
-   ],
-   "texto": "Una oferta"
-  },
-  {
-   "entre": [
-    29.04,
-    30.12
-   ],
-   "texto": "es diseñar"
-  },
-  {
-   "entre": [
-    30.12,
-    31.52
-   ],
-   "texto": "un paquete,"
-  },
-  {
-   "entre": [
-    31.52,
-    33.1
-   ],
-   "texto": "una solución,"
-  },
-  {
-   "entre": [
-    33.1,
-    33.62
-   ],
-   "texto": "como quieras"
-  },
-  {
-   "entre": [
-    33.62,
-    34.28
-   ],
-   "texto": "llamarlo,"
-  },
-  {
-   "entre": [
-    34.28,
-    34.72
-   ],
-   "texto": "y decir:"
-  },
-  {
-   "entre": [
-    34.76,
-    36.04
-   ],
-   "texto": "no te vendo horas,",
-   "dibujo": true
-  },
-  {
-   "entre": [
-    36.04,
-    37.38
-   ],
-   "texto": "no te vendo tiempo,",
-   "dibujo": true
-  },
-  {
-   "entre": [
-    37.38,
-    38.06
-   ],
-   "texto": "te vendo"
-  },
-  {
-   "entre": [
-    38.06,
-    39.0
-   ],
-   "texto": "soluciones,"
-  },
-  {
-   "entre": [
-    39.02,
-    41.16
-   ],
-   "texto": "porque tú quieres una solución.",
-   "dibujo": true
-  }
+  {"entre": [10.44, 13.16], "texto": "Deja de vender tarifas.", "dibujo": true},
+  {"entre": [13.5, 15.06], "texto": "Tienes que paquetizar,", "dibujo": true},
+  {"entre": [15.08, 15.48], "texto": "tienes que", "dibujo": true},
+  {"entre": [15.48, 15.92], "texto": "diseñar"},
+  {"entre": [15.92, 17.36], "texto": "una solución"},
+  {"entre": [17.36, 17.92], "texto": "y ponerle"},
+  {"entre": [17.92, 18.64], "texto": "un precio."},
+  {"entre": [18.88, 20.48], "texto": "Una tarifa"},
+  {"entre": [20.56, 21.12], "texto": "básicamente"},
+  {"entre": [21.12, 21.56], "texto": "es decir:"},
+  {"entre": [21.56, 21.94], "texto": "hola,"},
+  {"entre": [21.94, 22.84], "texto": "mercado,"},
+  {"entre": [22.84, 23.56], "texto": "estoy aquí"},
+  {"entre": [23.64, 25.26], "texto": "y mi hora vale", "dibujo": true},
+  {"entre": [25.28, 27.2], "texto": "40 euros.", "dibujo": true},
+  {"entre": [27.68, 29.04], "texto": "Una oferta"},
+  {"entre": [29.04, 30.12], "texto": "es diseñar"},
+  {"entre": [30.12, 31.52], "texto": "un paquete,"},
+  {"entre": [31.52, 33.1], "texto": "una solución,"},
+  {"entre": [33.1, 33.62], "texto": "como quieras"},
+  {"entre": [33.62, 34.28], "texto": "llamarlo,"},
+  {"entre": [34.28, 34.72], "texto": "y decir:"},
+  {"entre": [34.76, 36.04], "texto": "no te vendo horas,", "dibujo": true},
+  {"entre": [36.04, 37.38], "texto": "no te vendo tiempo,", "dibujo": true},
+  {"entre": [37.38, 38.06], "texto": "te vendo"},
+  {"entre": [38.06, 39.0], "texto": "soluciones,"},
+  {"entre": [39.02, 41.16], "texto": "porque tú quieres una solución.", "dibujo": true}
  ]
 }

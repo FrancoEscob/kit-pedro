@@ -1,21 +1,9 @@
-/* Lo común a todas las láminas. El lienzo es de 1080 x 1350. Los colores y las letras vienen de la marca:
-   --fondo --tinta --suave --acento --linea, y --titular --texto --enfasis. El fondo se cambia con la clase claro, oscuro o color en el body o en una caja. */
+/* Lo mínimo: la hoja, y los colores y las letras de la marca. Lo demás se escribe en cada lámina, o en el estilo.css del carrusel. */
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1350px;overflow:hidden}
-body{position:relative;background:var(--fondo);color:var(--tinta);font-family:var(--texto),sans-serif;-webkit-font-smoothing:antialiased;font-kerning:normal;text-rendering:geometricPrecision}
+body{position:relative;background:var(--fondo);color:var(--tinta);font-family:var(--texto),sans-serif;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+body>*{position:absolute}
+h1{font-family:var(--titular),sans-serif;font-weight:400}
 .claro,.oscuro,.color{background:var(--fondo);color:var(--tinta)}
-.a{position:absolute}                        /* suelto */
-.l{position:absolute;white-space:nowrap;line-height:1}  /* un rótulo en una línea */
-h1{position:absolute;white-space:nowrap;font-weight:inherit}  /* el titular: los saltos se deciden a mano con \n */
-p{text-wrap:pretty}
-b,strong,i{font-weight:inherit;font-style:inherit}
 svg{overflow:visible}
-[data-obj]{position:absolute;left:0;top:0;width:1080px;height:1350px}  /* un objeto de la biblioteca con su sombra */
-[data-obj]>.so,[data-obj]>.ob{position:absolute;left:0;top:0;width:1080px;height:1350px}
-[data-obj]>.so{opacity:.56}[data-obj]>.ob{filter:contrast(1.07) saturate(.96)}
-.grano::after{content:'';position:absolute;inset:0;background:url({{bib}}/texturas/grano.webp);background-size:420px;mix-blend-mode:overlay;opacity:.18;pointer-events:none}  /* grano de foto */
-[data-cara]{position:absolute;pointer-events:none}  /* dónde está la cara, si la foto no tiene ficha: nada la pisa */
-[data-foto],[data-clip]{position:absolute;object-fit:cover}  /* una foto con ficha: el motor sabe dónde está la cara */
-[data-sec]{position:absolute;overflow:hidden}
-[data-sec] img{position:absolute;left:0;top:0;width:100%;height:100%;visibility:hidden}
-.pase{position:absolute;white-space:nowrap;display:flex;align-items:center;gap:22px;line-height:1}  /* la frase con flecha: solo en la portada */
+.grano::after{content:'';position:absolute;inset:0;background:url({{motor}}/grano.webp);background-size:420px;mix-blend-mode:overlay;opacity:.18;pointer-events:none}

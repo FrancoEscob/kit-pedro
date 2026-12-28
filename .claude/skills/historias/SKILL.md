@@ -1,91 +1,41 @@
 ---
 name: historias
-description: Hace historias de Instagram para las cuentas que tienen carpeta en `marcas/` (la secundaria y la principal de Pedro Buerbaum, Escala y las que se sumen) y las corrige pantalla a pantalla. Elige la idea, corta el vídeo, escribe, monta, comprueba y deja un archivo por pantalla a 1080 × 1920 y una página para mirarlas en el móvil. Úsala con «hazme las historias de esta semana», «una para mañana», «Pedro mandó esto, súbelo», «un lanzamiento», «cambia esta pantalla», «esto ya se publicó y está mal» o una nota de Carlos, Miguel o Pedro sobre una historia. No es para carruseles, reels ni miniaturas.
+description: Hace historias de Instagram para las cuentas que tienen carpeta en `marcas/` y las corrige pantalla a pantalla. Corta el vídeo, escribe, dibuja y deja un archivo por pantalla a 1080 × 1920. No es para carruseles, reels ni miniaturas.
 ---
 
 # Historias
 
-Una historia es una pantalla. Una secuencia son las pantallas de un día que cuentan una sola idea. Cada día es una carpeta con su `pieza.json`; los programas lo montan y lo comprueban.
+Alguien está pasando las historias de sus amigos con el pulgar y casi siempre sin sonido. La tuya aparece ahí en medio, sin que la haya buscado. Se queda si reconoce a una persona, si pasa algo o si le hacen una pregunta que ya se había hecho. Se va en cuanto huele a publicación preparada.
 
-**Esta guía vale para todas las cuentas. Lo propio de cada una está en `../marcas/<cuenta>/`: `marca.md` e `historias.md`. Si no coinciden, manda la marca.** Una cuenta sin `historias.md` no se hace con la de otra.
+Una historia es una pantalla. Una secuencia son las pantallas de un día que cuentan una sola idea.
 
-## Lo que manda
+- **Que salga la persona.** Su cara y su voz son lo que ningún otro tiene. Si el momento existe grabado, se ve; una pantalla escrita vale para lo que se lee mejor de lo que se oye: un dilema, una cuenta, un mensaje para copiar. Y conserva algo vivo de ese minuto.
+- **El primer cuadro ya es la escena.** Se entiende quieto y sin sonido.
+- **Cada pantalla se gana el toque.** Dice una cosa, se lee de una mirada y deja a medias la siguiente.
+- **Si vende, vende.** Como lo haría Pedro: diciendo qué es, por qué lo ofrece y qué hay que hacer.
+- **Se entiende sin haber visto el vídeo** del que sale.
 
-1. **El permiso va primero.** Antes de dibujar, también al corregir: ¿se puede usar esto, en esta cuenta y ese día?
-2. **Nada inventado en boca de nadie.** El subtítulo dice lo que se oye, palabra por palabra, con sus tacos. Cada cifra tiene su minuto.
-3. **Antes un corte de la persona que un texto que la imita.** Lo escrito conserva algo vivo de ese minuto: la escena, el verbo, el contraste.
-4. **Una idea por día y una frase por pantalla.** El primer fotograma ya se entiende quieto.
-5. **Que se pueda tocar.** En una semana, tres días o más con encuesta, cuestionario o caja de preguntas. La respuesta llega en la pantalla siguiente.
-6. **Se vende lo que diga la marca, y ni una más.** Un aviso de campaña también cuenta.
-7. **Una nota cambia lo que dice la nota.**
-8. **Nada se publica desde aquí.** Carlos revisa y Pedro aprueba.
+Lo propio de cada cuenta está en `../marcas/<cuenta>/`: quién habla, colores, letras y cómo se ven sus historias. Lo que pide una persona va por delante de la marca, y la marca, por delante de esta guía.
 
-## Primero, qué te han pedido
+## Cómo se hacen
 
-Abre `referencias/pedidos.md` y busca el pedido: qué preguntar, qué hacer y dónde parar. Hacen falta cuatro datos:
-
-| Dato | Si no está |
-|---|---|
-| **Cuenta** y **fecha** | Se preguntan. No se da por hecho que es la secundaria |
-| **Material**: vídeos, con quién lo mandó y para qué cuenta | Sin material no hay historias |
-| **Qué se pide**, a dónde lleva, quién contesta y quién lo confirmó | Ese día queda en espera, con lo que sale en su lugar |
-| **Qué salió ya** en esa cuenta | Se hace, y la página dice que no se comprobó |
-
-Se pregunta todo junto y una sola vez, y solo lo que cambia el resultado.
-
-## Los pasos
-
-**1. Leer** `../comun/fuentes-y-permisos.md`, `../comun/voz-de-pedro.md` si habla él, la carpeta de la marca, las reglas vivas de `../comun/notas-y-reglas.md` y las transcripciones enteras.
-
-**2. Repartir los días** con los de `historias.md` y el calendario delante: festivos, vísperas, campañas y si ese día alguien contesta.
-
-**3. Elegir la idea** con `referencias/secuencias.md`. Se busca dónde la persona imita a alguien, hace una cuenta, dibuja, lleva la contraria o se ríe de sí misma. Ni el mismo ejemplo dos días seguidos ni el mismo trozo dos veces en la semana.
-
-**4. Cortar.** `referencias/formato.md` explica cómo se prepara un trozo. `historias voz` enseña las palabras y los silencios: **se corta en un silencio.**
+1. **Mira los trozos** con sus palabras y elige qué se ve en cada pantalla. `referencias/secuencias.md` cuenta qué busca cada clase de historia.
+2. **Escribe las frases seguidas** y léelas en voz alta. Si solas no cuentan la idea, dibujarlas no la arregla.
+3. **Escribe `pieza.json`** (`referencias/formato.md`) con las plantillas, los cortes y los dibujos de `referencias/diseno.md`.
+4. **Arma y mira.** `mirar.jpg` enseña todas las pantallas; después, cada una en grande.
 
 ```bash
-node kit.mjs historias voz proyectos/mi-semana/material/20dic-orgullo.mp4              # palabras y silencios
-node kit.mjs historias voz proyectos/mi-semana/material/20dic-orgullo.mp4 0.62 17.5    # cómo queda ese corte
+node kit.mjs historias voz proyectos/mi-dia/material/13dic-vendedores.mp4             # palabras y silencios de un trozo
+node kit.mjs historias voz proyectos/mi-dia/material/13dic-vendedores.mp4 3.1 9.4     # cómo queda ese corte
+node kit.mjs historias armar proyectos/mi-dia/historias
 ```
 
-**5. Escribir `pieza.json`**, uno por día. Primero las frases seguidas, en voz alta. Si solas no cuentan la idea, no se diseña. `referencias/diseno.md` tiene las plantillas.
+En una corrección, `armar` copia las pantallas que no cambiaron y rehace las demás.
 
-**6. Montar y comprobar.** Los programas se ejecutan desde la carpeta del kit, y la semana va en `proyectos/`.
+## De dónde salen los trozos
 
-```bash
-node kit.mjs historias armar proyectos/mi-semana
-node kit.mjs historias comprobar proyectos/mi-semana --transcripciones CARPETA
-```
+`node kit.mjs preparar VIDEO 16:57-17:32 --en proyectos/mi-dia/trozos` corta el vídeo y escucha lo que se dice. De ahí, `fuente-1.mp4` se copia a `material/` con un nombre que se entienda (`13dic-vendedores.mp4`) y `oido-1.json`, como `13dic-vendedores.palabras.json`. Una foto sacada del vídeo va también a `material/`.
 
-`FRENA` se arregla. `ESPERA` depende de una persona. `MIRAR` lo decide quien mira.
+Para ver qué suena justo fuera de un corte: `node kit.mjs voz bordes --fuente material/13dic-vendedores.mp4 --tramos 4.6-17.5 --salida mirar-voz-1`.
 
-**7. Mirar y escuchar.** `pantallas/vN/mirar.jpg` tiene todas las pantallas de un día; la primera columna es el fotograma 0. Después, cada una en grande y cada corte con sonido:
-
-- ¿Se entiende sin haber visto el vídeo de YouTube y sin sonido?
-- Si tapas el nombre, ¿podría ser de otra cuenta?
-- ¿El dibujo enseña lo que dice el texto? ¿Hay algún monigote, silueta o adorno que sobre?
-- ¿Sale bien en el fotograma 0, con los ojos abiertos? ¿Asoma un cartel de YouTube?
-- ¿Empieza y acaba en frase completa?
-
-**8. Entregar `ver.html`.** Lleva las pantallas dentro: se manda como un archivo y se abre en el móvil. Con ella, tres líneas: qué está listo, qué espera y a quién, y qué no se comprobó.
-
-## Una nota sobre una pantalla
-
-1. Se busca qué falla. «No se entiende» suele ser una palabra del oficio o una frase sin nadie que haga algo. Se vuelve a ese minuto del vídeo.
-2. Se cambia **esa parte**, se sube `version` y se escribe `nota`: `quien`, `texto`, `parte`, `sobre_version` y `que_hice`.
-3. Se monta y se comprueba. Lo que no cambió se copia byte por byte. Si se toca otra o se quita una, se explica en `nota.tambien` o `nota.quita`; si no, frena.
-
-Una nota no se vuelve regla sola: `../comun/notas-y-reglas.md`.
-
-## Qué hay aquí
-
-| Dónde | Qué |
-|---|---|
-| `referencias/pedidos.md` | Un camino para cada pedido de todos los días |
-| `referencias/secuencias.md` | Cómo se monta cada función, y las que se tocan |
-| `referencias/formato.md` | Los archivos: `pieza.json`, material y semana, con un ejemplo corto |
-| `referencias/diseno.md` | Plantillas, cortes de vídeo y dibujos propios |
-| `referencias/instagram.md` | Medidas y qué se pone a mano |
-| `ejemplo-semana/`, `ejemplo-escala/` | Una semana de la secundaria con una corrección, y un día de Escala |
-
-No hace falta instalar nada aparte del kit. Una semana tarda unos dos minutos.
+Al entregar, di dónde están las pantallas, qué hay que poner a mano en Instagram (la encuesta, la caja, el enlace) y qué segundos tiene que escuchar alguien. Si la historia vende y falta algo por confirmar, como el enlace o quién contesta, móntala entera y dilo.

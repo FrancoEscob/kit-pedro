@@ -1,7 +1,0 @@
-/* Casquillo, de Miguel: pared azul, objetos en 3D con flash y su sombra. */
-body{background:#7FA6C0 url({{bib}}/texturas/pared-azul.webp) 0 0/1080px 1350px;color:#0B1826;font-family:Schibsted}
-h1{left:68px;top:84px;font-weight:800;font-size:88px;line-height:1;letter-spacing:-.056em}h1 b{color:#FFFFFF}
-.p{position:absolute;left:72px;width:936px;font-weight:500;font-size:41px;line-height:1.32;letter-spacing:-.026em}
-.esc{position:absolute;left:0;top:0;width:1080px;height:1350px;transform-origin:540px 0}  /* para mover y encoger un objeto sin tocar cómo cuelga */
-.es{position:absolute;white-space:nowrap;color:#3A3A3C;font-weight:800;letter-spacing:-.05em;line-height:1}  /* lo escrito en una etiqueta o un papel */
-.pase{left:72px;bottom:76px;font-family:Caveat;font-weight:700;font-size:76px;letter-spacing:-.02em}

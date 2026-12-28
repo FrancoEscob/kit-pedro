@@ -1,30 +1,29 @@
 #!/usr/bin/env node
 // Arma las pantallas de uno o varios días a partir de su pieza.json.
-//   node armar.mjs semana/1-lunes [otro día…] [--reservados ARCHIVO]     o la carpeta de la semana entera
-// Primero comprueba los permisos: sin permiso no dibuja nada. Una versión nueva copia lo que no cambió, byte por byte, y arma solo lo que cambió.
+//   node armar.mjs semana/1-lunes [otro día…]     o la carpeta de la semana entera
+// Una versión nueva copia lo que no cambió, byte por byte, y arma solo lo que cambió.
 import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { tmpdir } from 'node:os';
 import { basename, join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { diasDe, encargo, esClip, extension, leer, leerSi, materialDe, semanaDe } from './comun.mjs';
+import { archivoDe, diasDe, esClip, extension, leer, leerSi, marcaDe } from './comun.mjs';
 import { ALTO, ANCHO, CUADROS, abrirNavegador, correr } from './navegador.mjs';
-import { permisos } from './permisos.mjs';
 
 const SONIDO = ['-c:a', 'aac', '-b:a', '128k', '-ar', '48000', '-ac', '2'];
 const IMAGEN = ['-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-maxrate', '20M', '-bufsize', '30M', '-r', String(CUADROS), '-pix_fmt', 'yuv420p',
   '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-movflags', '+faststart'];
 const A_BT709 = 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p';
 
-export const huella = (archivo) => createHash('sha256').update(readFileSync(archivo)).digest('hex');
+const huella = (archivo) => createHash('sha256').update(readFileSync(archivo)).digest('hex');
 const igual = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 // El marco es de toda la pantalla, salvo que una toma traiga el suyo; `null` es pantalla completa.
-export const marcoDe = (parte, toma) => toma.marco === undefined ? parte.diseno.marco : toma.marco;
+const marcoDe = (parte, toma) => toma.marco === undefined ? parte.diseno.marco : toma.marco;
 // Dos tomas seguidas del mismo archivo, sin nada en medio, son un solo sonido con cambio de cámara.
-export const seguidas = (a, b) => a && b && a.archivo === b.archivo && Math.abs(b.desde - a.hasta) < .001;
+const seguidas = (a, b) => a && b && a.archivo === b.archivo && Math.abs(b.desde - a.hasta) < .001;
 
 // El recorte de una toma, en píxeles del original. `x` es el centro del encuadre, de 0 a 1; `recorte` es [izquierda, arriba, ancho], también de 0 a 1.
-export async function filtroDeToma(archivo, toma, marco) {
+async function filtroDeToma(archivo, toma, marco) {
   const { sale } = await correr('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', archivo]);
   const [w, h] = String(sale).trim().split(',').map(Number), m = marco ?? { x: 0, y: 0, ancho: ANCHO, alto: ALTO }, par = (n) => 2 * Math.round(n / 2);
   let cw = par(h * m.ancho / m.alto), ch = h, cx, cy = 0;
@@ -35,13 +34,13 @@ export async function filtroDeToma(archivo, toma, marco) {
 }
 
 // Lo que cada línea de subtítulo ocupa, en segundos del archivo. La primera ya está en el cuadro 0, que es lo que se ve quieto. No toca la lista de pieza.json.
-export function lineas(toma) {
+function lineas(toma) {
   const d = toma.dice?.length ? toma.dice : [[toma.desde, '']], todas = d[0][0] > toma.desde + .5 ? [[toma.desde, ''], ...d] : [[toma.desde, d[0][1]], ...d.slice(1)];
   return todas.map(([desde, dice], k) => ({ desde: Math.max(desde, toma.desde), hasta: todas[k + 1]?.[0] ?? toma.hasta, dice }));
 }
 
-export const opcionesDe = (dia, parte, marca) => ({ base: pathToFileURL(resolve(dia)).href,
-  foto: parte.diseno.foto && pathToFileURL(resolve(materialDe(dia, parte.diseno.foto, marca).archivo)).href });
+const opcionesDe = (dia, parte, marca) => ({ base: pathToFileURL(resolve(dia)).href,
+  foto: parte.diseno.foto && pathToFileURL(resolve(archivoDe(dia, parte.diseno.foto, marca))).href });
 
 async function armarImagen(pagina, parte, opciones, destino) {
   await pagina.pintar(parte, opciones);
@@ -64,7 +63,7 @@ async function armarMovimiento(pagina, parte, opciones, destino) {
 }
 
 async function armarClip(pagina, parte, dia, marca, opciones, destino, temporal) {
-  const { tomas } = parte.diseno, archivo = (t) => materialDe(dia, t.archivo, marca).archivo;
+  const { tomas } = parte.diseno, archivo = (t) => archivoDe(dia, t.archivo, marca);
   const entradas = [], filtros = [], capas = [], voces = [];
   let inicio = 0;
   for (const [i, toma] of tomas.entries()) {
@@ -115,9 +114,8 @@ async function tira(pieza, destino) {
   for (const f of filas) rmSync(f);
 }
 
-async function armarDia(navegador, dia, reservados) {
-  const pieza = leer(join(dia, 'pieza.json')), puede = permisos(dia, pieza, semanaDe(dia), reservados), { marca } = puede;
-  if (!puede.arma) { console.error(`${basename(dia)}: no se arma.`); for (const x of [...puede.frena, ...puede.espera]) console.error('  ' + x); return false; }
+async function armarDia(navegador, dia) {
+  const pieza = leer(join(dia, 'pieza.json')), marca = marcaDe(pieza.cuenta);
   const destino = join(dia, 'pantallas', `v${pieza.version}`), anterior = join(dia, 'pantallas', `v${pieza.version - 1}`);
   if (pieza.version > 1 && !existsSync(join(anterior, 'pieza.json'))) throw new Error(`${dia}: es la versión ${pieza.version} y no está la ${pieza.version - 1}. Sin ella no se sabe qué cambió.`);
   const previa = pieza.version > 1 ? leer(join(anterior, 'pieza.json')) : null, hecha = leerSi(join(destino, 'pieza.json'), null);
@@ -147,18 +145,17 @@ async function armarDia(navegador, dia, reservados) {
   // Una pantalla que estaba y ya no está se anota: nadie la pierde sin enterarse.
   const quitadas = previa?.partes.filter((q) => !pieza.partes.some((x) => x.n === q.n)).map((q) => ({ n: q.n, se_lee: q.se_lee, se_ve: q.se_ve })) ?? [];
   writeFileSync(join(destino, 'pieza.json'), JSON.stringify(pieza, null, 2) + '\n');
-  if (previa) writeFileSync(join(destino, 'cambios.json'), JSON.stringify({ version: pieza.version, sobre_version: pieza.version - 1, nota: pieza.nota, cambiaron: cambios, quitadas, iguales }, null, 2) + '\n');
+  if (previa) writeFileSync(join(destino, 'cambios.json'), JSON.stringify({ version: pieza.version, sobre_version: pieza.version - 1, cambiaron: cambios, quitadas, iguales }, null, 2) + '\n');
   await tira(pieza, destino);
   await pagina.cerrar();
   rmSync(temporal, { recursive: true });
-  return true;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  const { carpetas, reservados } = encargo(process.argv.slice(2)), dias = diasDe(carpetas);
+  const dias = diasDe(process.argv.slice(2));
   if (!dias.length) { console.error('Falta decir qué día armar: node armar.mjs CARPETA'); process.exit(2); }
   const navegador = await abrirNavegador();
   // De a dos: cada uno usa hasta 1,7 GB.
   const cola = [...dias];
-  try { await Promise.all([1, 2].map(async () => { while (cola.length) if (!await armarDia(navegador, cola.shift(), reservados)) process.exitCode = 1; })); } catch (e) { console.error(e.message); process.exitCode = 1; } finally { await navegador.cerrar(); }
+  try { await Promise.all([1, 2].map(async () => { while (cola.length) await armarDia(navegador, cola.shift()); })); } catch (e) { console.error(e.message); process.exitCode = 1; } finally { await navegador.cerrar(); }
 }

@@ -2,19 +2,18 @@
 
   node kit.mjs estilo clipping CARPETA [--seco]
 
-En CARPETA están `plan.json` y lo que deja `preparar`: fuente-N.mp4, vista-N.mp4 y palabras-N.json. El plan:
+Usa las fuentes, sus vistas y oido-N.json, y `plan.json`, que se escribe:
 
   {"titulo": ["Pagas *400 €* al cerrajero", "y no es por la puerta"],          dos líneas; lo que va entre asteriscos, en amarillo
    "tramos": [{"fuente": 1, "desdeMs": 1900, "hastaMs": 33350, "texto": "…"}],  lo que se dice, literal y con su puntuación
    "llamada": {"texto": "Comenta *“GUÍA”* y te envío…", "muestra": false}}      o null si el clip no ofrece nada
 
 Los tiempos del tramo son aproximados: el programa busca en el sonido dónde empieza y termina la voz y saca los silencios largos.
-Deja en CARPETA/salida: clip.mp4, sus capas (limpio.mp4 y textos.ass) y cortes.json. `--seco` enseña cortes, subtítulos y avisos sin montar nada.
+Deja en CARPETA/salida el clip y sus capas. En `salida/cortes.json` quedan los cortes. `--seco` enseña cortes, subtítulos y avisos sin montar nada.
 """
 import difflib, json, math, os, re, struct, subprocess, sys, unicodedata
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "herramientas" / "pedro"))
 from comun import LETRAS, montar
 import numpy as np
 from PIL import Image, ImageFont
@@ -317,14 +316,12 @@ def partir_llamada(ll):
 
 def armar(ruta_plan, salida, seco):
     plan, base = json.load(open(ruta_plan, encoding="utf-8")), os.path.dirname(os.path.abspath(ruta_plan))
-    en = lambda nombre, n: os.path.join(base, f"{nombre}-{n}.{'json' if nombre == 'palabras' else 'mp4'}")
-    if len(plan["titulo"]) != 2:
-        raise SystemExit("El título va en dos líneas.")
+    en = lambda nombre, n: os.path.join(base, f"{nombre}-{n}.{'json' if nombre == 'oido' else 'mp4'}")
+    if len(plan["titulo"]) > 2:
+        raise SystemExit("El título entra en dos líneas.")
     for t in plan["titulo"]:
         if ancho(t, TITULO) > TITULO["ancho"]:
             raise SystemExit(f"La línea «{t}» es más ancha que el vídeo: acórtala (unas 30 letras como mucho).")
-    if "".join(plan["titulo"]).count("*") != 2:
-        avisos.append("el título lleva una sola cosa en amarillo, entre asteriscos")
     sonido = {n: niveles(en("fuente", n)) for n in sorted({t["fuente"] for t in plan["tramos"]})}
     camara = {}
     for n in sonido:
@@ -333,7 +330,7 @@ def armar(ruta_plan, salida, seco):
     trozos, ws = [], []
     for t in plan["tramos"]:
         n = t["fuente"]
-        suyas = palabras_del_tramo(t, json.load(open(en("palabras", n), encoding="utf-8")))
+        suyas = palabras_del_tramo(t, json.load(open(en("oido", n), encoding="utf-8")))
         _, db, cierre = sonido[n]
         cortes, umbral = cortar(t, suyas, db, cierre)
         nuevos = []
@@ -358,8 +355,6 @@ def armar(ruta_plan, salida, seco):
     for q in trozos:
         print(f"  fuente {q['fuente']} de {q['a']:.2f} a {q['b']:.2f} s, en el clip desde {q['en'] / FPS:.2f}; bordes {q['db'][0]:.0f} y {q['db'][1]:.0f} dB (voz desde {q['umbral']:.0f})")
     print("  " + " | ".join(t for *_, t in lineas))
-    if not 15 <= dura <= 60:
-        avisos.append(f"dura {dura:.1f} s: este estilo va de 20 a 45")
 
     os.makedirs(salida, exist_ok=True)
     sal = lambda n: os.path.join(salida, n)
@@ -454,7 +449,7 @@ def armar(ruta_plan, salida, seco):
            "-c:v", "libx264", "-preset", "fast", "-crf", "15", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", sal("limpio.mp4"))
     for basura in ("voz.f32", "voz.wav", "fondo.png"):
         os.remove(sal(basura))
-    montar(salida, dict(gancho=False, dibujos=False, marco=[X, Y, X + W, Y + H], fondo=40, textoFuera=True))
+    montar(salida)
 
 
 if __name__ == "__main__":

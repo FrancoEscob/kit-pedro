@@ -1,8 +1,6 @@
 # Secundaria, @pedrobuerbaum.business
 
-Pedro explica negocios a quien ya tiene uno. De Escala toma los colores, la letra y los sistemas; de Pedro, la sobriedad, la cara y la manera de decirlo.
-
-De dónde sale: **M** el manual de Escala, **P** propuesta nuestra que nadie ha confirmado.
+Pedro explica negocios a quien ya tiene uno. De cada tres partes, dos son de Escala: sus colores, su letra y su orden. La otra es él: su sobriedad, su cara y su manera de decirlo.
 
 ```json
 {"cuenta": "secundaria", "nombre": "Pedro Buerbaum, negocios", "usuario": "@pedrobuerbaum.business", "habla": "Pedro, en primera persona",
@@ -15,34 +13,27 @@ De dónde sale: **M** el manual de Escala, **P** propuesta nuestra que nadie ha 
   "color":  {"fondo": "#A6CAD6", "tinta": "#0A0A0A", "suave": "#0F1024", "acento": "#0F1024", "linea": "#3D516C"}},
  "css": {"h1": "font-weight:600;letter-spacing:-.05em;line-height:1.03", "h1 b": "font-family:'Instrument Serif';font-style:italic;font-weight:400;font-size:1.16em;line-height:.88;letter-spacing:-.03em", ".enf": "font-family:'Instrument Serif';font-style:italic;font-weight:400"},
  "logo": null,
- "estilos_carrusel": ["base", "rotulador", "casquillo", "retrato", "eco", "mirada", "escala/escala-oscuro", "escala/escala-claro"]}
+ "estilos_carrusel": ["negocio", "rotulador", "imprenta"]}
 ```
-
-`#5B6168` es el gris del manual oscurecido para que un texto pequeño se lea sobre perla.
 
 ## Quién habla y a quién
 
-Pedro, de tú y en primera persona, al dueño que ya factura y sigue metido en todo. Cómo habla está en `../../comun/voz-de-pedro.md`.
+Pedro, en primera persona, al dueño que ya factura y sigue metido en todo. Cómo habla está en `../../comun/voz-de-pedro.md`: sus palabras van como las dice, también las malas.
 
-- **No se le suaviza**: sus palabras van como las dice, también las malas. Ni se cortan ni se añaden.
-- *Leads* se queda. Los demás términos ingleses se dicen en español o se explican al lado.
-- Nada que lo relacione con vender humo, ni para negarlo.
-- Los ejemplos de venta son suyos, o de una llamada real con permiso.
+- La Pollería se llama así, y no «mi pollería».
+- No se dice en qué invertir ni en qué invierte él: parecería un consejo de inversión.
+- No se le relaciona con vender humo. Cuando Pedro hace esa broma él mismo, es suya y va.
 
 ## Qué toma de cada uno
 
 | De Escala | De Pedro |
 |---|---|
-| Los colores del manual (M) y el azul claro como único acento | El rojo y el papel marrón de su rotulador |
-| Open Sauce One en titulares y texto (P) | Una palabra en Instrument Serif cursiva para lo que pesa (P) |
-| Sistemas, cuentas y tablas a escala | Su cara, su letra, sus frases y su opinión |
+| Negro, perla, los azules, y el azul hielo para lo que se mira | El rojo de su rotulador, solo en lo que duele o en lo que importa |
+| Open Sauce One, grande y muy junta | Una segunda voz en Instrument Serif cursiva: donde cambia el tono de la frase |
+| La cuenta y el sistema, dibujados y a escala | Su cara, su letra, su papel marrón, sus frases |
+
+`#5B6168` es el gris del manual, oscurecido para que un texto chico se lea sobre perla.
 
 ## Fotos
 
-En `fotos/`, con `fotos.json`. Sin retocarle la cara, el cuerpo ni la ropa. Una foto fija nunca lo coge a media palabra.
-
-## Qué no lleva
-
-Usuario, firma, logo de Escala, la fuente escrita, numeración ni barra de avance. Tampoco el rótulo «Un ejemplo»: se dice con «imagina».
-
-Los demás negocios de Pedro no se nombran sin permiso, aunque los cuente en YouTube. La Pollería se llama así, y no «mi pollería».
+En `fotos/`: míralas juntas en `hoja.jpg`. No se le retoca la cara, el cuerpo ni la ropa. Las del estudio salieron oscuras: a la foto entera se le puede subir la luz, y la piel tiene que quedar cálida, nunca gris.

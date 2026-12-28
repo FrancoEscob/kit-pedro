@@ -6,7 +6,8 @@ Deja en la carpeta, por cada trozo y en el orden en que se piden:
   fuente-N.mp4     a tamaño original, con dos segundos de más en cada punta para poder elegir dónde cortar
   vista-N.mp4      lo mismo en pequeño (720 de alto): para mirar y para medir la cara
   voz-N.wav        su sonido
-  palabras-N.json  cada palabra con su segundo, contado desde el principio de fuente-N
+  palabras-N.json  cada palabra con su `inicioMs` y su `finMs`, contados desde el principio de fuente-N
+  oido-N.json      lo mismo en segundos, como lo piden `voz` y el estilo «Título fijo»
   fuentes.json     de qué vídeo y de qué segundo sale cada uno
 Los tiempos se escriben 16:57, 1:02:10 o en segundos. No toca el vídeo original.
 """
@@ -54,5 +55,6 @@ if __name__ == "__main__":
         print(f"fuente-{f['n']}.mp4: lo pedido va del segundo {f['pedido'][0]:.2f} al {f['pedido'][1]:.2f}; el segundo 0 es el {reloj(f['empieza'])} del vídeo")
         if "--sin-escuchar" not in sys.argv:
             dice = escucha(d / f"voz-{f['n']}.wav", fino)
-            escribe(d / f"palabras-{f['n']}.json", dice)
+            escribe(d / f"oido-{f['n']}.json", dice)
+            escribe(d / f"palabras-{f['n']}.json", [{"texto": p["text"], "inicioMs": round(p["start"] * 1000), "finMs": round(p["end"] * 1000)} for p in dice])
             print("  " + " ".join(p["text"] for p in dice), flush=True)

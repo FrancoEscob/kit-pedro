@@ -1,12 +1,12 @@
 """textos.py SALIDA.ass"""
 import os, sys
-from pathlib import Path
 from PIL import ImageFont
+from comun import LETRAS
 sys.path.insert(0, os.environ["DATOS"])
 from datos import *
 
 LINEA = 1.762  # En ASS, Fontsize es el alto de línea de la letra (en Poppins, 1,762 veces el cuerpo), no el cuerpo.
-letra = ImageFont.truetype(str(Path(__file__).resolve().parents[4] / "recursos" / "letras" / "Poppins-Bold.ttf"), CUERPO)
+letra = ImageFont.truetype(str(LETRAS / "Poppins-Bold.ttf"), CUERPO)
 if anchos := [t for _, t in GRUPOS if letra.getlength(t) > ANCHO]:
     raise SystemExit(f"más anchos que {ANCHO} px: {anchos}")
 hora = lambda s: f"0:{int(s // 60):02d}:{s % 60:05.2f}"

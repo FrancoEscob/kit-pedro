@@ -362,5 +362,201 @@
   "cara": null,
   "boca": "no se ve",
   "lugar": "mesa, desde arriba"
+ },
+ {
+  "archivo": "camara-duda-recorte.webp",
+  "quien": "Pedro",
+  "se_ve": "De frente, cabeza ladeada y mano abierta, como diciendo «¿en serio?». Recortado y sin fondo",
+  "mide": [
+   1486,
+   1111
+  ],
+  "de": "YouTube YYwyR_pYYiY (16 dic 2026), minuto 28:01",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "camara-fijo-recorte.webp",
+  "quien": "Pedro",
+  "se_ve": "De frente, mirada fija, el rotulador de lado. Recortado y sin fondo",
+  "mide": [
+   1516,
+   1116
+  ],
+  "de": "YouTube YYwyR_pYYiY (16 dic 2026), minuto 28:57",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "camara-firme-recorte.webp",
+  "quien": "Pedro",
+  "se_ve": "De frente, firme, brazo abierto sobre la mesa. Recortado y sin fondo",
+  "mide": [
+   1658,
+   1142
+  ],
+  "de": "YouTube 63dUo-QIj3A (20 dic 2026), minuto 17:18",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "camara-reta-recorte.webp",
+  "quien": "Pedro",
+  "se_ve": "De frente, mirada de reto, apoyado en la mesa. Recortado y sin fondo",
+  "mide": [
+   1214,
+   1129
+  ],
+  "de": "YouTube 63dUo-QIj3A (20 dic 2026), minuto 27:06",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "camara-rotulador-recorte.webp",
+  "quien": "Pedro",
+  "se_ve": "De frente, con el rotulador en alto, esperando respuesta. Recortado y sin fondo",
+  "mide": [
+   1401,
+   1111
+  ],
+  "de": "YouTube YYwyR_pYYiY (16 dic 2026), minuto 24:27",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "exterior-gafas-recorte.webp",
+  "quien": "Pedro",
+  "se_ve": "Al aire libre, con gafas de sol, de frente. Recortado y sin fondo",
+  "mide": [
+   868,
+   819
+  ],
+  "de": "Instagram @pedrobuerbaum.business, reel DfxEPfTFgbb, 0:12. Recortada por encima del subtítulo",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal"
+  ],
+  "boca": "cerrada",
+  "lugar": "marina, camiseta negra"
+ },
+ {
+  "archivo": "lado-desconfia-recorte.webp",
+  "quien": "Pedro",
+  "se_ve": "De tres cuartos, mirada de lado, desconfiado. Recortado y sin fondo",
+  "mide": [
+   1595,
+   1197
+  ],
+  "de": "YouTube YYwyR_pYYiY (16 dic 2026), minuto 35:36",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "lado-escucha-recorte.webp",
+  "quien": "Pedro",
+  "se_ve": "De tres cuartos, manos juntas, escuchando. Recortado y sin fondo",
+  "mide": [
+   1368,
+   1164
+  ],
+  "de": "YouTube 63dUo-QIj3A (20 dic 2026), minuto 20:07",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "lado-serio-recorte.webp",
+  "quien": "Pedro",
+  "se_ve": "De tres cuartos, serio, mirando fuera. Recortado y sin fondo",
+  "mide": [
+   1533,
+   1181
+  ],
+  "de": "YouTube YYwyR_pYYiY (16 dic 2026), minuto 16:55",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
+ },
+ {
+  "archivo": "micro-camiseta-blanca-recorte.webp",
+  "quien": "Pedro",
+  "se_ve": "Con micrófono, camiseta blanca, una mano marcando el detalle. Recortado y sin fondo",
+  "mide": [
+   1072,
+   1255
+  ],
+  "de": "Instagram @pedrobuerbaum.business, reel DgN3LB4zceb, 0:56",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal"
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta blanca"
+ },
+ {
+  "archivo": "piensa-recorte.webp",
+  "quien": "Pedro",
+  "se_ve": "De frente, la mano en la boca, pensando. Recortado y sin fondo",
+  "mide": [
+   1219,
+   1055
+  ],
+  "de": "YouTube 63dUo-QIj3A (20 dic 2026), minuto 23:25",
+  "permiso": "publico",
+  "cuentas": [
+   "secundaria",
+   "principal",
+   "escala"
+  ],
+  "boca": "cerrada",
+  "lugar": "estudio, camiseta negra"
  }
 ]

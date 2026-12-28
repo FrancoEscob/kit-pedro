@@ -1,9 +1,9 @@
 # Escala
 
-La consultora de Pedro y Zoltan Micó. **Casi todo sale del manual de marca** (**M**; Boncho Studios, 2026). De dónde sale lo demás: **P**, propuesta nuestra que nadie ha confirmado.
+La consultora de Pedro y Zoltan Micó. Los colores, la letra, el logo y las texturas salen del manual de marca (Boncho Studios, 2026).
 
 ```json
-{"cuenta": "escala", "nombre": "Escala", "usuario": "", "habla": "Escala, de nosotros",
+{"cuenta": "escala", "nombre": "Escala", "usuario": "@escala.io", "habla": "Escala, de nosotros",
  "letras": {"titular": "Open Sauce One", "texto": "Open Sauce One", "enfasis": "Open Sauce One"},
  "otras_letras": [],
  "colores": ["#0F1024", "#3D516C", "#A6CAD6", "#818687", "#D2D4D8", "#F7F7F7", "#0A0A0A", "#1A1A1A", "#262626", "#FFFFFF", "#000000"],
@@ -13,58 +13,37 @@ La consultora de Pedro y Zoltan Micó. **Casi todo sale del manual de marca** (*
   "color":  {"fondo": "#0F1024", "tinta": "#F7F7F7", "suave": "#D2D4D8", "acento": "#A6CAD6", "linea": "#3D516C"}},
  "css": {"h1": "font-weight:400;letter-spacing:-.05em;line-height:1.05", "h1 b": "font-weight:700", ".enf": "font-weight:700"},
  "logo": "logo/escala-blanco.webp",
- "estilos_carrusel": ["escala-oscuro", "escala-claro", "base"]}
+ "estilos_carrusel": ["escala-oscuro", "escala-claro"]}
 ```
 
 ## Cómo es
 
-| | De dónde |
-|---|---|
-| Estratégica, nunca rígida ni distante | M |
-| Tecnológica, sin estética fría ni futurista de más | M |
-| Ambiciosa y segura: lidera sin imponerse | M |
-| Ágil y directa: sin el lenguaje enrevesado de las empresas | M |
-| Premium pero accesible | M |
-| Solo su marca: nada prestado de las cuentas de Pedro | Regla |
+Lo dice el manual: estratégica sin ser rígida ni distante; tecnológica sin estética fría ni futurista; segura, que lidera sin imponerse; directa, sin el lenguaje enrevesado de las empresas; premium pero accesible.
 
 ## Quién habla
 
-La empresa, de nosotros: «te llamamos», «nuestro formulario». Lo que dice una persona va con su nombre, y la voz de Pedro solo si es él quien habla.
+La empresa, de nosotros. Lo que dice una persona va con su nombre, y la voz de Pedro solo cuando habla él. Los términos del oficio se usan (*speed to lead*, *show up rate*, *CPM*), porque quien lee dirige ventas o las paga; cada uno, con lo que mide al lado.
 
-**Los términos del oficio se usan** (*speed to lead*, *show up rate*, *CPM*), porque quien lee dirige ventas o las paga. Cada uno lleva al lado qué mide, en pocas palabras.
+La consultoría la dan los consultores: no se promete que sea con Pedro.
 
 ## Color
 
-| Nombre en el manual | Colores | Cómo se usa |
+| | | |
 |---|---|---|
-| Silver Blue | `#0F1024` `#3D516C` `#A6CAD6` | M: los tres, también en degradado diagonal. P: el claro es el único acento de una pieza y va en lo bueno, nunca en el problema |
-| Silver Pearl | `#818687` `#D2D4D8` `#F7F7F7` | M. P: `#F7F7F7` es el fondo claro y el texto sobre negro |
-| Carbon Black | `#0A0A0A` `#1A1A1A` `#262626` | M. P: `#0A0A0A` es el fondo oscuro |
+| Silver Blue | `#0F1024` `#3D516C` `#A6CAD6` | Los tres, también en degradado diagonal |
+| Silver Pearl | `#818687` `#D2D4D8` `#F7F7F7` | |
+| Carbon Black | `#0A0A0A` `#1A1A1A` `#262626` | |
 
-Ningún otro color. Lo malo va en gris, no en rojo (P).
+En una foto, los fondos y la luz van en esa familia. La piel y las cosas conservan su color.
 
 ## Letra
 
-**Open Sauce One**, la única (M). Una frase con una parte normal y otra en negrita (M). La negrita, para lo que pesa y una vez por pantalla (P). Los titulares, juntos: entre −0,04 y −0,06 em (P, medido en las piezas del manual).
+**Open Sauce One** y ninguna otra. En el manual, una frase lleva una parte en peso normal y otra en negrita, con las letras muy juntas.
 
 ## Recursos
 
-- **Cristal estriado** en azul y plata, y la misma textura sin cristal (M). En `recursos/`, sacado del manual.
-- **Iconos de cristal**: candado, caja fuerte, cubo, globo, megáfono, mesa (M).
-- **Tarjeta oscura con filo de luz y una cifra grande** (M, página 28).
-- **Personas y manos de verdad** junto al cristal (M, páginas 20, 21, 27 y 28). Es lo que hoy falta.
-- El cristal lleva algo dentro o hace algo. Si solo decora, sobra (P).
+En `recursos/`, sacado del manual: el cristal estriado en azul y plata, y los iconos de cristal de su web. El manual los enseña junto a personas, manos y objetos de verdad.
 
 ## Logo
 
-- Blanco sobre negro o sobre la textura, o negro sobre blanco (M).
-- Ni negro sobre azul, ni en dos colores, ni sobre rojo (M).
-- El archivo de `logo/` sale del PDF del manual: vale en pantalla, no para imprimir en grande.
-
-## Quién sale
-
-Los consultores, Zoltan y Pedro, cada uno con su permiso para esta cuenta. **Mientras no haya fotos del equipo no se dibuja a nadie**: ni siluetas, ni caras generadas, ni «con su foto» sin foto.
-
-## Qué está prohibido
-
-Un cliente sin permiso escrito. Un resultado sin su prueba. Prometer que la consultoría es con Pedro.
+`logo/escala-blanco.webp`. Blanco sobre negro o sobre la textura; negro sobre blanco. Nunca negro sobre azul, en dos colores ni sobre rojo. Vale para pantalla, no para imprimir en grande.

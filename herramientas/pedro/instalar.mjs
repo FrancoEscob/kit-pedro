@@ -113,11 +113,7 @@ async function ponerKit() {
   return sale.includes("Todo listo") ? "montaje, transcripción y descarga de enlaces, probados" : "";
 }
 
-async function probarLaminas() {
-  const dice = await python(join(RAIZ, ".claude/skills/carruseles/motor/carrusel.py"), "prepara");
-  if (!mirar) await python(join(RAIZ, ".claude/skills/carruseles/motor/carrusel.py"), "comprueba", join(RAIZ, ".claude/skills/carruseles/ejemplos/4-texto-la-tribu"));
-  return dice.split("\n").pop();
-}
+const probarLaminas = () => python(join(AQUI, "prueba-carrusel.py"));
 const probarHistorias = () => correr(process.execPath, [join(RAIZ, "herramientas/pedro/prueba-historias.mjs")]);
 const probarOido = async () => {
   const dice = await python(join(AQUI, "escuchar.py"), join(RAIZ, "herramientas", "prueba-voz.m4a"), join(FUERA, "prueba-voz.json"), "--contraste");
@@ -138,7 +134,7 @@ const tandas = [
   [["El sitio y Node", sitio]],
   [["FFmpeg, para el vídeo", ponerFFmpeg], ["Python y librerías (unos 700 MB)", ponerPython], ["Modelo que recorta a la persona (170 MB)", ponerPersona]],
   [["Motor de vídeo, transcripción y descargas (alrededor de 1 GB)", ponerKit], ["Los programas que escuchan en español (2 GB)", ponerOido]],
-  [["Prueba de carruseles", probarLaminas], ["Prueba de historias", probarHistorias], ["Prueba de reels: medir la cara y poner textos", probarCara], ["Prueba de escucha", probarOido]],
+  [["Prueba de carruseles", probarLaminas], ["Prueba de historias", probarHistorias], ["Prueba de reels", probarCara], ["Prueba de escucha", probarOido]],
 ];
 let mal = 0;
 for (const tanda of tandas) {

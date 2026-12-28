@@ -1,8 +1,0 @@
-<!-- Los anuncios salen de detrás de Pedro y se colocan a su alrededor -->
-<style>.an{width:262px;height:300px}.an i{position:absolute;left:0;right:0;bottom:0;height:58px;background:#F7F7F7;color:#1A1A1A;display:grid;place-items:center;font-size:33px;font-weight:600;letter-spacing:-.03em}</style>
-<div class="halo"></div><h1 style="font-size:88px">{{1}}</h1>
-<div class="an" data-x="-330" data-y="-30" data-g="-8" style="background-image:url({{bib}}/anuncios/persona.webp)"></div><div class="an" data-x="330" data-y="-40" data-g="7" style="background-image:url({{bib}}/anuncios/burger.webp)"></div>
-<div class="an" data-x="-392" data-y="285" data-g="6" style="background-image:url({{bib}}/anuncios/crema.webp)"></div><div class="an" data-x="392" data-y="280" data-g="-7" style="background-image:url({{bib}}/anuncios/casa.webp)"></div>
-<img data-foto="picaro-recorte" style="left:-206px;top:360px;width:1520px"><div class="baja"></div>
-<div class="pase">{{2}} <svg width="78" height="26" viewBox="0 0 78 26" fill="none"><path d="M0 13H75M62 2l13 11-13 11" stroke="#A6CAD6" stroke-width="4"/></svg></div>
-<script>const Z=$$('.an');anima(t=>Z.forEach((e,i)=>{const k=.64+.36*tr(t,.2+i*.22,.8,x=>E.back(x,1.1));e.style.left=mix(409,409+ +e.dataset.x,k)+'px';e.style.top=mix(700,520+ +e.dataset.y,k)+'px';e.style.transform=`rotate(${e.dataset.g*k}deg) scale(${.6+.4*k})`}),1.8)</script>

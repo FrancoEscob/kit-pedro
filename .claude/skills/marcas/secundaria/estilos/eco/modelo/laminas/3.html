@@ -1,8 +1,0 @@
-<!-- Suena el teléfono: el auricular salta dos veces y la pregunta se escribe encima -->
-<body class="claro grano"><style>.t{width:1000px;left:60px;top:318px}</style>
-<h1>{{1}}</h1><img class="a t" src="{{bib}}/imprenta/telefono.webp"><img class="a t" id="au" src="{{bib}}/imprenta/auricular.webp" style="transform-origin:52% 24%">
-<svg class="a" style="left:0;top:0" width="1080" height="1350" fill="none" stroke="#0C1A2C" stroke-width="8" stroke-linecap="round"><path class="ra" d="M146 556C128 586 122 618 128 650"/><path class="ra" d="M108 534C82 578 74 626 84 672"/><path class="ra" d="M900 466C922 490 932 518 932 548"/><path class="ra" d="M934 442C962 476 974 512 972 552"/></svg>
-<div class="l" id="no" style="left:92px;top:330px;font-family:Caveat;font-weight:700;font-size:92px;letter-spacing:-.025em;line-height:1.1;color:#E8482F;transform:rotate(-2deg);transform-origin:0 50%">{{nota}}</div>
-<div class="p" style="top:1062px">{{2}}</div>
-<script>const A=$('#au');anima(t=>{let r=0,y=0;[.15,1].forEach(a=>{const k=s(t,a,.62),e=Math.sin(Math.PI*k);if(k>0&&k<1){r+=Math.sin((t-a)*2*Math.PI*7.5)*2.4*e;y-=34*e}});A.style.transform=`translateY(${y}px) rotate(${r}deg)`;
-$$('.ra').forEach((e,i)=>traza(e,tr(t,.16+(i%2)*.12,.4)));escribe($('#no'),tr(t,.45,1.1))},1.8)</script></body>
